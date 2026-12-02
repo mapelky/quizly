@@ -22,6 +22,7 @@ modules.push({ id: '1-3', title: 'Łączność i komunikacja', description: 'Spr
 modules.push({ id: '4-7', title: 'Pojęcia Ethernet', description: 'Sprawdzian z modułów 4–7: warstwa fizyczna, systemy liczbowe, warstwa łącza danych i przełączanie Ethernet.' });
 modules.push({ id: '8-10', title: 'Komunikacja między sieciami', description: 'Sprawdzian z modułów 8–10: warstwa sieciowa, ARP, IPv6 Neighbor Discovery i konfiguracja routerów.' });
 modules.push({ id: '11-13', title: 'Adresowanie IP', description: 'Sprawdzian z modułów 11–13: podsieci IPv4, adresowanie IPv6, ICMP i diagnostyka połączeń.' });
+modules.push({ id: '14-15', title: 'Komunikacja aplikacji sieciowych', description: 'Sprawdzian z modułów 14–15: TCP, UDP, porty, protokoły aplikacji i modele komunikacji.' });
 modules.push({ id: 'final', title: 'Egzamin końcowy', description: 'Final Exam CCNA 1 v7: pytania z całego kursu Introduction to Networks.' });
 
 export function questionCount(count) {

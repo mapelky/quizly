@@ -122,3 +122,23 @@ test('imports modules 11–13 with original numbering and keeps all five banks s
     assert.ok(isCorrect(q, answer), q.id);
   }
 });
+
+
+test('imports all modules 14–15 questions alongside the other five banks', async () => {
+  const files = ['questions.json', 'questions-4-7.json', 'questions-8-10.json', 'questions-11-13.json', 'questions-final-exam.json', 'questions-14-15.json'];
+  const banks = await Promise.all(files.map(file => readFile(new URL(`../public/${file}`, import.meta.url), 'utf8').then(parseBank)));
+  const applications = banks[5];
+  assert.deepEqual(applications.questions.map(q => q.id), Array.from({ length: 61 }, (_, i) => `m14-15-q${String(i + 1).padStart(3, '0')}`));
+  assert.ok(applications.questions.every(q => q.moduleId === '14-15'));
+  assert.equal(applications.questions.filter(q => q.type === 'single_select').length, 44);
+  assert.equal(applications.questions.filter(q => q.type === 'multiple_select').length, 16);
+  assert.equal(applications.questions.filter(q => q.type === 'matching').length, 1);
+  const merged = banks.reduce(mergeBanks);
+  assert.equal(merged.questions.length, 515);
+  assert.equal(selectQuestions(merged.questions, '14-15', 100).length, 61);
+  assert.equal(selectQuestions(merged.questions, '14-15', 40).length, 40);
+  for (const q of applications.questions) {
+    const answer = q.type === 'matching' ? Object.fromEntries(q.pairs.map(pair => [pair.id, pair.answer])) : q.correctOptionIds;
+    assert.ok(isCorrect(q, answer), q.id);
+  }
+});

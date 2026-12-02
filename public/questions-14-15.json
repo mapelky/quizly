@@ -1,0 +1,1868 @@
+{
+  "version": 1,
+  "description": "Moduły 14–15: Komunikacja aplikacji sieciowych.",
+  "questions": [
+    {
+      "id": "m14-15-q001",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Co robi klient, gdy rozpoczyna komunikację z serwerem przy użyciu UDP w warstwie transportowej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ustala rozmiar okna sesji"
+        },
+        {
+          "id": "b",
+          "text": "Wysyła początkowy numer sekwencyjny, rozpoczynając trójetapowe uzgadnianie"
+        },
+        {
+          "id": "c",
+          "text": "Wybiera dynamiczny numer portu źródłowego"
+        },
+        {
+          "id": "d",
+          "text": "Wysyła segment synchronizacji rozpoczynający sesję"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Klient zwykle otrzymuje od systemu port efemeryczny. UDP nie ustanawia połączenia, nie używa SYN ani okna TCP. Wybór portu może być losowy, zależnie od systemu."
+    },
+    {
+      "id": "m14-15-q002",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Który mechanizm warstwy transportowej służy ustanowieniu połączenia TCP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Flaga ACK w UDP"
+        },
+        {
+          "id": "b",
+          "text": "Trójetapowe uzgadnianie TCP"
+        },
+        {
+          "id": "c",
+          "text": "Numer sekwencyjny UDP"
+        },
+        {
+          "id": "d",
+          "text": "Numer portu TCP"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Wymiana SYN, SYN/ACK i ACK synchronizuje końce połączenia. Nie gwarantuje powodzenia przy niedostępnym serwerze lub sieci."
+    },
+    {
+      "id": "m14-15-q003",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Jaki jest pełny zakres dobrze znanych portów TCP i UDP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0–255"
+        },
+        {
+          "id": "b",
+          "text": "0–1023"
+        },
+        {
+          "id": "c",
+          "text": "256–1023"
+        },
+        {
+          "id": "d",
+          "text": "1024–49151"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Porty systemowe, historycznie dobrze znane, obejmują 0–1023. Port 0 jest zarezerwowany."
+    },
+    {
+      "id": "m14-15-q004",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Czym jest adres gniazda (socket) w kontekście komunikacji TCP/IP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Połączeniem źródłowego i docelowego IP oraz adresów Ethernet"
+        },
+        {
+          "id": "b",
+          "text": "Połączeniem adresu IP i numeru portu po stronie źródłowej lub docelowej"
+        },
+        {
+          "id": "c",
+          "text": "Połączeniem numerów sekwencyjnych i potwierdzeń"
+        },
+        {
+          "id": "d",
+          "text": "Połączeniem numerów sekwencyjnych oraz portów źródła i celu"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Adres gniazda wskazuje punkt końcowy, np. 192.0.2.10:443. Pełne połączenie identyfikują oba punkty końcowe i protokół transportowy."
+    },
+    {
+      "id": "m14-15-q005",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Komputer pobiera plik z serwera. Dostępne okno TCP wynosi 1000 bajtów, a każdy segment przenosi 100 bajtów danych. Ile takich segmentów serwer może wysłać bez otrzymania kolejnego potwierdzenia, zakładając brak innych ograniczeń?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        },
+        {
+          "id": "d",
+          "text": "1000"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "1000 ÷ 100 = 10. Odbiorca może potwierdzać wcześniej; nie musi czekać na zapełnienie całego okna. Okno przeciążeniowe również może ograniczać nadawcę."
+    },
+    {
+      "id": "m14-15-q006",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Co określa rozmiar okna odbiorczego ogłaszanego przez TCP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Łączna ilość danych do wysłania"
+        },
+        {
+          "id": "b",
+          "text": "Liczba usług w segmencie"
+        },
+        {
+          "id": "c",
+          "text": "Ilość danych, którą odbiorca może obecnie przyjąć"
+        },
+        {
+          "id": "d",
+          "text": "Ilość danych, którą nadawca potrafi jednorazowo wysłać"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Odbiorca ogłasza dostępne miejsce w buforze. Efektywną ilość danych w locie ogranicza także okno kontroli przeciążenia nadawcy."
+    },
+    {
+      "id": "m14-15-q007",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Co robi klient, który ma do wysłania datagramy UDP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Po prostu wysyła datagramy"
+        },
+        {
+          "id": "b",
+          "text": "Pyta serwer, czy jest gotowy"
+        },
+        {
+          "id": "c",
+          "text": "Wykonuje uproszczone trójetapowe uzgadnianie"
+        },
+        {
+          "id": "d",
+          "text": "Wysyła segment SYN synchronizujący rozmowę"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "UDP jest bezpołączeniowy i nie wymaga uzgadniania przed wysłaniem danych."
+    },
+    {
+      "id": "m14-15-q008",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które trzy z podanych pól występują w nagłówku UDP? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rozmiar okna"
+        },
+        {
+          "id": "b",
+          "text": "Długość"
+        },
+        {
+          "id": "c",
+          "text": "Port źródłowy"
+        },
+        {
+          "id": "d",
+          "text": "Numer potwierdzenia"
+        },
+        {
+          "id": "e",
+          "text": "Suma kontrolna"
+        },
+        {
+          "id": "f",
+          "text": "Numer sekwencyjny"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "UDP ma cztery pola: port źródłowy, port docelowy, długość i sumę kontrolną. Nagłówek ma 8 bajtów."
+    },
+    {
+      "id": "m14-15-q009",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Jakie dwie funkcje pełni warstwa transportowa? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identyfikuje aplikację właściwą dla strumienia komunikacji"
+        },
+        {
+          "id": "b",
+          "text": "Śledzi komunikację między aplikacjami hosta źródłowego i docelowego"
+        },
+        {
+          "id": "c",
+          "text": "Wyznacza granice ramek"
+        },
+        {
+          "id": "d",
+          "text": "Sprawdza CRC ramki"
+        },
+        {
+          "id": "e",
+          "text": "Zapewnia interfejs między aplikacjami użytkownika a siecią"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "Warstwa transportowa rozróżnia strumienie aplikacji m.in. numerami portów. Ramki i CRC należą do warstwy łącza danych, a interfejs usług dla aplikacji do warstwy aplikacji."
+    },
+    {
+      "id": "m14-15-q010",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Jaką informację wykorzystuje TCP do odtworzenia właściwej kolejności danych z odebranych segmentów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Numery portów"
+        },
+        {
+          "id": "b",
+          "text": "Numery sekwencyjne"
+        },
+        {
+          "id": "c",
+          "text": "Numery potwierdzeń"
+        },
+        {
+          "id": "d",
+          "text": "Numery fragmentów"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Numery sekwencyjne określają pozycję bajtów w strumieniu TCP."
+    },
+    {
+      "id": "m14-15-q011",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Jakie informacje dodaje nagłówek warstwy transportowej TCP/IP, aby rozróżnić komunikujące się procesy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Informacje o czasie i synchronizacji"
+        },
+        {
+          "id": "b",
+          "text": "Numery portów źródłowego i docelowego"
+        },
+        {
+          "id": "c",
+          "text": "Adresy fizyczne źródła i celu"
+        },
+        {
+          "id": "d",
+          "text": "Logiczne adresy sieciowe źródła i celu"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Porty identyfikują punkty końcowe aplikacji. Adresy IP są w warstwie sieciowej, a MAC w warstwie łącza danych."
+    },
+    {
+      "id": "m14-15-q012",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które dwie cechy opisują komunikację UDP? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mały narzut sprzyja komunikacji o niewielkich opóźnieniach"
+        },
+        {
+          "id": "b",
+          "text": "Protokół śledzi wysłane segmenty"
+        },
+        {
+          "id": "c",
+          "text": "Odbiorca składa uporządkowany strumień przed przekazaniem aplikacji"
+        },
+        {
+          "id": "d",
+          "text": "UDP nie potwierdza odebranych danych"
+        },
+        {
+          "id": "e",
+          "text": "Niepotwierdzone pakiety są automatycznie retransmitowane"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "UDP nie ma potwierdzeń, retransmisji ani porządkowania. Mały narzut nie stanowi gwarancji konkretnego opóźnienia sieci."
+    },
+    {
+      "id": "m14-15-q013",
+      "moduleId": "14-15",
+      "type": "matching",
+      "prompt": "Dopasuj kroki typowego czteroetapowego zamykania połączenia TCP do właściwej kolejności. Zamykanie inicjuje klient.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Krok 1",
+          "answer": "Klient wysyła FIN do serwera"
+        },
+        {
+          "id": "p2",
+          "prompt": "Krok 2",
+          "answer": "Serwer potwierdza FIN klienta przez ACK"
+        },
+        {
+          "id": "p3",
+          "prompt": "Krok 3",
+          "answer": "Serwer wysyła własny FIN do klienta"
+        },
+        {
+          "id": "p4",
+          "prompt": "Krok 4",
+          "answer": "Klient potwierdza FIN serwera przez ACK"
+        }
+      ],
+      "explanation": "Każdy kierunek strumienia jest zamykany niezależnie. FIN oznacza koniec wysyłania w danym kierunku, a ACK go potwierdza. W praktyce niektóre segmenty FIN i ACK mogą być połączone."
+    },
+    {
+      "id": "m14-15-q014",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Która flaga TCP jest używana do potwierdzenia odebranego FIN podczas zamykania połączenia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FIN"
+        },
+        {
+          "id": "b",
+          "text": "ACK"
+        },
+        {
+          "id": "c",
+          "text": "SYN"
+        },
+        {
+          "id": "d",
+          "text": "RST"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "ACK potwierdza odebranie FIN. Druga strona wysyła własny FIN, kiedy kończy wysyłanie danych."
+    },
+    {
+      "id": "m14-15-q015",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Która usługa typowo używa UDP do zapytań klienta, a TCP do transferu stref między serwerami?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HTTP"
+        },
+        {
+          "id": "b",
+          "text": "FTP"
+        },
+        {
+          "id": "c",
+          "text": "DNS"
+        },
+        {
+          "id": "d",
+          "text": "SMTP"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "DNS używa portu 53 w UDP i TCP. Zwykłe zapytania również mogą korzystać z TCP; nie jest on zarezerwowany wyłącznie dla komunikacji serwer–serwer."
+    },
+    {
+      "id": "m14-15-q016",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Które stwierdzenie poprawnie opisuje UDP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Datagramy zawsze idą tą samą drogą i docierają w kolejności"
+        },
+        {
+          "id": "b",
+          "text": "Aplikacje korzystające z UDP są zawsze zawodne"
+        },
+        {
+          "id": "c",
+          "text": "UDP przekazuje odebrane datagramy bez przywracania kolejności ich wysłania"
+        },
+        {
+          "id": "d",
+          "text": "UDP przekazuje dane do sieci dopiero po uzyskaniu gotowości odbiorcy"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "UDP zachowuje granice datagramów, ale nie porządkuje ich w strumień. Ewentualną kolejność i niezawodność musi obsłużyć aplikacja."
+    },
+    {
+      "id": "m14-15-q017",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Jaka kategoria portów jest przypisywana przez IANA na wniosek dla określonej aplikacji?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porty zarejestrowane"
+        },
+        {
+          "id": "b",
+          "text": "Porty prywatne"
+        },
+        {
+          "id": "c",
+          "text": "Porty dynamiczne"
+        },
+        {
+          "id": "d",
+          "text": "Porty źródłowe"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Porty użytkownika, zwane zarejestrowanymi, obejmują 1024–49151. Rejestracja zapewnia uzgodnione przypisanie usługi."
+    },
+    {
+      "id": "m14-15-q018",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które trzy z podanych protokołów warstwy aplikacji tradycyjnie wykorzystują TCP? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "SMTP"
+        },
+        {
+          "id": "b",
+          "text": "FTP"
+        },
+        {
+          "id": "c",
+          "text": "SNMP"
+        },
+        {
+          "id": "d",
+          "text": "HTTP"
+        },
+        {
+          "id": "e",
+          "text": "TFTP"
+        },
+        {
+          "id": "f",
+          "text": "DHCP"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "SMTP, FTP oraz HTTP/1.1 i HTTP/2 używają TCP. HTTP/3 działa przez QUIC nad UDP. TFTP i typowy DHCPv4 korzystają z UDP."
+    },
+    {
+      "id": "m14-15-q019",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które trzy stwierdzenia opisują UDP? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zapewnia podstawowe bezpołączeniowe funkcje warstwy transportowej"
+        },
+        {
+          "id": "b",
+          "text": "Zapewnia połączeniowy szybki transport w warstwie 3"
+        },
+        {
+          "id": "c",
+          "text": "Pozostawia aplikacji dodatkowe mechanizmy niezawodności i obsługi błędów"
+        },
+        {
+          "id": "d",
+          "text": "Ma mały narzut i nie zapewnia porządkowania ani kontroli przepływu"
+        },
+        {
+          "id": "e",
+          "text": "Polega na IP w wykrywaniu błędów danych i ich naprawianiu"
+        },
+        {
+          "id": "f",
+          "text": "Zapewnia zaawansowaną kontrolę przepływu"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "UDP ma własną sumę kontrolną, więc nie polega wyłącznie na aplikacji w wykrywaniu uszkodzeń. Nie zapewnia jednak potwierdzeń, retransmisji ani odtwarzania kolejności. Doprecyzowano błędne uproszczenie źródła."
+    },
+    {
+      "id": "m14-15-q020",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które dwa pola nagłówka TCP nie występują w nagłówku UDP? (Wybierz dwa).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Okno"
+        },
+        {
+          "id": "b",
+          "text": "Suma kontrolna"
+        },
+        {
+          "id": "c",
+          "text": "Port źródłowy"
+        },
+        {
+          "id": "d",
+          "text": "Port docelowy"
+        },
+        {
+          "id": "e",
+          "text": "Numer sekwencyjny"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "e"
+      ],
+      "explanation": "TCP zawiera pole okna i numer sekwencyjny. Porty oraz suma kontrolna występują w obu protokołach."
+    },
+    {
+      "id": "m14-15-q021",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Które pole nagłówka TCP wskazuje stan procesu trójetapowego uzgadniania?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Okno"
+        },
+        {
+          "id": "b",
+          "text": "Pole zarezerwowane"
+        },
+        {
+          "id": "c",
+          "text": "Suma kontrolna"
+        },
+        {
+          "id": "d",
+          "text": "Bity sterujące (flagi)"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Flagi SYN i ACK służą synchronizacji oraz potwierdzaniu podczas ustanawiania połączenia."
+    },
+    {
+      "id": "m14-15-q022",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Dlaczego HTTP/1.1 i HTTP/2 wykorzystują TCP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aby zagwarantować największą szybkość pobierania"
+        },
+        {
+          "id": "b",
+          "text": "Ponieważ HTTP jest protokołem best effort"
+        },
+        {
+          "id": "c",
+          "text": "Ponieważ łatwo tolerują błędy transmisji"
+        },
+        {
+          "id": "d",
+          "text": "Ponieważ wymagają niezawodnego dostarczania danych"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "TCP zapewnia uporządkowany strumień z retransmisją brakujących danych. HTTP/3 zapewnia te funkcje przez QUIC nad UDP."
+    },
+    {
+      "id": "m14-15-q023",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Jakie dwa rodzaje aplikacji dobrze nadają się do użycia UDP? (Wybierz dwa).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wymagające kontroli przepływu w transporcie"
+        },
+        {
+          "id": "b",
+          "text": "Wymagające gwarancji dostarczenia przez sam transport"
+        },
+        {
+          "id": "c",
+          "text": "Samodzielnie obsługujące niezawodność"
+        },
+        {
+          "id": "d",
+          "text": "Wymagające porządkowania segmentów przez transport"
+        },
+        {
+          "id": "e",
+          "text": "Tolerujące pewną utratę danych, ale wrażliwe na opóźnienie"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "e"
+      ],
+      "explanation": "UDP jest odpowiedni, gdy aplikacja sama realizuje potrzebne mechanizmy albo ważniejsze są aktualność danych i mały narzut."
+    },
+    {
+      "id": "m14-15-q024",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Jak wykorzystywane są numery portów podczas enkapsulacji TCP/IP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "UDP nie wymaga portów źródłowego i docelowego"
+        },
+        {
+          "id": "b",
+          "text": "Oba porty są zawsze losowe"
+        },
+        {
+          "id": "c",
+          "text": "Port źródłowy pomaga rozróżniać rozmowy korzystające z tej samej usługi"
+        },
+        {
+          "id": "d",
+          "text": "Port docelowy jest automatyczny i nie można go zmienić"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Klient zwykle używa portu efemerycznego, a serwer portu usługi. Pełne rozróżnienie przepływu uwzględnia też adresy IP, port docelowy i protokół."
+    },
+    {
+      "id": "m14-15-q025",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "W jakich dwóch sytuacjach UDP może być lepszym wyborem niż TCP? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aplikacja wymaga gwarancji integralności, kolejności i braku duplikatów od transportu"
+        },
+        {
+          "id": "b",
+          "text": "Potrzebny jest prosty mechanizm przesyłania z małym opóźnieniem i narzutem"
+        },
+        {
+          "id": "c",
+          "text": "Narzut transmisji nie ma znaczenia"
+        },
+        {
+          "id": "d",
+          "text": "Aplikacja nie wymaga gwarancji dostarczenia przez transport"
+        },
+        {
+          "id": "e",
+          "text": "Porty docelowe są dynamiczne"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "UDP pomija ustanawianie połączenia i transportowe retransmisje. Nie gwarantuje jednak większej szybkości ani mniejszych opóźnień w każdej sieci."
+    },
+    {
+      "id": "m14-15-q026",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Jakie trzy zadania należą do warstwy transportowej? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Spełnianie wymagań niezawodności aplikacji, jeśli są potrzebne"
+        },
+        {
+          "id": "b",
+          "text": "Multipleksowanie strumieni wielu użytkowników lub aplikacji"
+        },
+        {
+          "id": "c",
+          "text": "Identyfikowanie aplikacji i usług obsługujących dane"
+        },
+        {
+          "id": "d",
+          "text": "Kierowanie pakietów do sieci docelowej"
+        },
+        {
+          "id": "e",
+          "text": "Formatowanie danych do postaci zgodnej z odbiorcą"
+        },
+        {
+          "id": "f",
+          "text": "Wykrywanie błędów w ramkach"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Transport rozróżnia aplikacje i strumienie oraz zależnie od protokołu zapewnia niezawodność. Routing, formatowanie i ramki należą do innych warstw."
+    },
+    {
+      "id": "m14-15-q027",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które trzy stwierdzenia opisują początkowy DHCP Discover klienta IPv4 w lokalnym segmencie? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Źródłowy MAC składa się z 48 jedynek"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy IP to 255.255.255.255"
+        },
+        {
+          "id": "c",
+          "text": "Wiadomość pochodzi od serwera oferującego adres"
+        },
+        {
+          "id": "d",
+          "text": "Wiadomość pochodzi od klienta poszukującego adresu"
+        },
+        {
+          "id": "e",
+          "text": "Wiadomość jest rozgłaszana do hostów, a ofertę wysyła serwer DHCP"
+        },
+        {
+          "id": "f",
+          "text": "Wiadomość odbiera wyłącznie serwer DHCP"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Klient wysyła DHCPDISCOVER zwykle z IP 0.0.0.0 do 255.255.255.255 i docelowego MAC FF:FF:FF:FF:FF:FF. Agent relay może przekazać żądanie do odległego serwera. DHCPOFFER może być unicastem lub broadcastem."
+    },
+    {
+      "id": "m14-15-q028",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które dwa protokoły mogą uczestniczyć w procesie wysyłania poczty elektronicznej i odnajdywania serwera odbiorcy? (Wybierz dwa).",
+      "options": [
+        {
+          "id": "a",
+          "text": "HTTP"
+        },
+        {
+          "id": "b",
+          "text": "SMTP"
+        },
+        {
+          "id": "c",
+          "text": "POP"
+        },
+        {
+          "id": "d",
+          "text": "IMAP"
+        },
+        {
+          "id": "e",
+          "text": "DNS"
+        },
+        {
+          "id": "f",
+          "text": "POP3"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "e"
+      ],
+      "explanation": "SMTP przesyła pocztę, a DNS pozwala znaleźć serwer domeny odbiorcy za pomocą rekordów MX. POP3 i IMAP służą dostępowi do odebranej poczty."
+    },
+    {
+      "id": "m14-15-q029",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Które stwierdzenie opisuje SMB (Server Message Block)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Każdy typ wiadomości ma całkowicie inny format"
+        },
+        {
+          "id": "b",
+          "text": "Klient może utrzymywać długotrwałe połączenie z serwerem"
+        },
+        {
+          "id": "c",
+          "text": "SMB nie umożliwia uwierzytelniania sesji"
+        },
+        {
+          "id": "d",
+          "text": "SMB wykorzystuje FTP do komunikacji"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "SMB umożliwia pracę z plikami, katalogami i drukarkami przez utrzymywaną sesję. Obsługuje uwierzytelnianie i nie jest oparty na FTP."
+    },
+    {
+      "id": "m14-15-q030",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Do czego służy żądanie HTTP GET?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do pobrania zasobu, np. strony HTML, z serwera WWW"
+        },
+        {
+          "id": "b",
+          "text": "Do wysyłania informacji o błędach z serwera do klienta"
+        },
+        {
+          "id": "c",
+          "text": "Do wysyłania nowej zawartości do serwera"
+        },
+        {
+          "id": "d",
+          "text": "Do pobierania poczty przez TCP 110"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "GET żąda reprezentacji wskazanego zasobu. Odpowiedź może zawierać HTML lub inne dane."
+    },
+    {
+      "id": "m14-15-q031",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Która warstwa OSI zapewnia interfejs usług między aplikacjami komunikacyjnymi a siecią?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aplikacji"
+        },
+        {
+          "id": "b",
+          "text": "Prezentacji"
+        },
+        {
+          "id": "c",
+          "text": "Sesji"
+        },
+        {
+          "id": "d",
+          "text": "Transportowa"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Warstwa aplikacji jest najbliżej aplikacji użytkownika i zapewnia im usługi komunikacyjne."
+    },
+    {
+      "id": "m14-15-q032",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Autor wysyła dokument z rozdziałem książki na serwer plików wydawnictwa. Jaki model komunikacji jest używany?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Peer-to-peer"
+        },
+        {
+          "id": "b",
+          "text": "Master–slave"
+        },
+        {
+          "id": "c",
+          "text": "Klient–serwer"
+        },
+        {
+          "id": "d",
+          "text": "Punkt–punkt"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Aplikacja autora jest klientem, a serwer wydawnictwa udostępnia usługę przechowywania plików."
+    },
+    {
+      "id": "m14-15-q033",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Co mają wspólnego modele klient–serwer i peer-to-peer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oba wymagają dedykowanych serwerów"
+        },
+        {
+          "id": "b",
+          "text": "W obu urządzenia pełnią role klienta i serwera"
+        },
+        {
+          "id": "c",
+          "text": "Oba wymagają protokołów TCP/IP"
+        },
+        {
+          "id": "d",
+          "text": "Oba działają wyłącznie w sieciach przewodowych"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "W P2P to samo urządzenie może przyjmować obie role. Dedykowany serwer nie jest konieczny."
+    },
+    {
+      "id": "m14-15-q034",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Z jakim modelem sieciowym kojarzone są eDonkey, eMule, BitTorrent, Bitcoin i LionShare?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Peer-to-peer"
+        },
+        {
+          "id": "b",
+          "text": "Model oparty wyłącznie na klientach"
+        },
+        {
+          "id": "c",
+          "text": "Master–slave"
+        },
+        {
+          "id": "d",
+          "text": "Punkt–punkt"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "W P2P uczestnicy wymieniają zasoby bez konieczności korzystania z jednego dedykowanego serwera danych."
+    },
+    {
+      "id": "m14-15-q035",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Jaki protokół współdzielenia zasobów wykorzystują aplikacje takie jak WireShare, BearShare i Shareaza?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ethernet"
+        },
+        {
+          "id": "b",
+          "text": "Gnutella"
+        },
+        {
+          "id": "c",
+          "text": "POP"
+        },
+        {
+          "id": "d",
+          "text": "SMTP"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Gnutella jest protokołem wyszukiwania i wymiany zasobów w sieciach peer-to-peer."
+    },
+    {
+      "id": "m14-15-q036",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Jaka jest kluczowa cecha modelu peer-to-peer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Łączność bezprzewodowa"
+        },
+        {
+          "id": "b",
+          "text": "Sieć społecznościowa bez Internetu"
+        },
+        {
+          "id": "c",
+          "text": "Drukowanie przez dedykowany serwer druku"
+        },
+        {
+          "id": "d",
+          "text": "Udostępnianie zasobów bez dedykowanego serwera"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Urządzenia P2P mogą samodzielnie udostępniać zasoby innym uczestnikom."
+    },
+    {
+      "id": "m14-15-q037",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Funkcje których trzech warstw OSI obejmuje warstwa aplikacji TCP/IP? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fizycznej"
+        },
+        {
+          "id": "b",
+          "text": "Sesji"
+        },
+        {
+          "id": "c",
+          "text": "Sieciowej"
+        },
+        {
+          "id": "d",
+          "text": "Prezentacji"
+        },
+        {
+          "id": "e",
+          "text": "Łącza danych"
+        },
+        {
+          "id": "f",
+          "text": "Transportowej"
+        },
+        {
+          "id": "g",
+          "text": "Aplikacji"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d",
+        "g"
+      ],
+      "explanation": "Warstwa aplikacji TCP/IP odpowiada trzem górnym warstwom OSI: aplikacji, prezentacji i sesji."
+    },
+    {
+      "id": "m14-15-q038",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Który przykład ilustruje model klient–serwer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Użytkownik pobiera plik znajomego przez eMule"
+        },
+        {
+          "id": "b",
+          "text": "Komputer wysyła ARP, aby poznać MAC odbiorcy"
+        },
+        {
+          "id": "c",
+          "text": "Użytkownik drukuje na drukarce udostępnionej przez komputer kolegi"
+        },
+        {
+          "id": "d",
+          "text": "Komputer wysyła zapytanie DNS po wpisaniu www.cisco.com w przeglądarce"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Resolver DNS działa jako klient serwera DNS. Pozostałe przykłady przedstawiają P2P lub mechanizm rozwiązywania adresów lokalnych."
+    },
+    {
+      "id": "m14-15-q039",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Która warstwa modelu TCP/IP obejmuje formatowanie, kompresowanie i szyfrowanie danych?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Internetu"
+        },
+        {
+          "id": "b",
+          "text": "Sesji"
+        },
+        {
+          "id": "c",
+          "text": "Prezentacji"
+        },
+        {
+          "id": "d",
+          "text": "Aplikacji"
+        },
+        {
+          "id": "e",
+          "text": "Dostępu do sieci"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "TCP/IP łączy funkcje warstw OSI aplikacji, prezentacji i sesji w swojej warstwie aplikacji."
+    },
+    {
+      "id": "m14-15-q040",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Która cecha SMB ułatwia stałą pracę z zasobami serwera w porównaniu z typowym przesyłaniem plików przez FTP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tylko SMB przesyła dane w obu kierunkach"
+        },
+        {
+          "id": "b",
+          "text": "Tylko SMB tworzy dwa równoczesne połączenia, aby przyspieszyć przesyłanie"
+        },
+        {
+          "id": "c",
+          "text": "SMB używa TCP, a FTP UDP"
+        },
+        {
+          "id": "d",
+          "text": "Klient SMB może utrzymywać długotrwałe połączenie z serwerem"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "SMB pozwala korzystać z zasobów sieciowych podobnie jak z lokalnych. FTP także używa TCP i może utrzymywać połączenie sterujące; typowo osobno zestawia połączenia danych."
+    },
+    {
+      "id": "m14-15-q041",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Firma zamawia hosting stron WWW, transfer plików i pocztę. Które trzy protokoły odpowiadają tym usługom? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "FTP"
+        },
+        {
+          "id": "b",
+          "text": "HTTP"
+        },
+        {
+          "id": "c",
+          "text": "DNS"
+        },
+        {
+          "id": "d",
+          "text": "SNMP"
+        },
+        {
+          "id": "e",
+          "text": "DHCP"
+        },
+        {
+          "id": "f",
+          "text": "SMTP"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "f"
+      ],
+      "explanation": "HTTP obsługuje WWW, FTP przesyłanie plików, a SMTP wysyłanie poczty."
+    },
+    {
+      "id": "m14-15-q042",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Który protokół warstwy aplikacji wykorzystuje metody GET, PUT i POST?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DNS"
+        },
+        {
+          "id": "b",
+          "text": "DHCP"
+        },
+        {
+          "id": "c",
+          "text": "SMTP"
+        },
+        {
+          "id": "d",
+          "text": "HTTP"
+        },
+        {
+          "id": "e",
+          "text": "POP3"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "GET pobiera reprezentację zasobu, PUT tworzy lub zastępuje zasób, a POST przekazuje dane do przetworzenia."
+    },
+    {
+      "id": "m14-15-q043",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Jaką informację przechowuje rekord DNS MX?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nazwę FQDN aliasu identyfikującego usługę"
+        },
+        {
+          "id": "b",
+          "text": "Adres IP dla wpisu FQDN"
+        },
+        {
+          "id": "c",
+          "text": "Nazwę serwera pocztowego obsługującego domenę oraz jego preferencję"
+        },
+        {
+          "id": "d",
+          "text": "Adres IP autorytatywnego serwera DNS"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "MX wskazuje nazwę wymiennika poczty i liczbę określającą preferencję. Jego IP uzyskuje się oddzielnie z rekordów A lub AAAA."
+    },
+    {
+      "id": "m14-15-q044",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które trzy protokoły działają w warstwie aplikacji TCP/IP? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "ARP"
+        },
+        {
+          "id": "b",
+          "text": "TCP"
+        },
+        {
+          "id": "c",
+          "text": "UDP"
+        },
+        {
+          "id": "d",
+          "text": "FTP"
+        },
+        {
+          "id": "e",
+          "text": "POP3"
+        },
+        {
+          "id": "f",
+          "text": "DHCP"
+        }
+      ],
+      "correctOptionIds": [
+        "d",
+        "e",
+        "f"
+      ],
+      "explanation": "FTP, POP3 i DHCP świadczą usługi aplikacyjne. TCP i UDP należą do warstwy transportowej; ARP obsługuje lokalne rozwiązywanie adresów przy warstwie dostępu do sieci."
+    },
+    {
+      "id": "m14-15-q045",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Który protokół umożliwia klientowi bezpieczną komunikację z serwerem WWW?",
+      "options": [
+        {
+          "id": "a",
+          "text": "SMTP"
+        },
+        {
+          "id": "b",
+          "text": "SMB"
+        },
+        {
+          "id": "c",
+          "text": "IMAP"
+        },
+        {
+          "id": "d",
+          "text": "HTTPS"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "HTTPS chroni komunikację HTTP za pomocą TLS, zapewniając szyfrowanie, integralność i uwierzytelnienie serwera."
+    },
+    {
+      "id": "m14-15-q046",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Jakie aplikacje pozwalają hostom jednocześnie występować jako klient i serwer w wymianie zasobów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aplikacje wyłącznie klient–serwer"
+        },
+        {
+          "id": "b",
+          "text": "Aplikacje pocztowe"
+        },
+        {
+          "id": "c",
+          "text": "Aplikacje P2P"
+        },
+        {
+          "id": "d",
+          "text": "Usługi uwierzytelniania"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Uczestnik P2P może pobierać zasoby i jednocześnie udostępniać własne innym uczestnikom."
+    },
+    {
+      "id": "m14-15-q047",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które dwie cechy opisują sieci peer-to-peer w podstawowym modelu współdzielenia zasobów? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Łatwa centralna skalowalność administracji"
+        },
+        {
+          "id": "b",
+          "text": "Jednokierunkowy przepływ danych"
+        },
+        {
+          "id": "c",
+          "text": "Zdecentralizowane zasoby"
+        },
+        {
+          "id": "d",
+          "text": "Scentralizowane konta użytkowników"
+        },
+        {
+          "id": "e",
+          "text": "Udostępnianie zasobów bez dedykowanego serwera"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "e"
+      ],
+      "explanation": "Zasoby są rozproszone między uczestnikami. Podstawowe P2P nie wymaga centralnego serwera ani centralnych kont."
+    },
+    {
+      "id": "m14-15-q048",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Który scenariusz opisuje funkcję warstwy transportowej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fabrycznie zapisany identyfikator telefonu VoIP jest adresem transportowym"
+        },
+        {
+          "id": "b",
+          "text": "Film i dźwięk są kodowane w nagłówku transportowym"
+        },
+        {
+          "id": "c",
+          "text": "Dwa okna przeglądarki korzystają z oddzielnych połączeń, a warstwa transportowa kieruje dane do właściwego połączenia aplikacji"
+        },
+        {
+          "id": "d",
+          "text": "Warstwa transportowa formatuje stronę do rozmiaru ekranu"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Porty i adresy punktów końcowych pozwalają rozróżniać połączenia. Przypisanie danych do konkretnej karty lub okna realizuje przeglądarka, nie sam TCP."
+    },
+    {
+      "id": "m14-15-q049",
+      "moduleId": "14-15",
+      "type": "multiple_select",
+      "prompt": "Które trzy warstwy OSI zapewniają funkcje podobne do warstwy aplikacji TCP/IP? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fizyczna"
+        },
+        {
+          "id": "b",
+          "text": "Sesji"
+        },
+        {
+          "id": "c",
+          "text": "Transportowa"
+        },
+        {
+          "id": "d",
+          "text": "Aplikacji"
+        },
+        {
+          "id": "e",
+          "text": "Prezentacji"
+        },
+        {
+          "id": "f",
+          "text": "Łącza danych"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Warstwa aplikacji TCP/IP obejmuje funkcje aplikacji, prezentacji i sesji modelu OSI."
+    },
+    {
+      "id": "m14-15-q050",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Komputer wysyła dane do serwera WWW. Okno TCP wynosi 6000 bajtów, a każdy segment zawiera 1500 bajtów danych. Numer pierwszego bajtu danych to 1. Jaki numer ACK wyśle serwer po odebraniu 2 kolejnych segmentów bez luk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3001"
+        },
+        {
+          "id": "b",
+          "text": "6001"
+        },
+        {
+          "id": "c",
+          "text": "4500"
+        },
+        {
+          "id": "d",
+          "text": "6000"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "ACK wskazuje następny oczekiwany bajt: 1 + 2 × 1500 = 3001. Przyjęto rozmiar danych segmentu, bez nagłówków, i początkową numerację podaną w pytaniu."
+    },
+    {
+      "id": "m14-15-q051",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Komputer wysyła dane do serwera WWW. Okno TCP wynosi 6000 bajtów, a każdy segment zawiera 1500 bajtów danych. Numer pierwszego bajtu danych to 1. Jaki numer ACK wyśle serwer po odebraniu 3 kolejnych segmentów bez luk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4501"
+        },
+        {
+          "id": "b",
+          "text": "6001"
+        },
+        {
+          "id": "c",
+          "text": "6000"
+        },
+        {
+          "id": "d",
+          "text": "4500"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "ACK wskazuje następny oczekiwany bajt: 1 + 3 × 1500 = 4501. Przyjęto rozmiar danych segmentu, bez nagłówków, i początkową numerację podaną w pytaniu."
+    },
+    {
+      "id": "m14-15-q052",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Komputer wysyła dane do serwera WWW. Okno TCP wynosi 6000 bajtów, a każdy segment zawiera 1500 bajtów danych. Numer pierwszego bajtu danych to 1. Jaki numer ACK wyśle serwer po odebraniu 4 kolejnych segmentów bez luk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6001"
+        },
+        {
+          "id": "b",
+          "text": "3001"
+        },
+        {
+          "id": "c",
+          "text": "1501"
+        },
+        {
+          "id": "d",
+          "text": "1500"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "ACK wskazuje następny oczekiwany bajt: 1 + 4 × 1500 = 6001. Przyjęto rozmiar danych segmentu, bez nagłówków, i początkową numerację podaną w pytaniu."
+    },
+    {
+      "id": "m14-15-q053",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Klient wysyła początkowe żądanie usługi TFTP. Jaki jest jej standardowy numer portu docelowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "69"
+        },
+        {
+          "id": "b",
+          "text": "67"
+        },
+        {
+          "id": "c",
+          "text": "53"
+        },
+        {
+          "id": "d",
+          "text": "80"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "UDP 69 służy początkowemu żądaniu TFTP; dalsza wymiana używa identyfikatorów transferu, czyli innych portów."
+    },
+    {
+      "id": "m14-15-q054",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Klient wysyła początkowe żądanie usługi FTP — połączenie sterujące. Jaki jest jej standardowy numer portu docelowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "69"
+        },
+        {
+          "id": "c",
+          "text": "67"
+        },
+        {
+          "id": "d",
+          "text": "80"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "FTP używa TCP 21 do poleceń. Połączenie danych jest zestawiane osobno."
+    },
+    {
+      "id": "m14-15-q055",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Klient wysyła początkowe żądanie usługi SSH. Jaki jest jej standardowy numer portu docelowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "69"
+        },
+        {
+          "id": "c",
+          "text": "67"
+        },
+        {
+          "id": "d",
+          "text": "80"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "SSH standardowo korzysta z TCP 22."
+    },
+    {
+      "id": "m14-15-q056",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Klient wysyła początkowe żądanie usługi HTTP. Jaki jest jej standardowy numer portu docelowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "80"
+        },
+        {
+          "id": "b",
+          "text": "67"
+        },
+        {
+          "id": "c",
+          "text": "53"
+        },
+        {
+          "id": "d",
+          "text": "69"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Standardowy port HTTP to 80."
+    },
+    {
+      "id": "m14-15-q057",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Klient wysyła początkowe żądanie usługi POP3 bez TLS. Jaki jest jej standardowy numer portu docelowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "110"
+        },
+        {
+          "id": "b",
+          "text": "67"
+        },
+        {
+          "id": "c",
+          "text": "53"
+        },
+        {
+          "id": "d",
+          "text": "69"
+        },
+        {
+          "id": "e",
+          "text": "443"
+        },
+        {
+          "id": "f",
+          "text": "161"
+        },
+        {
+          "id": "g",
+          "text": "80"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "POP3 standardowo używa TCP 110. POP3 z niejawnym TLS korzysta z 995."
+    },
+    {
+      "id": "m14-15-q058",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Klient wysyła początkowe żądanie usługi Telnet. Jaki jest jej standardowy numer portu docelowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "443"
+        },
+        {
+          "id": "c",
+          "text": "161"
+        },
+        {
+          "id": "d",
+          "text": "110"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Telnet standardowo używa TCP 23."
+    },
+    {
+      "id": "m14-15-q059",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Klient wysyła początkowe żądanie usługi SNMP — zapytanie do agenta. Jaki jest jej standardowy numer portu docelowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "161"
+        },
+        {
+          "id": "b",
+          "text": "443"
+        },
+        {
+          "id": "c",
+          "text": "110"
+        },
+        {
+          "id": "d",
+          "text": "80"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Zapytania SNMP typowo używają UDP 161. Powiadomienia trap są wysyłane do UDP 162."
+    },
+    {
+      "id": "m14-15-q060",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Klient wysyła początkowe żądanie usługi SMTP — przesyłanie poczty między serwerami. Jaki jest jej standardowy numer portu docelowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "443"
+        },
+        {
+          "id": "c",
+          "text": "161"
+        },
+        {
+          "id": "d",
+          "text": "110"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Serwery SMTP przesyłają pocztę na TCP 25. Zgłaszanie poczty przez klienta zwykle używa 587 lub 465."
+    },
+    {
+      "id": "m14-15-q061",
+      "moduleId": "14-15",
+      "type": "single_select",
+      "prompt": "Klient wysyła początkowe żądanie usługi HTTPS. Jaki jest jej standardowy numer portu docelowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "443"
+        },
+        {
+          "id": "b",
+          "text": "161"
+        },
+        {
+          "id": "c",
+          "text": "110"
+        },
+        {
+          "id": "d",
+          "text": "80"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "HTTPS standardowo korzysta z portu 443: TCP dla HTTP/1.1 i HTTP/2, a UDP dla HTTP/3 przez QUIC."
+    }
+  ]
+}
