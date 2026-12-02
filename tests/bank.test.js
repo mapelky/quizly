@@ -81,3 +81,23 @@ test('rejects non-text and oversized descriptions', () => {
     assert.throws(() => parseBank(JSON.stringify({ version: 1, description, questions: [] })));
   }
 });
+
+
+test('imports all 76 modules 8–10 questions and selects this checkpoint independently', async () => {
+  const files = ['questions.json', 'questions-4-7.json', 'questions-final-exam.json', 'questions-8-10.json'];
+  const banks = await Promise.all(files.map(file => readFile(new URL(`../public/${file}`, import.meta.url), 'utf8').then(parseBank)));
+  const networks = banks[3];
+  assert.deepEqual(networks.questions.map(q => q.id), Array.from({ length: 76 }, (_, i) => `m8-10-q${String(i + 1).padStart(3, '0')}`));
+  assert.ok(networks.questions.every(q => q.moduleId === '8-10'));
+  assert.equal(networks.questions.filter(q => q.type === 'single_select').length, 63);
+  assert.equal(networks.questions.filter(q => q.type === 'multiple_select').length, 7);
+  assert.equal(networks.questions.filter(q => q.type === 'matching').length, 6);
+  const merged = banks.reduce(mergeBanks);
+  assert.equal(merged.questions.length, 384);
+  assert.equal(selectQuestions(merged.questions, '8-10', 100).length, 76);
+  assert.equal(selectQuestions(merged.questions, '8-10', 40).length, 40);
+  for (const q of networks.questions) {
+    const answer = q.type === 'matching' ? Object.fromEntries(q.pairs.map(pair => [pair.id, pair.answer])) : q.correctOptionIds;
+    assert.ok(isCorrect(q, answer), q.id);
+  }
+});

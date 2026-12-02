@@ -20,6 +20,7 @@ export const modules = [
 
 modules.push({ id: '1-3', title: 'Łączność i komunikacja', description: 'Sprawdzian z modułów 1–3: podstawy sieci, konfiguracja urządzeń oraz protokoły i modele komunikacji.' });
 modules.push({ id: '4-7', title: 'Pojęcia Ethernet', description: 'Sprawdzian z modułów 4–7: warstwa fizyczna, systemy liczbowe, warstwa łącza danych i przełączanie Ethernet.' });
+modules.push({ id: '8-10', title: 'Komunikacja między sieciami', description: 'Sprawdzian z modułów 8–10: warstwa sieciowa, ARP, IPv6 Neighbor Discovery i konfiguracja routerów.' });
 modules.push({ id: 'final', title: 'Egzamin końcowy', description: 'Final Exam CCNA 1 v7: pytania z całego kursu Introduction to Networks.' });
 
 export function questionCount(count) {

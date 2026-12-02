@@ -36,7 +36,7 @@ export default function App() {
           savedBank = parseBank(saved);
         }
       } catch { storageNotice = 'Nie udało się odczytać zapisanych pytań. Wyświetlamy dostępną bazę.'; }
-      for (const path of ['/questions.json', '/questions-4-7.json', '/questions-final-exam.json']) {
+      for (const path of ['/questions.json', '/questions-4-7.json', '/questions-8-10.json', '/questions-final-exam.json']) {
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 10_000);
         try {
@@ -101,7 +101,7 @@ export default function App() {
 
         <div className="module-workspace">
           <nav className="module-list" aria-label="Wybierz moduł">
-            {modules.filter(module => module.id === '1-3' || module.id === '4-7' || module.id === 'final').map(module => <Button key={module.id} variant="ghost" className={`module-option ${moduleId === module.id ? 'selected' : ''}`} aria-pressed={moduleId === module.id} onPress={() => setModuleId(module.id)}>
+            {modules.filter(module => module.id === '1-3' || module.id === '4-7' || module.id === '8-10' || module.id === 'final').map(module => <Button key={module.id} variant="ghost" className={`module-option ${moduleId === module.id ? 'selected' : ''}`} aria-pressed={moduleId === module.id} onPress={() => setModuleId(module.id)}>
               <span className="module-number">{String(module.id).padStart(2, '0')}</span><span>{module.title}</span><span className="module-count" aria-hidden="true">{counts.get(module.id)}</span><span className="visually-hidden">{questionCount(counts.get(module.id))}</span>
             </Button>)}
           </nav>

@@ -1,0 +1,2276 @@
+{
+  "version": 1,
+  "description": "CCNA 1 v7 — moduły 8–10: komunikacja między sieciami. 76 pytań po polsku na podstawie ITExamAnswers, odczytanych przez Computer Use 2 grudnia 2026 r. Zawiera poprawne odpowiedzi i wyjaśnienia.",
+  "questions": [
+    {
+      "id": "m8-10-q001",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Którą informację z nagłówka IP wykorzystuje router do przekazania pakietu do sieci docelowej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Źródłowy adres IP"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy adres IP"
+        },
+        {
+          "id": "c",
+          "text": "Źródłowy adres warstwy łącza danych"
+        },
+        {
+          "id": "d",
+          "text": "Docelowy adres warstwy łącza danych"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Router wyszukuje trasę na podstawie docelowego adresu IP pakietu."
+    },
+    {
+      "id": "m8-10-q002",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jak host dostarcza pakiet do urządzenia w tej samej sieci LAN?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wysyła pakiet do bramy domyślnej i zależnie od odpowiedzi może wysłać go bezpośrednio"
+        },
+        {
+          "id": "b",
+          "text": "Wysyła pakiet bezpośrednio do hosta docelowego"
+        },
+        {
+          "id": "c",
+          "text": "Najpierw wysyła pakiet do bramy, która przekazuje go do hosta"
+        },
+        {
+          "id": "d",
+          "text": "Wysyła pakiet wyłącznie do bramy domyślnej"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Adres i maska pozwalają rozpoznać lokalny cel. Ramka jest adresowana do hosta docelowego, bez pośrednictwa routera."
+    },
+    {
+      "id": "m8-10-q003",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Router odebrał pakiet przez GigabitEthernet0/0 i ustalił, że należy przekazać go przez GigabitEthernet0/1. Co zrobi następnie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wyśle pakiet bezpośrednio przez GigabitEthernet0/1"
+        },
+        {
+          "id": "b",
+          "text": "Utworzy nową ramkę Ethernet warstwy 2"
+        },
+        {
+          "id": "c",
+          "text": "Sprawdzi pamięć ARP, aby ustalić docelowy adres IP"
+        },
+        {
+          "id": "d",
+          "text": "Ponownie przeszuka tablicę routingu"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Przed wysłaniem router enkapsuluje pakiet w nową ramkę odpowiednią dla interfejsu wyjściowego."
+    },
+    {
+      "id": "m8-10-q004",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Który adres IPv4 można wykorzystać do sprawdzenia interfejsu pętli zwrotnej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "126.0.0.1"
+        },
+        {
+          "id": "b",
+          "text": "127.0.0.0"
+        },
+        {
+          "id": "c",
+          "text": "126.0.0.0"
+        },
+        {
+          "id": "d",
+          "text": "127.0.0.1"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "127.0.0.1 jest adresem pętli zwrotnej. Cały zakres 127.0.0.0/8 jest przeznaczony do tego celu."
+    },
+    {
+      "id": "m8-10-q005",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Komputer komunikuje się z urządzeniami lokalnymi, ale nie z sieciami zdalnymi. Jaka jest najbardziej prawdopodobna przyczyna?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uszkodzony kabel"
+        },
+        {
+          "id": "b",
+          "text": "Niepoprawny adres IP"
+        },
+        {
+          "id": "c",
+          "text": "Niepoprawna maska podsieci"
+        },
+        {
+          "id": "d",
+          "text": "Niepoprawny adres bramy domyślnej"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Brama domyślna jest potrzebna do komunikacji poza lokalną podsiecią."
+    },
+    {
+      "id": "m8-10-q006",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które stwierdzenie opisuje cechę protokołu IP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enkapsulacja IP zależy od medium transmisyjnego"
+        },
+        {
+          "id": "b",
+          "text": "IP polega na usługach warstwy 2 do kontroli błędów transmisji"
+        },
+        {
+          "id": "c",
+          "text": "Podczas enkapsulacji IP wykorzystywane są adresy MAC"
+        },
+        {
+          "id": "d",
+          "text": "Obsługa brakujących i nieuporządkowanych pakietów należy do protokołów wyższych warstw"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "IP oferuje dostarczanie typu best effort. Nie zapewnia retransmisji ani porządkowania pakietów; może to zapewnić np. TCP."
+    },
+    {
+      "id": "m8-10-q007",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Dlaczego w IPv6 nie jest konieczne stosowanie NAT w celu oszczędzania adresów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zintegrowane zabezpieczenia eliminują potrzebę ukrywania adresów"
+        },
+        {
+          "id": "b",
+          "text": "Ogromna przestrzeń adresowa pozwala przydzielać urządzeniom globalne adresy IPv6"
+        },
+        {
+          "id": "c",
+          "text": "Nagłówek IPv6 rozwiązuje problemy wynikające z NAT"
+        },
+        {
+          "id": "d",
+          "text": "Większa liczba tras usuwa potrzebę translacji adresów"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "IPv6 ma 128-bitową przestrzeń adresową, więc NAT nie jest potrzebny jako sposób ograniczania zużycia publicznych adresów."
+    },
+    {
+      "id": "m8-10-q008",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Który parametr preferuje router przy porównywaniu tras do tej samej sieci, pochodzących z tego samego protokołu routingu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Niższą wartość metryki"
+        },
+        {
+          "id": "b",
+          "text": "Niższy adres IP bramy"
+        },
+        {
+          "id": "c",
+          "text": "Wyższą wartość metryki"
+        },
+        {
+          "id": "d",
+          "text": "Wyższy adres IP bramy"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dla porównywalnych tras danego protokołu niższa metryka oznacza lepszą trasę. Najdłuższe dopasowanie prefiksu i odległość administracyjna mają inne role w wyborze trasy."
+    },
+    {
+      "id": "m8-10-q009",
+      "moduleId": "8-10",
+      "type": "multiple_select",
+      "prompt": "Jakie dwie usługi zapewnia warstwa sieciowa modelu OSI? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wykrywanie błędów"
+        },
+        {
+          "id": "b",
+          "text": "Wyznaczanie tras do celu"
+        },
+        {
+          "id": "c",
+          "text": "Enkapsulację jednostek PDU warstwy transportowej"
+        },
+        {
+          "id": "d",
+          "text": "Umieszczanie ramek w medium"
+        },
+        {
+          "id": "e",
+          "text": "Wykrywanie kolizji"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ],
+      "explanation": "Warstwa sieciowa enkapsuluje segmenty lub datagramy w pakiety oraz zapewnia adresowanie i routing."
+    },
+    {
+      "id": "m8-10-q010",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Dlaczego należy skonfigurować bramę domyślną na przełączniku warstwy 2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hosty korzystają z przełącznika jako bramy"
+        },
+        {
+          "id": "b",
+          "text": "Jest wymagana dla każdego połączenia Telnet i SSH"
+        },
+        {
+          "id": "c",
+          "text": "Przełącznik może dzięki niej wysyłać własne pakiety do sieci zdalnych"
+        },
+        {
+          "id": "d",
+          "text": "Wskazuje następny skok dla całego ruchu przechodzącego przez przełącznik"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Brama służy ruchowi zarządzania generowanemu przez przełącznik, np. odpowiedziom dla administratora z innej podsieci."
+    },
+    {
+      "id": "m8-10-q011",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje protokół IP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jest bezpołączeniowy"
+        },
+        {
+          "id": "b",
+          "text": "Zależy od medium transmisyjnego"
+        },
+        {
+          "id": "c",
+          "text": "Segmentuje dane użytkownika"
+        },
+        {
+          "id": "d",
+          "text": "Zapewnia niezawodne dostarczanie od końca do końca"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "IP nie ustanawia połączenia przed wysłaniem pakietu i nie gwarantuje jego dostarczenia."
+    },
+    {
+      "id": "m8-10-q012",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole nagłówka IPv4 zapobiega nieograniczonemu krążeniu pakietu w sieci?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Time to Live (TTL)"
+        },
+        {
+          "id": "b",
+          "text": "Numer sekwencyjny"
+        },
+        {
+          "id": "c",
+          "text": "Numer potwierdzenia"
+        },
+        {
+          "id": "d",
+          "text": "Differentiated Services"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Każdy router zmniejsza TTL. Po wyczerpaniu wartości pakiet jest odrzucany."
+    },
+    {
+      "id": "m8-10-q013",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jaką korzyść zapewnia uproszczony nagłówek IPv6 w porównaniu z IPv4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mniejszy rozmiar nagłówka"
+        },
+        {
+          "id": "b",
+          "text": "Ograniczone przetwarzanie sumy kontrolnej"
+        },
+        {
+          "id": "c",
+          "text": "Mniejsze adresy IP"
+        },
+        {
+          "id": "d",
+          "text": "Sprawniejsze przetwarzanie pakietów"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Stały układ nagłówka IPv6 i brak sumy kontrolnej nagłówka upraszczają przetwarzanie. Podstawowy nagłówek IPv6 ma 40 bajtów, a nie mniej niż IPv4."
+    },
+    {
+      "id": "m8-10-q014",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole nagłówka IPv4 wskazuje protokół wyższej warstwy przenoszony w pakiecie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Protocol"
+        },
+        {
+          "id": "b",
+          "text": "Identification"
+        },
+        {
+          "id": "c",
+          "text": "Version"
+        },
+        {
+          "id": "d",
+          "text": "Differentiated Services"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pole Protocol identyfikuje np. TCP (6), UDP (17) lub ICMP (1)."
+    },
+    {
+      "id": "m8-10-q015",
+      "moduleId": "8-10",
+      "type": "matching",
+      "prompt": "Na podstawie tablicy routingu dopasuj docelowy adres IP pakietu do interfejsu wyjściowego routera.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "172.17.6.15",
+          "answer": "FastEthernet0/0"
+        },
+        {
+          "id": "p2",
+          "prompt": "172.17.14.8",
+          "answer": "FastEthernet0/1"
+        },
+        {
+          "id": "p3",
+          "prompt": "172.17.12.10",
+          "answer": "FastEthernet1/0"
+        },
+        {
+          "id": "p4",
+          "prompt": "172.17.10.5",
+          "answer": "FastEthernet1/1"
+        },
+        {
+          "id": "p5",
+          "prompt": "172.17.8.20",
+          "answer": "Serial0/0/0"
+        }
+      ],
+      "explanation": "Router wybiera najdłuższy pasujący prefiks. Dla 172.17.8.20 korzysta z trasy domyślnej przez Serial0/0/0.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA-v7-Modul-8-10_Qns-15-Exten-exhibit-1594760765.9811.png",
+        "alt": "Tablica routingu z trasami do sieci 172.17.0.0 i trasą domyślną"
+      }
+    },
+    {
+      "id": "m8-10-q016",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Co potwierdza pomyślny test pętli zwrotnej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Poprawne działanie stosu TCP/IP"
+        },
+        {
+          "id": "b",
+          "text": "Łączność od końca do końca"
+        },
+        {
+          "id": "c",
+          "text": "Poprawne działanie DHCP"
+        },
+        {
+          "id": "d",
+          "text": "Sprawność kabla Ethernet"
+        },
+        {
+          "id": "e",
+          "text": "Poprawny adres IP w sieci lokalnej"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Ping 127.0.0.1 testuje lokalny stos TCP/IP. Nie potwierdza sprawności kabla ani fizycznej karty sieciowej."
+    },
+    {
+      "id": "m8-10-q017",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jaki rodzaj wpisu w tablicy routingu zwykle zawiera adres następnego skoku do sieci docelowej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trasa bezpośrednio połączona"
+        },
+        {
+          "id": "b",
+          "text": "Trasa lokalna"
+        },
+        {
+          "id": "c",
+          "text": "Trasa do sieci zdalnej"
+        },
+        {
+          "id": "d",
+          "text": "Wpisy oznaczone C i L"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Trasa zdalna może wskazywać adres sąsiedniego routera jako następny skok. Trasy lokalne i bezpośrednio połączone go nie potrzebują."
+    },
+    {
+      "id": "m8-10-q018",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które stwierdzenie opisuje sposób kierowania ruchu przez hosta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Host korzysta z lokalnej tablicy routingu zawierającej m.in. trasę pętli zwrotnej, lokalną i domyślną"
+        },
+        {
+          "id": "b",
+          "text": "Host zawsze wysyła ruch do bramy domyślnej"
+        },
+        {
+          "id": "c",
+          "text": "Host przekazuje bramie własne informacje o trasie"
+        },
+        {
+          "id": "d",
+          "text": "Host pyta bramę o najlepszą trasę przed każdym wysłaniem"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Host sprawdza własne trasy i ustala, czy cel jest lokalny, czy wymaga wysłania pakietu przez bramę."
+    },
+    {
+      "id": "m8-10-q019",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole IPv6 pozwala rozpoznać pakiety tego samego strumienia, aby urządzenia mogły traktować je jednakowo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Next Header"
+        },
+        {
+          "id": "b",
+          "text": "Flow Label"
+        },
+        {
+          "id": "c",
+          "text": "Traffic Class"
+        },
+        {
+          "id": "d",
+          "text": "Differentiated Services"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "20-bitowa etykieta Flow Label identyfikuje przepływ. Może wspierać spójne kierowanie pakietów, ale sama nie gwarantuje konkretnej ścieżki."
+    },
+    {
+      "id": "m8-10-q020",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jaką funkcję pełni ARP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ustala adres IP hosta zdalnego"
+        },
+        {
+          "id": "b",
+          "text": "Ustala adres IP hosta lokalnego"
+        },
+        {
+          "id": "c",
+          "text": "Ustala adres MAC hosta zdalnego"
+        },
+        {
+          "id": "d",
+          "text": "Ustala adres MAC urządzenia w sieci lokalnej"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "ARP odwzorowuje adres IPv4 na adres MAC w lokalnym segmencie. Dla celu zdalnego ustala MAC bramy."
+    },
+    {
+      "id": "m8-10-q021",
+      "moduleId": "8-10",
+      "type": "multiple_select",
+      "prompt": "W jakich dwóch sytuacjach przełącznik rozsyła ramkę na porty poza portem wejściowym? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ramka ma rozgłoszeniowy adres docelowy"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy adres MAC jest nieznany przełącznikowi"
+        },
+        {
+          "id": "c",
+          "text": "Źródłowy adres jest rozgłoszeniowy"
+        },
+        {
+          "id": "d",
+          "text": "Źródłowy adres jest multicastowy"
+        },
+        {
+          "id": "e",
+          "text": "Docelowy adres jest znanym adresem unicast"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "Broadcast i nieznany unicast są rozsyłane na uprawnione porty tej samej sieci VLAN, z pominięciem portu wejściowego."
+    },
+    {
+      "id": "m8-10-q022",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jak obsługiwane jest żądanie ARP w sieci lokalnej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Routery przekazują je do innych sieci"
+        },
+        {
+          "id": "b",
+          "text": "Odbierają i analizują je wszystkie urządzenia lokalnego segmentu"
+        },
+        {
+          "id": "c",
+          "text": "Przełączniki odrzucają żądanie"
+        },
+        {
+          "id": "d",
+          "text": "Odbiera je wyłącznie poszukiwane urządzenie"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Żądanie ARP ma docelowy adres MAC broadcast. Odpowiada urządzenie, którego adres IPv4 jest poszukiwany."
+    },
+    {
+      "id": "m8-10-q023",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jaki docelowy adres MAC ma ramka zawierająca żądanie ARP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.0.0.0"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.255"
+        },
+        {
+          "id": "c",
+          "text": "FFFF.FFFF.FFFF"
+        },
+        {
+          "id": "d",
+          "text": "AAAA.AAAA.AAAA"
+        },
+        {
+          "id": "e",
+          "text": "Adres fizyczny poszukiwanego hosta"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Żądanie ARP jest wysyłane jako rozgłoszenie Ethernet do FF:FF:FF:FF:FF:FF."
+    },
+    {
+      "id": "m8-10-q024",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Co robi polecenie arp -d * na komputerze?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usuwa wpisy z pamięci podręcznej ARP"
+        },
+        {
+          "id": "b",
+          "text": "Wyświetla tablicę ARP"
+        },
+        {
+          "id": "c",
+          "text": "Wyświetla szczegóły ARP"
+        },
+        {
+          "id": "d",
+          "text": "Synchronizuje tablicę ARP"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Polecenie usuwa mapowania z pamięci ARP; potrzebne mapowania mogą zostać ponownie poznane."
+    },
+    {
+      "id": "m8-10-q025",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "PC1 wysyła ramkę do PC3. Na podstawie diagramu i tablicy MAC wskaż działanie przełącznika.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Odrzuci ramkę"
+        },
+        {
+          "id": "b",
+          "text": "Wyśle ramkę tylko przez port 2"
+        },
+        {
+          "id": "c",
+          "text": "Wyśle ramkę na wszystkie porty poza portem 4"
+        },
+        {
+          "id": "d",
+          "text": "Wyśle ramkę na wszystkie porty"
+        },
+        {
+          "id": "e",
+          "text": "Wyśle ramkę tylko na porty 1 i 3"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Docelowy MAC nie znajduje się w tablicy. Nieznany unicast jest rozsyłany poza portem wejściowym, którym jest port 4.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2019/12/i275394v1n1_207267.png",
+        "alt": "Komputery PC1–PC4 połączone z przełącznikiem i jego tablica MAC"
+      }
+    },
+    {
+      "id": "m8-10-q026",
+      "moduleId": "8-10",
+      "type": "multiple_select",
+      "prompt": "Które dwa komunikaty IPv6 zastępują funkcje żądania i odpowiedzi ARP? (Wybierz dwa).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anycast"
+        },
+        {
+          "id": "b",
+          "text": "Broadcast"
+        },
+        {
+          "id": "c",
+          "text": "Echo Reply"
+        },
+        {
+          "id": "d",
+          "text": "Echo Request"
+        },
+        {
+          "id": "e",
+          "text": "Neighbor Solicitation"
+        },
+        {
+          "id": "f",
+          "text": "Neighbor Advertisement"
+        }
+      ],
+      "correctOptionIds": [
+        "e",
+        "f"
+      ],
+      "explanation": "IPv6 Neighbor Discovery wykorzystuje komunikaty ICMPv6 NS i NA do ustalania adresów warstwy łącza."
+    },
+    {
+      "id": "m8-10-q027",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jaki jest cel ataku ARP spoofing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zalanie sieci rozgłoszeniami ARP"
+        },
+        {
+          "id": "b",
+          "text": "Zapełnienie tablicy MAC fałszywymi wpisami"
+        },
+        {
+          "id": "c",
+          "text": "Powiązanie adresu IPv4 z niewłaściwym adresem MAC"
+        },
+        {
+          "id": "d",
+          "text": "Przeciążenie hosta żądaniami ARP"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Fałszywe komunikaty ARP zatruwają pamięć podręczną, kierując ruch np. do atakującego."
+    },
+    {
+      "id": "m8-10-q028",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "PC1 chce wysłać pakiet do File_server1 w innej sieci. Czyj adres MAC otrzyma w odpowiedzi ARP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S1"
+        },
+        {
+          "id": "b",
+          "text": "Interfejsu G0/0 routera R1"
+        },
+        {
+          "id": "c",
+          "text": "Interfejsu G0/0 routera R2"
+        },
+        {
+          "id": "d",
+          "text": "S2"
+        },
+        {
+          "id": "e",
+          "text": "File_server1"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "PC1 potrzebuje adresu MAC swojej bramy domyślnej, czyli lokalnego interfejsu G0/0 routera R1.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-11_210907.jpg",
+        "alt": "Topologia PC1, przełączników, routerów R1 i R2 oraz serwera File_server1"
+      }
+    },
+    {
+      "id": "m8-10-q029",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Gdzie przechowywane są odwzorowania adresów IPv4 na adresy MAC?",
+      "options": [
+        {
+          "id": "a",
+          "text": "W tablicy sąsiadów IPv6"
+        },
+        {
+          "id": "b",
+          "text": "W pamięci podręcznej ARP"
+        },
+        {
+          "id": "c",
+          "text": "W tablicy routingu"
+        },
+        {
+          "id": "d",
+          "text": "W tablicy adresów MAC przełącznika"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Pamięć ARP zawiera pary IPv4–MAC. Tablica MAC przełącznika wiąże MAC z portami."
+    },
+    {
+      "id": "m8-10-q030",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Którą informację z nagłówka Ethernet analizuje przełącznik warstwy 2 przy przekazywaniu ramki?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Źródłowy adres MAC"
+        },
+        {
+          "id": "b",
+          "text": "Źródłowy adres IP"
+        },
+        {
+          "id": "c",
+          "text": "Docelowy adres MAC"
+        },
+        {
+          "id": "d",
+          "text": "EtherType"
+        },
+        {
+          "id": "e",
+          "text": "Docelowy adres IP"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Przełącznik wyszukuje docelowy MAC w tablicy przełączania, aby wybrać port wyjściowy."
+    },
+    {
+      "id": "m8-10-q031",
+      "moduleId": "8-10",
+      "type": "matching",
+      "prompt": "Dopasuj polecenia Cisco IOS do ich działania.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Ustawia hasło linii konsoli",
+          "answer": "Router(config-line)# password class"
+        },
+        {
+          "id": "p2",
+          "prompt": "Nadaje nazwę routerowi",
+          "answer": "Router(config)# hostname CL1"
+        },
+        {
+          "id": "p3",
+          "prompt": "Konfiguruje komunikat wyświetlany przy dostępie do routera",
+          "answer": "Router(config)# banner motd #"
+        }
+      ],
+      "explanation": "Hasło linii wymaga także włączenia sprawdzania poleceniem login. W banner motd znak # jest ogranicznikiem treści komunikatu."
+    },
+    {
+      "id": "m8-10-q032",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator skonfigurował baner logowania. Jak najszybciej sprawdzić, czy komunikat się wyświetla?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uruchomić router ponownie"
+        },
+        {
+          "id": "b",
+          "text": "Nacisnąć Ctrl+Z"
+        },
+        {
+          "id": "c",
+          "text": "Wyjść z trybu konfiguracji globalnej"
+        },
+        {
+          "id": "d",
+          "text": "Wyłączyć i włączyć zasilanie"
+        },
+        {
+          "id": "e",
+          "text": "Wyjść z uprzywilejowanego trybu EXEC i nacisnąć Enter"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "Zakończenie sesji i rozpoczęcie nowej pozwala zobaczyć baner bez ponownego uruchamiania urządzenia."
+    },
+    {
+      "id": "m8-10-q033",
+      "moduleId": "8-10",
+      "type": "matching",
+      "prompt": "Dopasuj opis do metody dostępu administracyjnego.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Zdalny dostęp z szyfrowaniem",
+          "answer": "SSH"
+        },
+        {
+          "id": "p2",
+          "prompt": "Preferowany dostęp lokalny poza pasmem",
+          "answer": "Konsola"
+        },
+        {
+          "id": "p3",
+          "prompt": "Zdalny dostęp przez połączenie telefoniczne",
+          "answer": "AUX"
+        },
+        {
+          "id": "p4",
+          "prompt": "Nieszyfrowany dostęp zdalny",
+          "answer": "Telnet"
+        }
+      ],
+      "explanation": "Konsola zapewnia dostęp lokalny bez działającej sieci. SSH szyfruje sesję; Telnet przesyła ją jawnym tekstem."
+    },
+    {
+      "id": "m8-10-q034",
+      "moduleId": "8-10",
+      "type": "matching",
+      "prompt": "Dopasuj fazy uruchamiania routera Cisco do wykonywanych czynności.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Faza 1",
+          "answer": "Wykonanie POST i załadowanie programu bootstrap"
+        },
+        {
+          "id": "p2",
+          "prompt": "Faza 3",
+          "answer": "Odnalezienie i załadowanie konfiguracji startowej"
+        },
+        {
+          "id": "p3",
+          "prompt": "Faza 2",
+          "answer": "Odnalezienie i załadowanie Cisco IOS"
+        }
+      ],
+      "explanation": "Router sprawdza sprzęt i uruchamia bootstrap, ładuje IOS, a następnie konfigurację startową. Brak konfiguracji może uruchomić kreator setup."
+    },
+    {
+      "id": "m8-10-q035",
+      "moduleId": "8-10",
+      "type": "matching",
+      "prompt": "Dopasuj polecenie do trybu urządzenia, w którym jest wprowadzane.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "service password-encryption",
+          "answer": "R1(config)#"
+        },
+        {
+          "id": "p2",
+          "prompt": "enable",
+          "answer": "R1>"
+        },
+        {
+          "id": "p3",
+          "prompt": "copy running-config startup-config",
+          "answer": "R1#"
+        },
+        {
+          "id": "p4",
+          "prompt": "login",
+          "answer": "R1(config-line)#"
+        },
+        {
+          "id": "p5",
+          "prompt": "ip address 192.168.4.4 255.255.255.0",
+          "answer": "R1(config-if)#"
+        }
+      ],
+      "explanation": "Polecenia należą odpowiednio do konfiguracji globalnej, EXEC użytkownika, uprzywilejowanego EXEC, konfiguracji linii i konfiguracji interfejsu."
+    },
+    {
+      "id": "m8-10-q036",
+      "moduleId": "8-10",
+      "type": "multiple_select",
+      "prompt": "Jakie dwie cechy ma pamięć NVRAM? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Przechowuje tablicę routingu"
+        },
+        {
+          "id": "b",
+          "text": "Zachowuje zawartość po wyłączeniu zasilania"
+        },
+        {
+          "id": "c",
+          "text": "Przechowuje konfigurację startową"
+        },
+        {
+          "id": "d",
+          "text": "Przechowuje konfigurację bieżącą"
+        },
+        {
+          "id": "e",
+          "text": "Przechowuje pamięć podręczną ARP"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ],
+      "explanation": "NVRAM jest nieulotna i zwykle przechowuje startup-config. Running-config znajduje się w RAM."
+    },
+    {
+      "id": "m8-10-q037",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Dlaczego router uruchamia tryb setup?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obraz IOS jest uszkodzony"
+        },
+        {
+          "id": "b",
+          "text": "Brakuje pamięci flash"
+        },
+        {
+          "id": "c",
+          "text": "W NVRAM nie znaleziono konfiguracji startowej"
+        },
+        {
+          "id": "d",
+          "text": "Test POST zakończył się błędem"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Brak startup-config powoduje zaoferowanie początkowej konfiguracji urządzenia."
+    },
+    {
+      "id": "m8-10-q038",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jaki skutek ma polecenie ip default-gateway 172.16.100.1 na przełączniku warstwy 2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nadaje interfejsowi SVI adres 172.16.100.1"
+        },
+        {
+          "id": "b",
+          "text": "Umożliwia zarządzanie przełącznikiem z innej sieci"
+        },
+        {
+          "id": "c",
+          "text": "Umożliwia wyłącznie komunikację lokalną"
+        },
+        {
+          "id": "d",
+          "text": "Ogranicza komunikację do samej bramy"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Brama pozwala przełącznikowi odpowiadać na ruch zarządzania z odległych podsieci."
+    },
+    {
+      "id": "m8-10-q039",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jaki skutek ma polecenie transport input ssh w konfiguracji linii VTY?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Włącza klienta SSH"
+        },
+        {
+          "id": "b",
+          "text": "Dopuszcza szyfrowane połączenia zdalne SSH"
+        },
+        {
+          "id": "c",
+          "text": "Wymaga jedynie podania hasła użytkownika"
+        },
+        {
+          "id": "d",
+          "text": "Wymaga własnościowego klienta"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Linie VTY akceptują SSH zamiast Telnet. Pozostałe wymagane elementy konfiguracji SSH i uwierzytelniania należy skonfigurować osobno."
+    },
+    {
+      "id": "m8-10-q040",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Komputer wysyła pakiet do www.cisco.com. Który adres IP na diagramie jest jego bramą domyślną?",
+      "options": [
+        {
+          "id": "a",
+          "text": "172.24.255.17"
+        },
+        {
+          "id": "b",
+          "text": "172.24.1.22"
+        },
+        {
+          "id": "c",
+          "text": "172.20.0.254"
+        },
+        {
+          "id": "d",
+          "text": "172.24.255.4"
+        },
+        {
+          "id": "e",
+          "text": "172.20.1.18"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Bramą jest interfejs routera w tej samej sieci co komputer: 172.20.0.254.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2019/12/i207589v1n1_207589.png",
+        "alt": "Topologia i adresacja komputera wysyłającego pakiet do www.cisco.com"
+      }
+    },
+    {
+      "id": "m8-10-q041",
+      "moduleId": "8-10",
+      "type": "matching",
+      "prompt": "Dopasuj tryb konfiguracji do dostępnego w nim polecenia.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "R1>",
+          "answer": "enable"
+        },
+        {
+          "id": "p2",
+          "prompt": "R1#",
+          "answer": "copy running-config startup-config"
+        },
+        {
+          "id": "p3",
+          "prompt": "R1(config-line)#",
+          "answer": "login"
+        },
+        {
+          "id": "p4",
+          "prompt": "R1(config)#",
+          "answer": "interface fastethernet 0/0"
+        }
+      ],
+      "explanation": "Znak zachęty wskazuje bieżący tryb i dostępne polecenia Cisco IOS."
+    },
+    {
+      "id": "m8-10-q042",
+      "moduleId": "8-10",
+      "type": "multiple_select",
+      "prompt": "Które trzy polecenia konfigurują wymaganie hasła cisco przy dostępie przez konsolę? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "interface fastethernet 0/0"
+        },
+        {
+          "id": "b",
+          "text": "line vty 0 4"
+        },
+        {
+          "id": "c",
+          "text": "line console 0"
+        },
+        {
+          "id": "d",
+          "text": "enable secret cisco"
+        },
+        {
+          "id": "e",
+          "text": "login"
+        },
+        {
+          "id": "f",
+          "text": "password cisco"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "e",
+        "f"
+      ],
+      "explanation": "line console 0 wybiera konsolę, password ustawia hasło linii, a login włącza jego sprawdzanie."
+    },
+    {
+      "id": "m8-10-q043",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Który opis odpowiada bramie domyślnej komputera Host A na diagramie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adres interfejsu Router1 po stronie Internetu"
+        },
+        {
+          "id": "b",
+          "text": "Adres interfejsu Router1 w tej samej sieci LAN co Host A"
+        },
+        {
+          "id": "c",
+          "text": "Adres przełącznika Switch1"
+        },
+        {
+          "id": "d",
+          "text": "Adres urządzenia dostawcy Internetu"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Brama domyślna hosta jest adresem lokalnego interfejsu routera, przez który host dociera do innych sieci.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2019/12/i206397v1n2_206397.png",
+        "alt": "Host A połączony przez Switch1 i Router1 z siecią dostawcy"
+      }
+    },
+    {
+      "id": "m8-10-q044",
+      "moduleId": "8-10",
+      "type": "multiple_select",
+      "prompt": "Jakie dwie funkcje pełni router? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Przekazywanie pakietów"
+        },
+        {
+          "id": "b",
+          "text": "Mikrosegmentacja"
+        },
+        {
+          "id": "c",
+          "text": "Rozwiązywanie nazw domenowych"
+        },
+        {
+          "id": "d",
+          "text": "Wybór ścieżki"
+        },
+        {
+          "id": "e",
+          "text": "Kontrola przepływu"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "Router wybiera drogę na podstawie tablicy routingu i przekazuje pakiety przez odpowiedni interfejs."
+    },
+    {
+      "id": "m8-10-q045",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Która pamięć zostaje zmieniona po wykonaniu copy running-config startup-config?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ROM"
+        },
+        {
+          "id": "b",
+          "text": "RAM"
+        },
+        {
+          "id": "c",
+          "text": "NVRAM"
+        },
+        {
+          "id": "d",
+          "text": "Flash"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Bieżąca konfiguracja jest zapisywana jako startup-config w nieulotnej pamięci NVRAM."
+    },
+    {
+      "id": "m8-10-q046",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Co może być skutkiem błędnego adresu bramy domyślnej na hoście?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Brak komunikacji z hostami lokalnymi"
+        },
+        {
+          "id": "b",
+          "text": "Przełącznik nie przekazuje ramek hosta"
+        },
+        {
+          "id": "c",
+          "text": "Host używa ARP do znalezienia poprawnej bramy"
+        },
+        {
+          "id": "d",
+          "text": "Brak komunikacji z sieciami zdalnymi"
+        },
+        {
+          "id": "e",
+          "text": "Niepowodzenie testu pętli zwrotnej"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Komunikacja lokalna może nadal działać, ale ruch do innych podsieci nie trafi do właściwego routera."
+    },
+    {
+      "id": "m8-10-q047",
+      "moduleId": "8-10",
+      "type": "multiple_select",
+      "prompt": "Jakie dwa problemy może powodować ARP? (Wybierz dwa).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Statyczne mapowania umożliwiają zatrucie ARP"
+        },
+        {
+          "id": "b",
+          "text": "Duża liczba rozgłoszeń ARP może opóźniać komunikację"
+        },
+        {
+          "id": "c",
+          "text": "Fałszywe mapowania mogą służyć do przechwytywania ruchu"
+        },
+        {
+          "id": "d",
+          "text": "ARP przepełnia tablice MAC hostów"
+        },
+        {
+          "id": "e",
+          "text": "Przełącznik samodzielnie uczy się mapowań ARP dla całej sieci"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ],
+      "explanation": "Nadmierne rozgłoszenia obciążają segment, a niezweryfikowane odpowiedzi ARP umożliwiają zatruwanie pamięci podręcznej."
+    },
+    {
+      "id": "m8-10-q048",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Na podstawie wyników show ip interface brief wskaż interfejsy aktywne i sprawne (Status up, Protocol up).\nR1: G0/0 192.168.20.1 up/up; G0/1 192.168.30.1 administratively down/down; S0/0/0 209.165.200.225 up/up; S0/0/1 unassigned administratively down/down.\nR2: G0/0 10.1.2.1 administratively down/down; G0/1 10.1.3.1 up/up; S0/0/0 209.165.200.226 up/up; S0/0/1 unassigned administratively down/down.",
+      "options": [
+        {
+          "id": "a",
+          "text": "R1: G0/0 i S0/0/0; R2: G0/0 i S0/0/0"
+        },
+        {
+          "id": "b",
+          "text": "R1: G0/1 i S0/0/1; R2: G0/0 i S0/0/1"
+        },
+        {
+          "id": "c",
+          "text": "R1: G0/0 i S0/0/0; R2: G0/1 i S0/0/0"
+        },
+        {
+          "id": "d",
+          "text": "R1: G0/0 i S0/0/1; R2: G0/1 i S0/0/1"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Sprawny interfejs ma zarówno Status, jak i Protocol równe up. Zadanie Packet Tracer przekształcono w samodzielne pytanie na podstawie wyników opublikowanych w źródle."
+    },
+    {
+      "id": "m8-10-q049",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole IPv4 wskazuje protokół następnej warstwy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Protocol"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy adres IPv4"
+        },
+        {
+          "id": "c",
+          "text": "Źródłowy adres IPv4"
+        },
+        {
+          "id": "d",
+          "text": "Time to Live"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Protocol informuje, jak interpretować dane przenoszone wewnątrz pakietu IPv4."
+    },
+    {
+      "id": "m8-10-q050",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które 8-bitowe pole nagłówka IPv4 służy m.in. do oznaczania sposobu obsługi i priorytetu pakietu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Differentiated Services (DS)"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy adres IPv4"
+        },
+        {
+          "id": "c",
+          "text": "Źródłowy adres IPv4"
+        },
+        {
+          "id": "d",
+          "text": "Protocol"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Oktet DS obejmuje 6 bitów DSCP i 2 bity ECN. DSCP określa klasę obsługi, a ECN sygnalizuje przeciążenie."
+    },
+    {
+      "id": "m8-10-q051",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole nagłówka IPv4 zawiera 32-bitowy adres nadawcy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Źródłowy adres IPv4"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy adres IPv4"
+        },
+        {
+          "id": "c",
+          "text": "Protocol"
+        },
+        {
+          "id": "d",
+          "text": "Time to Live"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Source Address to 32-bitowy adres IPv4 urządzenia wysyłającego pakiet."
+    },
+    {
+      "id": "m8-10-q052",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole nagłówka IPv4 umożliwia wykrywanie błędów w samym nagłówku?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Header Checksum"
+        },
+        {
+          "id": "b",
+          "text": "Źródłowy adres IPv4"
+        },
+        {
+          "id": "c",
+          "text": "Protocol"
+        },
+        {
+          "id": "d",
+          "text": "Time to Live"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Suma kontrolna chroni nagłówek IPv4, a nie jego dane. Router aktualizuje ją m.in. po zmianie TTL."
+    },
+    {
+      "id": "m8-10-q053",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Payroll LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nRTR1: gi0/1 — sieć Marketing; adres 10.27.15.17, maska 255.255.255.0; no shutdown\nRTR1: gi0/0 — sieć Payroll; adres 10.27.14.148, maska 255.255.255.0; no shutdown\nRTR1: s0/0/0 — sieć ISP; adres 10.14.15.254, maska 255.255.255.0; no shutdown\nRTR1: s0/0/1 — sieć Head Office WAN; adres 203.0.113.39, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "10.27.14.148"
+        },
+        {
+          "id": "b",
+          "text": "10.27.14.1"
+        },
+        {
+          "id": "c",
+          "text": "10.14.15.254"
+        },
+        {
+          "id": "d",
+          "text": "203.0.113.39"
+        },
+        {
+          "id": "e",
+          "text": "10.27.15.17"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Payroll LAN obsługuje gi0/0 o adresie 10.27.14.148."
+    },
+    {
+      "id": "m8-10-q054",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole IPv4 może zawierać adres unicast, multicast lub broadcast odbiorcy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Docelowy adres IPv4"
+        },
+        {
+          "id": "b",
+          "text": "Protocol"
+        },
+        {
+          "id": "c",
+          "text": "Time to Live"
+        },
+        {
+          "id": "d",
+          "text": "Header Checksum"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Destination Address wskazuje odbiorcę lub grupę odbiorców pakietu IPv4."
+    },
+    {
+      "id": "m8-10-q055",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole IPv4 ogranicza czas przebywania pakietu w sieci?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Time to Live"
+        },
+        {
+          "id": "b",
+          "text": "Źródłowy adres IPv4"
+        },
+        {
+          "id": "c",
+          "text": "Protocol"
+        },
+        {
+          "id": "d",
+          "text": "Header Checksum"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "TTL jest zmniejszane przez routery, ograniczając liczbę skoków pakietu."
+    },
+    {
+      "id": "m8-10-q056",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które 4-bitowe pole nagłówka IPv4 zawiera wartość binarną 0100?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Version"
+        },
+        {
+          "id": "b",
+          "text": "Źródłowy adres IPv4"
+        },
+        {
+          "id": "c",
+          "text": "Protocol"
+        },
+        {
+          "id": "d",
+          "text": "Time to Live"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "0100 oznacza wersję 4 protokołu IP."
+    },
+    {
+      "id": "m8-10-q057",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole nagłówka IPv4 identyfikuje przenoszony protokół wyższej warstwy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Protocol"
+        },
+        {
+          "id": "b",
+          "text": "Version"
+        },
+        {
+          "id": "c",
+          "text": "Differentiated Services"
+        },
+        {
+          "id": "d",
+          "text": "Header Checksum"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Przykładowe wartości pola Protocol to 1 dla ICMP, 6 dla TCP i 17 dla UDP."
+    },
+    {
+      "id": "m8-10-q058",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Które pole IPv4 ma długość 4 bitów i wartość 0100?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Version"
+        },
+        {
+          "id": "b",
+          "text": "Differentiated Services"
+        },
+        {
+          "id": "c",
+          "text": "Header Checksum"
+        },
+        {
+          "id": "d",
+          "text": "Time to Live"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pole Version określa wersję protokołu; dla IPv4 ma wartość 4."
+    },
+    {
+      "id": "m8-10-q059",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Która właściwość ARP określa czas przechowywania dynamicznych mapowań IPv4–MAC w pamięci podręcznej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wpisy ARP mają znacznik czasu i są usuwane po upływie limitu"
+        },
+        {
+          "id": "b",
+          "text": "Do tablicy ARP można ręcznie dodać statyczny wpis IPv4–MAC"
+        },
+        {
+          "id": "c",
+          "text": "Pole EtherType w nagłówku Ethernet ma wartość 0x0806"
+        },
+        {
+          "id": "d",
+          "text": "Tablica port–MAC przełącznika zawiera te same wpisy co jego tablica ARP"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dynamiczne wpisy są utrzymywane do upływu czasu ważności. Doprecyzowano niejednoznaczne sformułowanie źródła o dłuższym przechowywaniu wpisów."
+    },
+    {
+      "id": "m8-10-q060",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Która właściwość ARP pozwala na stałe zapisać adresy MAC często używanych serwerów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do tablicy ARP można ręcznie dodać statyczny wpis IPv4–MAC"
+        },
+        {
+          "id": "b",
+          "text": "Wpisy ARP mają znacznik czasu i są usuwane po upływie limitu"
+        },
+        {
+          "id": "c",
+          "text": "Pole EtherType w nagłówku Ethernet ma wartość 0x0806"
+        },
+        {
+          "id": "d",
+          "text": "Tablica port–MAC przełącznika zawiera te same wpisy co jego tablica ARP"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Statyczne mapowanie wprowadzone ręcznie nie podlega zwykłemu wygasaniu dynamicznych wpisów."
+    },
+    {
+      "id": "m8-10-q061",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jak można utrwalić w tablicy ARP adresy MAC często używanych serwerów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do tablicy ARP można ręcznie dodać statyczny wpis IPv4–MAC"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy adres MAC w nagłówku Ethernet to FF-FF-FF-FF-FF-FF"
+        },
+        {
+          "id": "c",
+          "text": "Nagłówek Ethernet zawiera źródłowy adres MAC"
+        },
+        {
+          "id": "d",
+          "text": "Tablica port–MAC przełącznika zawiera te same wpisy co jego tablica ARP"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Administrator może ręcznie skonfigurować statyczne powiązanie adresu IPv4 z adresem MAC."
+    },
+    {
+      "id": "m8-10-q062",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Jaką funkcję ARP wykorzystuje host przy wysyłaniu pakietu do sieci zdalnej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ustala adres MAC bramy domyślnej"
+        },
+        {
+          "id": "b",
+          "text": "Wysyła ramkę z rozgłoszeniowym adresem docelowym zamiast do bramy"
+        },
+        {
+          "id": "c",
+          "text": "Używa źródłowego MAC jako adresu docelowego"
+        },
+        {
+          "id": "d",
+          "text": "Korzysta z tablicy port–MAC identycznej z tablicą ARP"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pakiet zachowuje adres IP zdalnego celu, ale lokalna ramka jest kierowana do MAC bramy."
+    },
+    {
+      "id": "m8-10-q063",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Registrar LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nFloor: gi0/1 — sieć Registrar; adres 192.168.235.234, maska 255.255.255.0; no shutdown\nFloor: gi0/0 — sieć Manager; adres 192.168.234.114, maska 255.255.255.0; no shutdown\nFloor: s0/0/0 — sieć ISP; adres 10.234.235.254, maska 255.255.255.0; no shutdown\nFloor: s0/0/1 — sieć Head Office WAN; adres 203.0.113.3, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "192.168.235.234"
+        },
+        {
+          "id": "b",
+          "text": "192.168.235.1"
+        },
+        {
+          "id": "c",
+          "text": "10.234.235.254"
+        },
+        {
+          "id": "d",
+          "text": "203.0.113.3"
+        },
+        {
+          "id": "e",
+          "text": "192.168.234.114"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Registrar LAN obsługuje gi0/1 o adresie 192.168.235.234."
+    },
+    {
+      "id": "m8-10-q064",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Która cecha żądania ARP sprawia, że odbierają je wszystkie karty sieciowe w lokalnym segmencie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Docelowy adres MAC w nagłówku Ethernet to FF-FF-FF-FF-FF-FF"
+        },
+        {
+          "id": "b",
+          "text": "Nagłówek Ethernet zawiera źródłowy adres MAC"
+        },
+        {
+          "id": "c",
+          "text": "Pole EtherType w nagłówku Ethernet ma wartość 0x0806"
+        },
+        {
+          "id": "d",
+          "text": "Odpowiedzi ARP są wysyłane jako broadcast"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Rozgłoszeniowy docelowy MAC powoduje przyjęcie ramki przez urządzenia w domenie rozgłoszeniowej."
+    },
+    {
+      "id": "m8-10-q065",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Która informacja pozwala skierować odpowiedź ARP do urządzenia wysyłającego żądanie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nagłówek Ethernet zawiera źródłowy adres MAC"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy adres MAC w nagłówku Ethernet to FF-FF-FF-FF-FF-FF"
+        },
+        {
+          "id": "c",
+          "text": "Pole EtherType w nagłówku Ethernet ma wartość 0x0806"
+        },
+        {
+          "id": "d",
+          "text": "Odpowiedzi ARP są wysyłane jako broadcast"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Źródłowy MAC żądania wskazuje nadawcę. Odpowiedź ARP jest zwykle wysyłana unicastem do tego adresu."
+    },
+    {
+      "id": "m8-10-q066",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Która właściwość ARP powoduje, że przełącznik rozsyła żądanie na wszystkie odpowiednie porty poza wejściowym?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Docelowy adres MAC w nagłówku Ethernet to FF-FF-FF-FF-FF-FF"
+        },
+        {
+          "id": "b",
+          "text": "Pole EtherType w nagłówku Ethernet ma wartość 0x0806"
+        },
+        {
+          "id": "c",
+          "text": "Wpisy ARP mają znacznik czasu i są usuwane po upływie limitu"
+        },
+        {
+          "id": "d",
+          "text": "Odpowiedzi ARP są wysyłane jako broadcast"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Żądanie jest broadcastem Ethernet, więc przełącznik rozsyła je w obrębie VLAN."
+    },
+    {
+      "id": "m8-10-q067",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Co wskazuje, że dane ramki Ethernet są komunikatem ARP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pole EtherType w nagłówku Ethernet ma wartość 0x0806"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy adres MAC w nagłówku Ethernet to FF-FF-FF-FF-FF-FF"
+        },
+        {
+          "id": "c",
+          "text": "Wpisy ARP mają znacznik czasu i są usuwane po upływie limitu"
+        },
+        {
+          "id": "d",
+          "text": "Odpowiedzi ARP są wysyłane jako broadcast"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "EtherType 0x0806 identyfikuje ARP jako protokół przenoszony w ramce Ethernet."
+    },
+    {
+      "id": "m8-10-q068",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Która cecha ramki umożliwia rozpoznanie wiadomości ARP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pole EtherType w nagłówku Ethernet ma wartość 0x0806"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy adres MAC w nagłówku Ethernet to FF-FF-FF-FF-FF-FF"
+        },
+        {
+          "id": "c",
+          "text": "Wpisy ARP mają znacznik czasu i są usuwane po upływie limitu"
+        },
+        {
+          "id": "d",
+          "text": "Tablica port–MAC przełącznika zawiera te same wpisy co jego tablica ARP"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Wartość EtherType 0x0806 oznacza ARP; np. 0x0800 oznacza IPv4."
+    },
+    {
+      "id": "m8-10-q069",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Service LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nMain: gi0/1 — sieć Service; adres 172.29.157.156, maska 255.255.255.0; no shutdown\nMain: gi0/0 — sieć Engineering; adres 172.29.156.36, maska 255.255.255.0; no shutdown\nMain: s0/0/0 — sieć ISP; adres 10.156.157.254, maska 255.255.255.0; no shutdown\nMain: s0/0/1 — sieć Head Office WAN; adres 198.51.100.177, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "172.29.157.156"
+        },
+        {
+          "id": "b",
+          "text": "172.29.157.1"
+        },
+        {
+          "id": "c",
+          "text": "10.156.157.254"
+        },
+        {
+          "id": "d",
+          "text": "198.51.100.177"
+        },
+        {
+          "id": "e",
+          "text": "172.29.156.36"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Service LAN obsługuje gi0/1 o adresie 172.29.157.156."
+    },
+    {
+      "id": "m8-10-q070",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Medical LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nBldgA: gi0/1 — sieć Medical; adres 192.168.191.189, maska 255.255.255.0; no shutdown\nBldgA: gi0/0 — sieć Client; adres 192.168.190.70, maska 255.255.255.0; no shutdown\nBldgA: s0/0/0 — sieć ISP; adres 10.190.191.254, maska 255.255.255.0; no shutdown\nBldgA: s0/0/1 — sieć Head Office WAN; adres 198.51.100.213, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "192.168.191.189"
+        },
+        {
+          "id": "b",
+          "text": "192.168.191.1"
+        },
+        {
+          "id": "c",
+          "text": "10.190.191.254"
+        },
+        {
+          "id": "d",
+          "text": "198.51.100.213"
+        },
+        {
+          "id": "e",
+          "text": "192.168.190.70"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Medical LAN obsługuje gi0/1 o adresie 192.168.191.189."
+    },
+    {
+      "id": "m8-10-q071",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Registrar LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nFloor: gi0/1 — sieć Registrar; adres 192.168.225.223, maska 255.255.255.0; no shutdown\nFloor: gi0/0 — sieć Manager; adres 192.168.224.103, maska 255.255.255.0; no shutdown\nFloor: s0/0/0 — sieć ISP; adres 10.224.225.254, maska 255.255.255.0; no shutdown\nFloor: s0/0/1 — sieć Head Office WAN; adres 203.0.113.246, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "192.168.225.223"
+        },
+        {
+          "id": "b",
+          "text": "192.168.225.1"
+        },
+        {
+          "id": "c",
+          "text": "10.224.225.254"
+        },
+        {
+          "id": "d",
+          "text": "203.0.113.246"
+        },
+        {
+          "id": "e",
+          "text": "192.168.224.103"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Registrar LAN obsługuje gi0/1 o adresie 192.168.225.223."
+    },
+    {
+      "id": "m8-10-q072",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Manager LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nFloor: gi0/0 — sieć Manager; adres 10.118.62.196, maska 255.255.255.0; no shutdown\nFloor: gi0/1 — sieć Registrar; adres 10.118.63.65, maska 255.255.255.0; no shutdown\nFloor: s0/0/0 — sieć ISP; adres 10.62.63.254, maska 255.255.255.0; no shutdown\nFloor: s0/0/1 — sieć Head Office WAN; adres 209.165.200.87, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "10.118.62.196"
+        },
+        {
+          "id": "b",
+          "text": "10.118.62.1"
+        },
+        {
+          "id": "c",
+          "text": "10.62.63.254"
+        },
+        {
+          "id": "d",
+          "text": "209.165.200.87"
+        },
+        {
+          "id": "e",
+          "text": "10.118.63.65"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Manager LAN obsługuje gi0/0 o adresie 10.118.62.196."
+    },
+    {
+      "id": "m8-10-q073",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Store LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nHQ: gi0/0 — sieć Store; adres 172.19.98.230, maska 255.255.255.0; no shutdown\nHQ: gi0/1 — sieć Branch; adres 172.19.99.99, maska 255.255.255.0; no shutdown\nHQ: s0/0/0 — sieć ISP; adres 10.98.99.254, maska 255.255.255.0; no shutdown\nHQ: s0/0/1 — sieć Head Office WAN; adres 209.165.200.120, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "172.19.98.230"
+        },
+        {
+          "id": "b",
+          "text": "172.19.98.1"
+        },
+        {
+          "id": "c",
+          "text": "10.98.99.254"
+        },
+        {
+          "id": "d",
+          "text": "209.165.200.120"
+        },
+        {
+          "id": "e",
+          "text": "172.19.99.99"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Store LAN obsługuje gi0/0 o adresie 172.19.98.230."
+    },
+    {
+      "id": "m8-10-q074",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Store LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nHQ: gi0/0 — sieć Store; adres 172.20.132.13, maska 255.255.255.0; no shutdown\nHQ: gi0/1 — sieć Branch; adres 172.20.133.132, maska 255.255.255.0; no shutdown\nHQ: s0/0/0 — sieć ISP; adres 10.132.133.254, maska 255.255.255.0; no shutdown\nHQ: s0/0/1 — sieć Head Office WAN; adres 198.51.100.156, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "172.20.132.13"
+        },
+        {
+          "id": "b",
+          "text": "172.20.132.1"
+        },
+        {
+          "id": "c",
+          "text": "10.132.133.254"
+        },
+        {
+          "id": "d",
+          "text": "198.51.100.156"
+        },
+        {
+          "id": "e",
+          "text": "172.20.133.132"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Store LAN obsługuje gi0/0 o adresie 172.20.132.13."
+    },
+    {
+      "id": "m8-10-q075",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Service LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nMain: gi0/1 — sieć Service; adres 192.168.167.166, maska 255.255.255.0; no shutdown\nMain: gi0/0 — sieć Engineering; adres 192.168.166.46, maska 255.255.255.0; no shutdown\nMain: s0/0/0 — sieć ISP; adres 10.166.167.254, maska 255.255.255.0; no shutdown\nMain: s0/0/1 — sieć Head Office WAN; adres 198.51.100.189, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "192.168.167.166"
+        },
+        {
+          "id": "b",
+          "text": "192.168.167.1"
+        },
+        {
+          "id": "c",
+          "text": "10.166.167.254"
+        },
+        {
+          "id": "d",
+          "text": "198.51.100.189"
+        },
+        {
+          "id": "e",
+          "text": "192.168.166.46"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Service LAN obsługuje gi0/1 o adresie 192.168.167.166."
+    },
+    {
+      "id": "m8-10-q076",
+      "moduleId": "8-10",
+      "type": "single_select",
+      "prompt": "Administrator podłącza nowy host do sieci Medical LAN. Jaki adres bramy domyślnej należy ustawić, aby host komunikował się z sieciami zdalnymi?\nKonfiguracja interfejsów:\nBldgA: gi0/1 — sieć Medical; adres 192.168.201.200, maska 255.255.255.0; no shutdown\nBldgA: gi0/0 — sieć Client; adres 192.168.200.80, maska 255.255.255.0; no shutdown\nBldgA: s0/0/0 — sieć ISP; adres 10.200.201.254, maska 255.255.255.0; no shutdown\nBldgA: s0/0/1 — sieć Head Office WAN; adres 203.0.113.222, maska 255.255.255.0; no shutdown",
+      "options": [
+        {
+          "id": "a",
+          "text": "192.168.201.200"
+        },
+        {
+          "id": "b",
+          "text": "192.168.201.1"
+        },
+        {
+          "id": "c",
+          "text": "10.200.201.254"
+        },
+        {
+          "id": "d",
+          "text": "203.0.113.222"
+        },
+        {
+          "id": "e",
+          "text": "192.168.200.80"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brama musi być adresem interfejsu routera w tej samej sieci. Sieć Medical LAN obsługuje gi0/1 o adresie 192.168.201.200."
+    }
+  ]
+}
