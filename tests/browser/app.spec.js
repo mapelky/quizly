@@ -199,6 +199,26 @@ test('home scope filters the exam and stays selected after returning home', asyn
   await expect(scope).toHaveValue('4-7');
 });
 
+test('fits the whole home in desktop, phone and landscape viewports, including a loading error', async ({ page }) => {
+  for (const failedBank of [false, true]) {
+    if (failedBank) await page.route('**/questions-4-7.json', route => route.abort());
+    await page.goto('/');
+    await expect(page.getByLabel('Zakres pytań')).toBeEnabled();
+    await page.evaluate(() => document.fonts.ready);
+    if (failedBank) await expect(page.getByRole('alert')).toBeVisible();
+    for (const [width, height] of [[1920, 1080], [1440, 900], [1366, 768], [1280, 720], [1024, 600], [768, 1024], [390, 844], [375, 667], [320, 568], [320, 480], [844, 390], [667, 375], [568, 320]]) {
+      await page.setViewportSize({ width, height });
+      expect(await page.evaluate(() => ({
+        width: document.documentElement.scrollWidth,
+        height: document.documentElement.scrollHeight,
+      }))).toEqual({ width, height });
+      for (const selector of ['.brand', '.site-header nav a', '.network-animation', '#home-title', '#home-module', '.home-actions > button', '.site-footer', ...(failedBank ? ['.notice'] : [])]) {
+        for (const element of await page.locator(selector).all()) await expect(element).toBeInViewport({ ratio: 1 });
+      }
+    }
+  }
+});
+
 test('home scope also filters successive quick questions and accepts all modules', async ({ page }) => {
   await page.goto('/');
   const scope = page.getByLabel('Zakres pytań');
