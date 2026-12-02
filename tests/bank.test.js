@@ -37,6 +37,27 @@ test('imports modules 4–7 separately and merges both checkpoints without losin
   }
 });
 
+test('imports the complete final exam and keeps all three banks separate', async () => {
+  const first = parseBank(await readFile(new URL('../public/questions.json', import.meta.url), 'utf8'));
+  const ethernet = parseBank(await readFile(new URL('../public/questions-4-7.json', import.meta.url), 'utf8'));
+  const final = parseBank(await readFile(new URL('../public/questions-final-exam.json', import.meta.url), 'utf8'));
+  const numbers = Array.from({ length: 159 }, (_, i) => i + 1).filter(n => n !== 21);
+  assert.deepEqual(final.questions.map(q => q.id), numbers.map(n => `final-q${String(n).padStart(3, '0')}`));
+  assert.ok(final.questions.every(q => q.moduleId === 'final'));
+  assert.equal(final.questions.filter(q => q.type === 'single_select').length, 104);
+  assert.equal(final.questions.filter(q => q.type === 'multiple_select').length, 38);
+  assert.equal(final.questions.filter(q => q.type === 'matching').length, 16);
+  const merged = mergeBanks(mergeBanks(first, ethernet), final);
+  assert.equal(merged.questions.length, 308);
+  assert.equal(selectQuestions(merged.questions, 'final', 500).length, 158);
+  assert.equal(selectQuestions(merged.questions, '1-3', 500).length, 75);
+  assert.equal(selectQuestions(merged.questions, '4-7', 500).length, 75);
+  for (const q of final.questions) {
+    const answer = q.type === 'matching' ? Object.fromEntries(q.pairs.map(pair => [pair.id, pair.answer])) : q.correctOptionIds;
+    assert.ok(isCorrect(q, answer), q.id);
+  }
+});
+
 test('keeps built-in questions alongside a saved bank without overwriting custom edits', () => {
   const base = { version: 1, description: 'Wbudowana baza', questions: [{ id: 'a' }, { id: 'b' }] };
   const custom = { version: 1, description: 'Własna baza', questions: [{ id: 'b', prompt: 'Własna zmiana' }, { id: 'c' }] };

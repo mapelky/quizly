@@ -14,6 +14,7 @@ export default function App() {
   const [loading, setLoading] = useState(true);
   const [notice, setNotice] = useState(null);
   const [moduleId, setModuleId] = useState('1-3');
+  const [homeModuleId, setHomeModuleId] = useState('all');
   const isModules = window.location.pathname.replace(/\/$/, '') === '/moduly';
   const [session, setSession] = useState(null);
   const isHome = !isModules && !session;
@@ -35,7 +36,7 @@ export default function App() {
           savedBank = parseBank(saved);
         }
       } catch { storageNotice = 'Nie udało się odczytać zapisanych pytań. Wyświetlamy dostępną bazę.'; }
-      for (const path of ['/questions.json', '/questions-4-7.json']) {
+      for (const path of ['/questions.json', '/questions-4-7.json', '/questions-final-exam.json']) {
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 10_000);
         try {
@@ -100,7 +101,7 @@ export default function App() {
 
         <div className="module-workspace">
           <nav className="module-list" aria-label="Wybierz moduł">
-            {modules.filter(module => module.id === '1-3' || module.id === '4-7').map(module => <Button key={module.id} variant="ghost" className={`module-option ${moduleId === module.id ? 'selected' : ''}`} aria-pressed={moduleId === module.id} onPress={() => setModuleId(module.id)}>
+            {modules.filter(module => module.id === '1-3' || module.id === '4-7' || module.id === 'final').map(module => <Button key={module.id} variant="ghost" className={`module-option ${moduleId === module.id ? 'selected' : ''}`} aria-pressed={moduleId === module.id} onPress={() => setModuleId(module.id)}>
               <span className="module-number">{String(module.id).padStart(2, '0')}</span><span>{module.title}</span><span className="module-count" aria-hidden="true">{counts.get(module.id)}</span><span className="visually-hidden">{questionCount(counts.get(module.id))}</span>
             </Button>)}
           </nav>
@@ -116,7 +117,16 @@ export default function App() {
       </> : <section className="home" aria-labelledby="home-title">
         <NetworkAnimation />
         <h1 id="home-title" ref={heading} tabIndex={-1} lang="en"><span className="home-title-line">Be well prepared</span><span className="home-title-line">with <span className="home-title-brand">quizly</span></span></h1>
-        <div className="home-actions"><SpecularButton size="md" onClick={() => start('exam')} disabled={loading}>Losuj 40 pytań</SpecularButton><SpecularButton size="md" onClick={() => start('quick')} disabled={loading}>Losuj 1 pytanie</SpecularButton></div>
+        <div className="home-start">
+          <div className="home-scope">
+            <label htmlFor="home-module">Zakres pytań</label>
+            <select id="home-module" value={homeModuleId} disabled={loading} onChange={event => setHomeModuleId(event.target.value === 'all' ? 'all' : modules.find(module => String(module.id) === event.target.value).id)}>
+              <option value="all">{loading ? 'Wczytywanie pytań…' : `Wszystkie moduły — ${questionCount(bank.questions.length)}`}</option>
+              {modules.filter(module => counts.get(module.id) > 0).map(module => <option key={module.id} value={module.id}>{module.id === 'final' ? module.title : `Moduł ${module.id} · ${module.title}`} — {questionCount(counts.get(module.id))}</option>)}
+            </select>
+          </div>
+          <div className="home-actions"><SpecularButton size="md" onClick={() => start('exam', homeModuleId)} disabled={loading}>Losuj 40 pytań</SpecularButton><SpecularButton size="md" onClick={() => start('quick', homeModuleId)} disabled={loading}>Losuj 1 pytanie</SpecularButton></div>
+        </div>
       </section>}
     </main>
     <footer className="site-footer">

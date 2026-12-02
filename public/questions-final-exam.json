@@ -1,0 +1,4922 @@
+{
+  "version": 1,
+  "description": "Moduł Final Exam",
+  "questions": [
+    {
+      "id": "final-q001",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa rodzaje ruchu wykorzystują protokół RTP (Real-Time Transport Protocol)? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wideo"
+        },
+        {
+          "id": "b",
+          "text": "Przeglądanie stron WWW"
+        },
+        {
+          "id": "c",
+          "text": "Przesyłanie plików"
+        },
+        {
+          "id": "d",
+          "text": "Głos"
+        },
+        {
+          "id": "e",
+          "text": "Komunikacja peer-to-peer"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "RTP służy do przenoszenia danych czasu rzeczywistego, przede wszystkim głosu i obrazu. Zwykle korzysta z UDP i dodaje m.in. znaczniki czasu oraz numery sekwencyjne."
+    },
+    {
+      "id": "final-q002",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która technologia bezprzewodowa, dzięki małemu poborowi energii i niewielkiej wymaganej szybkości transmisji, jest popularna w automatyce domowej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ZigBee"
+        },
+        {
+          "id": "b",
+          "text": "LoRaWAN"
+        },
+        {
+          "id": "c",
+          "text": "5G"
+        },
+        {
+          "id": "d",
+          "text": "Wi-Fi"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "ZigBee wykorzystuje IEEE 802.15.4 i jest przeznaczone m.in. do energooszczędnej komunikacji czujników oraz urządzeń automatyki."
+    },
+    {
+      "id": "final-q003",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która warstwa modelu TCP/IP odpowiada za wybór drogi przekazywania wiadomości między sieciami?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aplikacji"
+        },
+        {
+          "id": "b",
+          "text": "Dostępu do sieci"
+        },
+        {
+          "id": "c",
+          "text": "Internetowa"
+        },
+        {
+          "id": "d",
+          "text": "Transportowa"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Warstwa internetowa TCP/IP odpowiada warstwie sieciowej OSI. Obejmuje adresowanie IP i przekazywanie pakietów między sieciami."
+    },
+    {
+      "id": "final-q004",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Który typ serwera wykorzystuje rekordy A, NS, AAAA i MX?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DNS"
+        },
+        {
+          "id": "b",
+          "text": "Pocztowy"
+        },
+        {
+          "id": "c",
+          "text": "Plików"
+        },
+        {
+          "id": "d",
+          "text": "WWW"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "DNS wykorzystuje rekordy A dla adresów IPv4, AAAA dla IPv6, NS dla serwerów nazw i MX dla serwerów pocztowych."
+    },
+    {
+      "id": "final-q005",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Czym są protokoły własnościowe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Protokołami opracowanymi przez prywatne organizacje do działania na sprzęcie dowolnego producenta."
+        },
+        {
+          "id": "b",
+          "text": "Protokołami, z których każda organizacja lub producent może swobodnie korzystać."
+        },
+        {
+          "id": "c",
+          "text": "Protokołami opracowanymi przez organizacje kontrolujące ich definicję i działanie."
+        },
+        {
+          "id": "d",
+          "text": "Zbiorem protokołów znanym jako stos TCP/IP."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Definicję i rozwój protokołu własnościowego kontroluje właściciel. Korzystanie z niego przez inne podmioty może wymagać zgody lub licencji."
+    },
+    {
+      "id": "final-q006",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką usługę zapewnia DNS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zamienia nazwy domen, np. cisco.com, na adresy IP."
+        },
+        {
+          "id": "b",
+          "text": "Określa podstawowe zasady wymiany tekstu, grafiki, dźwięku, wideo i innych plików multimedialnych w WWW."
+        },
+        {
+          "id": "c",
+          "text": "Umożliwia przesyłanie danych między klientem a serwerem plików."
+        },
+        {
+          "id": "d",
+          "text": "Szyfruje wymianę tekstu, grafiki, dźwięku i wideo w WWW."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "DNS rozwiązuje nazwy domenowe na rekordy, w tym adresy IP. Dzięki temu użytkownik nie musi pamiętać liczbowych adresów serwerów."
+    },
+    {
+      "id": "final-q007",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Serwer odbiera pakiet klienta z docelowym numerem portu 110. Z jakiej usługi chce skorzystać klient?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DNS"
+        },
+        {
+          "id": "b",
+          "text": "DHCP"
+        },
+        {
+          "id": "c",
+          "text": "SMTP"
+        },
+        {
+          "id": "d",
+          "text": "POP3"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Port 110 jest standardowo przypisany do POP3, czyli odbierania poczty. Numer portu docelowego identyfikuje usługę na serwerze."
+    },
+    {
+      "id": "final-q008",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Którego polecenia można użyć na komputerze z Windows, aby wyświetlić jego konfigurację IP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "show ip interface brief"
+        },
+        {
+          "id": "b",
+          "text": "ping"
+        },
+        {
+          "id": "c",
+          "text": "show interfaces"
+        },
+        {
+          "id": "d",
+          "text": "ipconfig"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Polecenie ipconfig pokazuje konfigurację IP komputera Windows. Wariant ipconfig /all wyświetla dodatkowe szczegóły, m.in. adresy MAC i serwery DNS."
+    },
+    {
+      "id": "final-q009",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Drukarka laserowa jest podłączona przewodem do domowego komputera i udostępniona pozostałym komputerom w sieci. Jaki model sieci zastosowano?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oparty na klientach"
+        },
+        {
+          "id": "b",
+          "text": "Nadrzędny–podrzędny (master–slave)"
+        },
+        {
+          "id": "c",
+          "text": "Punkt–punkt"
+        },
+        {
+          "id": "d",
+          "text": "Równorzędny (peer-to-peer, P2P)"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "W sieci P2P urządzenie może udostępniać zasoby innym komputerom bez dedykowanego serwera. Komputer z drukarką świadczy usługę pozostałym hostom."
+    },
+    {
+      "id": "final-q010",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje wirusa komputerowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urządzenie sieciowe filtrujące dostęp i ruch przychodzący do sieci"
+        },
+        {
+          "id": "b",
+          "text": "Wykorzystywanie skradzionych danych logowania do dostępu do prywatnych danych"
+        },
+        {
+          "id": "c",
+          "text": "Atak spowalniający lub unieruchamiający urządzenie albo usługę sieciową"
+        },
+        {
+          "id": "d",
+          "text": "Złośliwe oprogramowanie lub kod działający na urządzeniu końcowym"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Wirus jest złośliwym kodem, zwykle dołączającym się do programu lub pliku. Zazwyczaj potrzebuje uruchomienia zakażonego pliku, aby się uaktywnić."
+    },
+    {
+      "id": "final-q011",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Trzej pracownicy banku korzystają z sieci firmowej: pierwszy czyta ogłoszenia na stronie WWW, drugi wykonuje transakcje finansowe w bazie danych, a trzeci uczestniczy w ważnej konferencji głosowej na żywo. Jaka powinna być kolejność priorytetów QoS od najwyższego do najniższego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transakcje finansowe, strona WWW, konferencja głosowa"
+        },
+        {
+          "id": "b",
+          "text": "Konferencja głosowa, transakcje finansowe, strona WWW"
+        },
+        {
+          "id": "c",
+          "text": "Transakcje finansowe, konferencja głosowa, strona WWW"
+        },
+        {
+          "id": "d",
+          "text": "Konferencja głosowa, strona WWW, transakcje finansowe"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Ruch głosowy czasu rzeczywistego jest szczególnie wrażliwy na opóźnienie i jitter. W tym scenariuszu otrzymuje pierwszeństwo przed transakcjami, a te przed zwykłym ruchem WWW."
+    },
+    {
+      "id": "final-q012",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj opis do elementu adresu IPv6. Nie wszystkie odpowiedzi zostaną wykorzystane.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Część adresu używana przez organizację do identyfikowania podsieci.",
+          "answer": "Identyfikator podsieci"
+        },
+        {
+          "id": "p2",
+          "prompt": "Część sieciowa adresu przydzielana przez dostawcę.",
+          "answer": "Globalny prefiks routingu"
+        },
+        {
+          "id": "p3",
+          "prompt": "Odpowiednik części hosta w adresie IPv4.",
+          "answer": "Identyfikator interfejsu"
+        }
+      ],
+      "explanation": "Globalny adres unicast IPv6 obejmuje globalny prefiks routingu, identyfikator podsieci oraz identyfikator interfejsu. Dopasowanie odczytano z ilustracji źródłowej.",
+      "choices": [
+        "Globalny prefiks routingu",
+        "Maska podsieci",
+        "Identyfikator podsieci",
+        "Identyfikator interfejsu"
+      ]
+    },
+    {
+      "id": "final-q013",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Na podstawie schematu wskaż, które warstwy modelu TCP/IP zostaną użyte podczas przesyłania pliku z Host1 do serwera.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tylko aplikacji i internetowa"
+        },
+        {
+          "id": "b",
+          "text": "Tylko internetowa i dostępu do sieci"
+        },
+        {
+          "id": "c",
+          "text": "Tylko aplikacji, internetowa i dostępu do sieci"
+        },
+        {
+          "id": "d",
+          "text": "Aplikacji, transportowa, internetowa i dostępu do sieci"
+        },
+        {
+          "id": "e",
+          "text": "Tylko aplikacji, transportowa, sieciowa, łącza danych i fizyczna"
+        },
+        {
+          "id": "f",
+          "text": "Aplikacji, sesji, transportowa, sieciowa, łącza danych i fizyczna"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Transfer pliku wykorzystuje wszystkie cztery warstwy TCP/IP. Odpowiedzi zawierające warstwy sesji, łącza danych lub fizyczną odwołują się do podziału OSI, a nie do nazw warstw TCP/IP.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2016/03/i275370v1n1_275370-2.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 13 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q014",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj cechę do metody przełączania ramek.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Niskie opóźnienie",
+          "answer": "Cut-through"
+        },
+        {
+          "id": "p2",
+          "prompt": "Może przekazywać ramki zbyt krótkie (runt).",
+          "answer": "Cut-through"
+        },
+        {
+          "id": "p3",
+          "prompt": "Rozpoczyna przekazywanie po odebraniu adresu docelowego.",
+          "answer": "Cut-through"
+        },
+        {
+          "id": "p4",
+          "prompt": "Zawsze przechowuje całą ramkę przed przekazaniem.",
+          "answer": "Store-and-forward"
+        },
+        {
+          "id": "p5",
+          "prompt": "Sprawdza CRC przed przekazaniem.",
+          "answer": "Store-and-forward"
+        },
+        {
+          "id": "p6",
+          "prompt": "Sprawdza długość ramki przed przekazaniem.",
+          "answer": "Store-and-forward"
+        }
+      ],
+      "explanation": "Cut-through zaczyna przekazywać ramkę przed odebraniem jej w całości, po poznaniu adresu docelowego. Store-and-forward odbiera całą ramkę i kontroluje jej długość oraz FCS. Poprawiono nieprecyzyjne zdanie wyjaśnienia źródłowego o przekazywaniu przed odebraniem adresu docelowego."
+    },
+    {
+      "id": "final-q015",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Na podstawie schematu wskaż interfejs, którego adres IP należy ustawić jako bramę domyślną hosta H1.",
+      "options": [
+        {
+          "id": "a",
+          "text": "R1: S0/0/0"
+        },
+        {
+          "id": "b",
+          "text": "R2: S0/0/1"
+        },
+        {
+          "id": "c",
+          "text": "R1: G0/0"
+        },
+        {
+          "id": "d",
+          "text": "R2: S0/0/0"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Bramą hosta jest interfejs routera należący do tej samej sieci LAN. Na schemacie H1 znajduje się w sieci interfejsu G0/0 routera R1.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/35.jpg",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 15 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q016",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką usługę zapewnia komunikator internetowy (Internet Messenger)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pozwala zdalnym użytkownikom prowadzić rozmowy tekstowe w czasie rzeczywistym."
+        },
+        {
+          "id": "b",
+          "text": "Umożliwia zdalny dostęp do urządzeń sieciowych i serwerów."
+        },
+        {
+          "id": "c",
+          "text": "Zamienia nazwy domen, np. cisco.com, na adresy IP."
+        },
+        {
+          "id": "d",
+          "text": "Zapewnia szyfrowany, bezpieczny zdalny dostęp do urządzeń sieciowych i serwerów."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Komunikator pozwala na bieżącą wymianę wiadomości między użytkownikami. Nie należy mylić tej funkcji z DNS lub zdalną administracją przez SSH."
+    },
+    {
+      "id": "final-q017",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Na podstawie schematu dopasuj sieci do adresów i prefiksów spełniających wymagania dotyczące liczby hostów.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Sieć A",
+          "answer": "192.168.0.128/25"
+        },
+        {
+          "id": "p2",
+          "prompt": "Sieć B",
+          "answer": "192.168.0.0/26"
+        },
+        {
+          "id": "p3",
+          "prompt": "Sieć C",
+          "answer": "192.168.0.96/27"
+        },
+        {
+          "id": "p4",
+          "prompt": "Sieć D",
+          "answer": "192.168.0.80/30"
+        }
+      ],
+      "explanation": "Podsieci /25, /26, /27 i /30 mają odpowiednio 126, 62, 30 i 2 użyteczne adresy hostów. Źródło podaje liczby wszystkich adresów w blokach (128, 64, 32, 4), nazywając je nieprecyzyjnie adresami hostów.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/i304956v6n1_207918.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 17 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q018",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Który protokół utworzył tablicę widoczną na ilustracji?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DHCP"
+        },
+        {
+          "id": "b",
+          "text": "ARP"
+        },
+        {
+          "id": "c",
+          "text": "DNS"
+        },
+        {
+          "id": "d",
+          "text": "ICMP"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Ilustracja pokazuje wynik arp -a: odwzorowania adresów IPv4 na adresy MAC. Taką lokalną tablicę tworzy protokół ARP.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/2021-03-22_150538.jpg",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 18 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q019",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Nowe kable Ethernet ułożono w suficie blisko świetlówek i urządzeń elektrycznych. Dane są uszkadzane, a sygnał zniekształcony. Które dwa czynniki zewnętrzne mogą zakłócać okablowanie miedziane w tej sytuacji? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Przesłuchy"
+        },
+        {
+          "id": "b",
+          "text": "Zbyt duża długość okablowania"
+        },
+        {
+          "id": "c",
+          "text": "Zakłócenia radiowe (RFI)"
+        },
+        {
+          "id": "d",
+          "text": "Zakłócenia elektromagnetyczne (EMI)"
+        },
+        {
+          "id": "e",
+          "text": "Tłumienie sygnału"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "d"
+      ],
+      "explanation": "EMI oraz RFI pochodzące z otoczenia mogą zakłócać impulsy elektryczne w przewodach. Przesłuchy dotyczą oddziaływania przewodów na siebie, a tłumienie wiąże się z osłabieniem sygnału."
+    },
+    {
+      "id": "final-q020",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Host wysyła pakiet do urządzenia w zdalnej sieci LAN, ale jego pamięć ARP jest pusta. Jak uzyska docelowy adres MAC potrzebny do utworzenia lokalnej ramki?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wyśle ramkę z własnym adresem MAC jako docelowym."
+        },
+        {
+          "id": "b",
+          "text": "Wyśle żądanie ARP o adres MAC końcowego urządzenia docelowego."
+        },
+        {
+          "id": "c",
+          "text": "Wyśle ramkę danych na rozgłoszeniowy adres MAC."
+        },
+        {
+          "id": "d",
+          "text": "Poprosi serwer DNS o docelowy adres MAC."
+        },
+        {
+          "id": "e",
+          "text": "Wyśle żądanie ARP o adres MAC bramy domyślnej."
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "Do zdalnej sieci host wysyła pakiet przez bramę. Lokalna ramka musi więc trafić na MAC interfejsu bramy, a nie MAC odległego odbiorcy. Usunięto powtórzenie treści pytania występujące na stronie."
+    },
+    {
+      "id": "final-q022",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Serwer odbiera pakiet klienta z docelowym numerem portu 53. Z jakiej usługi chce skorzystać klient?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DNS"
+        },
+        {
+          "id": "b",
+          "text": "NetBIOS (NetBT)"
+        },
+        {
+          "id": "c",
+          "text": "POP3"
+        },
+        {
+          "id": "d",
+          "text": "IMAP"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Port 53 jest standardowo przypisany do DNS. Numer portu docelowego identyfikuje usługę na serwerze."
+    },
+    {
+      "id": "final-q023",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator dodaje sieć LAN w oddziale. Musi ona obsłużyć 25 urządzeń. Która maska zapewnia najmniejszą podsieć mieszczącą wymaganą liczbę hostów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.128"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.192"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.224"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.240"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Prefiks /27 pozostawia 5 bitów hosta, czyli 2^5 − 2 = 30 użytecznych adresów IPv4. Mniejsza podsieć nie pomieści wymaganej liczby urządzeń."
+    },
+    {
+      "id": "final-q024",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje konia trojańskiego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Złośliwe oprogramowanie lub kod działający na urządzeniu końcowym"
+        },
+        {
+          "id": "b",
+          "text": "Atak spowalniający lub unieruchamiający urządzenie albo usługę sieciową"
+        },
+        {
+          "id": "c",
+          "text": "Wykorzystywanie skradzionych danych logowania do dostępu do prywatnych danych"
+        },
+        {
+          "id": "d",
+          "text": "Urządzenie sieciowe filtrujące dostęp i ruch przychodzący do sieci"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Koń trojański udaje przydatny lub legalny program, aby skłonić użytkownika do uruchomienia złośliwego kodu."
+    },
+    {
+      "id": "final-q025",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką usługę zapewnia HTTPS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Szyfruje zdalny dostęp do urządzeń sieciowych i serwerów."
+        },
+        {
+          "id": "b",
+          "text": "Zamienia nazwy domen, np. cisco.com, na adresy IP."
+        },
+        {
+          "id": "c",
+          "text": "Szyfruje wymianę tekstu, grafiki, dźwięku i wideo w WWW."
+        },
+        {
+          "id": "d",
+          "text": "Umożliwia zdalny dostęp do urządzeń sieciowych i serwerów."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "HTTPS to HTTP zabezpieczone przez TLS. Chroni poufność i integralność komunikacji przeglądarki z serwerem WWW."
+    },
+    {
+      "id": "final-q026",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Komputer technika jednocześnie używa wielu aplikacji internetowych. Jak rozróżnia ich sesje i kieruje powracające dane do właściwych aplikacji?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Na podstawie docelowego adresu MAC komputera."
+        },
+        {
+          "id": "b",
+          "text": "Na podstawie numeru portu źródłowego używanego przez każdą aplikację."
+        },
+        {
+          "id": "c",
+          "text": "Na podstawie źródłowego adresu IP komputera."
+        },
+        {
+          "id": "d",
+          "text": "Na podstawie docelowego adresu IP używanego przez komputer."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Numery portów rozróżniają procesy i sesje transportowe. W odpowiedzi port źródłowy pierwotnego żądania staje się portem docelowym; pełne rozróżnienie sesji uwzględnia także adresy, drugi port i protokół."
+    },
+    {
+      "id": "final-q027",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator dodaje sieć LAN w oddziale. Musi ona obsłużyć 61 urządzeń. Która maska zapewnia najmniejszą podsieć mieszczącą wymaganą liczbę hostów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.240"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.224"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.192"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.128"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Prefiks /26 pozostawia 6 bitów hosta, czyli 2^6 − 2 = 62 użytecznych adresów IPv4. Mniejsza podsieć nie pomieści wymaganej liczby urządzeń."
+    },
+    {
+      "id": "final-q028",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Na podstawie schematu dopasuj sieci do adresów i prefiksów spełniających wymagania dotyczące liczby hostów.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Sieć A",
+          "answer": "192.168.0.0/25"
+        },
+        {
+          "id": "p2",
+          "prompt": "Sieć B",
+          "answer": "192.168.0.128/26"
+        },
+        {
+          "id": "p3",
+          "prompt": "Sieć C",
+          "answer": "192.168.0.192/27"
+        },
+        {
+          "id": "p4",
+          "prompt": "Sieć D",
+          "answer": "192.168.0.224/30"
+        }
+      ],
+      "explanation": "Adresy sieci dobrano zgodnie z rozwiązaniem źródłowym. /25 zapewnia 126 użytecznych hostów, /26 – 62, /27 – 30, a /30 – 2. Liczby 128, 64, 32 i 4 ze źródła obejmują również adres sieci i broadcast.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2016/03/i207918v1n1_207918-1-1.jpg",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 28 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q029",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje atak DoS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wykorzystywanie skradzionych danych logowania do dostępu do prywatnych danych"
+        },
+        {
+          "id": "b",
+          "text": "Urządzenie sieciowe filtrujące dostęp i ruch przychodzący do sieci"
+        },
+        {
+          "id": "c",
+          "text": "Oprogramowanie zbierające informacje o użytkowniku jego urządzenia"
+        },
+        {
+          "id": "d",
+          "text": "Atak spowalniający lub unieruchamiający urządzenie albo usługę sieciową"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Atak odmowy usługi ogranicza dostępność zasobów dla uprawnionych użytkowników, np. przez przeciążenie usługi."
+    },
+    {
+      "id": "final-q030",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj protokoły aplikacji do protokołów transportowych używanych w przedstawionym zadaniu.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "DHCP",
+          "answer": "UDP"
+        },
+        {
+          "id": "p2",
+          "prompt": "FTP",
+          "answer": "TCP"
+        },
+        {
+          "id": "p3",
+          "prompt": "HTTP",
+          "answer": "TCP"
+        },
+        {
+          "id": "p4",
+          "prompt": "SMTP",
+          "answer": "TCP"
+        },
+        {
+          "id": "p5",
+          "prompt": "TFTP",
+          "answer": "UDP"
+        }
+      ],
+      "explanation": "W klasycznym zestawie kursowym FTP, HTTP i SMTP używają TCP, a DHCP oraz TFTP używają UDP. Nie należy rozszerzać tej odpowiedzi na HTTP/3, który korzysta z QUIC nad UDP."
+    },
+    {
+      "id": "final-q031",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką usługę zapewnia SMTP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Umożliwia klientom wysyłanie poczty do serwera, a serwerom przesyłanie jej do innych serwerów."
+        },
+        {
+          "id": "b",
+          "text": "Umożliwia zdalny dostęp do urządzeń sieciowych i serwerów."
+        },
+        {
+          "id": "c",
+          "text": "Zapewnia szyfrowany zdalny dostęp do urządzeń sieciowych i serwerów."
+        },
+        {
+          "id": "d",
+          "text": "Pozwala zdalnym użytkownikom rozmawiać tekstowo w czasie rzeczywistym."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "SMTP służy do wysyłania i przekazywania poczty. POP3 i IMAP służą do jej odbierania lub zarządzania skrzynką."
+    },
+    {
+      "id": "final-q032",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Który scenariusz opisuje funkcję warstwy transportowej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uczeń dzwoni do domu telefonem VoIP. Fabryczny identyfikator telefonu jest adresem warstwy transportowej służącym komunikacji w tej samej sieci."
+        },
+        {
+          "id": "b",
+          "text": "Uczeń ogląda krótki film WWW z dźwiękiem. Obraz i dźwięk są kodowane w nagłówku warstwy transportowej."
+        },
+        {
+          "id": "c",
+          "text": "Uczeń otwiera dwa okna przeglądarki z różnymi stronami. Warstwa transportowa umożliwia dostarczenie danych do właściwej sesji przeglądarki."
+        },
+        {
+          "id": "d",
+          "text": "Pracownik otwiera firmową stronę WWW. Warstwa transportowa formatuje ekran tak, aby strona wyglądała poprawnie na każdym urządzeniu."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Warstwa transportowa rozróżnia komunikujące się procesy i sesje za pomocą numerów portów. Mapowanie konkretnego okna realizuje aplikacja; w pytaniu chodzi o rozdzielenie strumieni danych."
+    },
+    {
+      "id": "final-q033",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Host B w podsieci Teachers wysyła pakiet do hosta D w podsieci Students. Na podstawie schematu wskaż adresy warstw 2 i 3 w PDU wysyłanym z B do routera.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Docelowy MAC: 00-00-0c-94-36-ab; źródłowy MAC: 00-00-0c-94-36-bb; docelowy IP: 172.16.20.200; źródłowy IP: 172.16.10.200"
+        },
+        {
+          "id": "b",
+          "text": "Docelowy MAC: 00-00-0c-94-36-dd; źródłowy MAC: 00-00-0c-94-36-bb; docelowy IP: 172.16.20.200; źródłowy IP: 172.16.10.200"
+        },
+        {
+          "id": "c",
+          "text": "Docelowy MAC: 00-00-0c-94-36-cd; źródłowy MAC: 00-00-0c-94-36-bb; docelowy IP: 172.16.20.99; źródłowy IP: 172.16.10.200"
+        },
+        {
+          "id": "d",
+          "text": "Docelowy MAC: 00-00-0c-94-36-ab; źródłowy MAC: 00-00-0c-94-36-bb; docelowy IP: 172.16.20.200; źródłowy IP: 172.16.100.200"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "W lokalnej ramce docelowy MAC należy do interfejsu bramy, a źródłowy do B. Pakiet IP zachowuje adresy końcowych hostów B i D. Klucz A potwierdzono czerwonym oznaczeniem; źródłowe wyjaśnienie omyłkowo dotyczy portów, dlatego zastąpiono je wyjaśnieniem tego zadania.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/i204796v11n1_204796-TOPOLOGY-ARP.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 33 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q034",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Co oznacza tłumienie (attenuation) w komunikacji danych?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wzmacnianie sygnału przez urządzenie sieciowe"
+        },
+        {
+          "id": "b",
+          "text": "Przenikanie sygnału między parami kabla"
+        },
+        {
+          "id": "c",
+          "text": "Czas dotarcia sygnału do celu"
+        },
+        {
+          "id": "d",
+          "text": "Spadek siły sygnału wraz ze wzrostem odległości"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Tłumienie jest osłabieniem sygnału podczas rozchodzenia się w medium. Nie jest ani opóźnieniem, ani przesłuchem."
+    },
+    {
+      "id": "final-q035",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator próbuje skonfigurować przełącznik, ale otrzymuje komunikat błędu widoczny na ilustracji. Co jest przyczyną?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trzeba wpisać pełne polecenie configure terminal."
+        },
+        {
+          "id": "b",
+          "text": "Administrator jest już w trybie konfiguracji globalnej."
+        },
+        {
+          "id": "c",
+          "text": "Przed wydaniem polecenia trzeba wejść do uprzywilejowanego trybu EXEC."
+        },
+        {
+          "id": "d",
+          "text": "Aby wejść do konfiguracji globalnej, konieczne jest połączenie przez port konsoli."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Polecenie configure terminal jest dostępne w uprzywilejowanym EXEC (#), do którego przechodzi się poleceniem enable z trybu użytkownika (>).",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/i208399v1n1_Question-1.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 35 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q036",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa protokoły działają w najwyższej warstwie stosu TCP/IP? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "TCP"
+        },
+        {
+          "id": "b",
+          "text": "IP"
+        },
+        {
+          "id": "c",
+          "text": "UDP"
+        },
+        {
+          "id": "d",
+          "text": "POP"
+        },
+        {
+          "id": "e",
+          "text": "DNS"
+        },
+        {
+          "id": "f",
+          "text": "Ethernet"
+        }
+      ],
+      "correctOptionIds": [
+        "d",
+        "e"
+      ],
+      "explanation": "Najwyższa warstwa TCP/IP to warstwa aplikacji. POP i DNS są protokołami tej warstwy, TCP i UDP – transportowej, IP – internetowej."
+    },
+    {
+      "id": "final-q037",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Firma udostępnia folder Public na serwerze plików. Wszyscy zalogowani mogą go odczytywać, ale tylko grupa administratorów może go edytować. Który element AAA opisuje ustalanie tych uprawnień?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Automatyzacja"
+        },
+        {
+          "id": "b",
+          "text": "Rozliczanie (accounting)"
+        },
+        {
+          "id": "c",
+          "text": "Uwierzytelnianie"
+        },
+        {
+          "id": "d",
+          "text": "Autoryzacja"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Autoryzacja określa, co wolno zalogowanemu użytkownikowi. Uwierzytelnianie sprawdza jego tożsamość, a accounting rejestruje działania."
+    },
+    {
+      "id": "final-q038",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które trzy wymagania dotyczące transmisji wiadomości definiują protokoły komunikacji sieciowej? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rozmiar wiadomości"
+        },
+        {
+          "id": "b",
+          "text": "Kodowanie wiadomości"
+        },
+        {
+          "id": "c",
+          "text": "Specyfikację złączy"
+        },
+        {
+          "id": "d",
+          "text": "Wybór medium"
+        },
+        {
+          "id": "e",
+          "text": "Sposoby dostarczania wiadomości"
+        },
+        {
+          "id": "f",
+          "text": "Instalację urządzeń końcowych"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "W kontekście zasad komunikacji protokoły ustalają m.in. kodowanie, rozmiar i dostarczanie wiadomości. Wymagania fizycznego złącza są innym poziomem specyfikacji."
+    },
+    {
+      "id": "final-q039",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwie cechy opisują IP? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nie wymaga zestawienia dedykowanego połączenia od nadawcy do odbiorcy."
+        },
+        {
+          "id": "b",
+          "text": "Działa niezależnie od medium sieciowego."
+        },
+        {
+          "id": "c",
+          "text": "Retransmituje pakiety w razie błędów."
+        },
+        {
+          "id": "d",
+          "text": "U odbiorcy porządkuje pakiety dostarczone w niewłaściwej kolejności."
+        },
+        {
+          "id": "e",
+          "text": "Gwarantuje dostarczenie pakietów."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "IP jest bezpołączeniowy, działa w modelu best-effort i nie zależy od konkretnego medium. Sam nie gwarantuje dostarczenia ani porządkowania i retransmisji danych."
+    },
+    {
+      "id": "final-q040",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Pracownik loguje się zdalnie do firmy nazwą użytkownika i hasłem, a następnie prowadzi ważną wideokonferencję wymagającą wysokiej jakości obrazu. Gdy główne łącze ISP przestaje działać, po kilku sekundach uruchamia się zapasowe, a uczestnicy nie zauważają przerwy. Które trzy cechy sieci opisuje ta sytuacja? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bezpieczeństwo"
+        },
+        {
+          "id": "b",
+          "text": "Jakość usług (QoS)"
+        },
+        {
+          "id": "c",
+          "text": "Skalowalność"
+        },
+        {
+          "id": "d",
+          "text": "Sieć przez instalację elektryczną (powerline)"
+        },
+        {
+          "id": "e",
+          "text": "Integralność"
+        },
+        {
+          "id": "f",
+          "text": "Odporność na awarie"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "f"
+      ],
+      "explanation": "Logowanie ilustruje bezpieczeństwo, wymagania wideokonferencji – QoS, a automatyczne uruchomienie łącza zapasowego – odporność na awarie."
+    },
+    {
+      "id": "final-q041",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa czynniki często pogarszają jakość sygnału w okablowaniu UTP? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nieprawidłowe zakończenie przewodu"
+        },
+        {
+          "id": "b",
+          "text": "Niska jakość ekranu kabla"
+        },
+        {
+          "id": "c",
+          "text": "Prowadzenie kabli w rurach instalacyjnych"
+        },
+        {
+          "id": "d",
+          "text": "Niska jakość kabla lub złączy"
+        },
+        {
+          "id": "e",
+          "text": "Utrata światła na dużej odległości"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "UTP nie ma metalowego ekranu. Błędy zakończenia i słabe przewody lub złącza pogarszają parametry elektryczne toru."
+    },
+    {
+      "id": "final-q042",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "W której podsieci adres 192.168.1.96 jest użytecznym adresem hosta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "192.168.1.64/26"
+        },
+        {
+          "id": "b",
+          "text": "192.168.1.32/27"
+        },
+        {
+          "id": "c",
+          "text": "192.168.1.32/28"
+        },
+        {
+          "id": "d",
+          "text": "192.168.1.64/29"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Podsieć 192.168.1.64/26 ma hosty od 192.168.1.65 do 192.168.1.126. Adres .96 mieści się w tym zakresie."
+    },
+    {
+      "id": "final-q043",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Na podstawie wyniku polecenia widocznego na ilustracji wskaż dwa prawdziwe stwierdzenia o łączności. Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Host nie ma skonfigurowanej bramy domyślnej."
+        },
+        {
+          "id": "b",
+          "text": "Do urządzenia 192.168.100.1 prowadzi trasa obejmująca cztery przeskoki."
+        },
+        {
+          "id": "c",
+          "text": "Istnieje łączność między tym urządzeniem a 192.168.100.1."
+        },
+        {
+          "id": "d",
+          "text": "Łączność między hostami zapewnia jakość wystarczającą do wideokonferencji."
+        },
+        {
+          "id": "e",
+          "text": "Średni czas transmisji między hostami wynosi 2 ms."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ],
+      "explanation": "Wynik tracert potwierdza osiągnięcie celu i liczbę przeskoków. Sam nie gwarantuje jakości wideokonferencji ani nie dowodzi braku bramy.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/i275429v1n1_chapter-9-WAN-images2.jpg",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 43 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q044",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Jak analizować wzorce przepływu i rodzaje ruchu za pomocą analizatora protokołów? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Przechwytywać ruch w weekendy, gdy większość pracowników nie pracuje."
+        },
+        {
+          "id": "b",
+          "text": "Przechwytywać ruch w godzinach największego obciążenia, aby uzyskać reprezentatywny obraz."
+        },
+        {
+          "id": "c",
+          "text": "Przechwytywać ruch wyłącznie w najbardziej obciążonych miejscach, np. centrum danych."
+        },
+        {
+          "id": "d",
+          "text": "Przechwytywać ruch w różnych segmentach sieci."
+        },
+        {
+          "id": "e",
+          "text": "Przechwytywać wyłącznie WAN, bo ruch WWW odpowiada za największy ruch w każdej sieci."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "Reprezentatywny pomiar obejmuje okresy szczytu oraz różne segmenty. Ograniczenie obserwacji do jednego miejsca lub czasu może zniekształcać obraz sieci."
+    },
+    {
+      "id": "final-q045",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaki skutek ma polecenie ipv6 unicast-routing w konfiguracji globalnej routera?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Automatycznie aktywuje wszystkie interfejsy."
+        },
+        {
+          "id": "b",
+          "text": "Interfejsy routera z włączonym IPv6 zaczynają wysyłać komunikaty ICMPv6 Router Advertisement."
+        },
+        {
+          "id": "c",
+          "text": "Każdy interfejs generuje adres link-local IPv6."
+        },
+        {
+          "id": "d",
+          "text": "Statycznie tworzy na routerze globalny adres unicast."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Polecenie włącza routing IPv6; na odpowiednio skonfigurowanych interfejsach umożliwia też rozsyłanie RA, o ile nie zostało ono osobno wyłączone. Nie przypisuje automatycznie globalnych adresów ani nie podnosi wszystkich interfejsów."
+    },
+    {
+      "id": "final-q046",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które trzy warstwy OSI odpowiadają warstwie aplikacji TCP/IP? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aplikacji"
+        },
+        {
+          "id": "b",
+          "text": "Sieciowa"
+        },
+        {
+          "id": "c",
+          "text": "Łącza danych"
+        },
+        {
+          "id": "d",
+          "text": "Sesji"
+        },
+        {
+          "id": "e",
+          "text": "Prezentacji"
+        },
+        {
+          "id": "f",
+          "text": "Transportowa"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Warstwa aplikacji TCP/IP obejmuje funkcje warstw aplikacji, prezentacji i sesji OSI."
+    },
+    {
+      "id": "final-q047",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "PC1 wysyła pakiet do PC2, a routing między routerami jest skonfigurowany. Co R1 zrobi z nagłówkiem Ethernet dodanym przez PC1, zanim wyśle dane interfejsem S0/0/0 widocznym na schemacie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nic, ponieważ ma trasę do sieci docelowej."
+        },
+        {
+          "id": "b",
+          "text": "Odczyta nagłówek Ethernet, aby ustalić, czy wysłać dane przez S0/0/0."
+        },
+        {
+          "id": "c",
+          "text": "Odczyta nagłówek i tylko podmieni docelowy MAC."
+        },
+        {
+          "id": "d",
+          "text": "Usunie nagłówek Ethernet i utworzy nowy nagłówek warstwy 2 odpowiedni dla łącza S0/0/0."
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Router usuwa lokalną enkapsulację warstwy 2, analizuje docelowy IP i enkapsuluje pakiet ponownie w format odpowiedni dla interfejsu wyjściowego.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/i271152v1n1_271152.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 47 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q048",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Co spowoduje niepoprawne ustawienie adresu bramy domyślnej na hoście?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Host nie będzie komunikować się z innymi hostami w lokalnej sieci."
+        },
+        {
+          "id": "b",
+          "text": "Host nie będzie komunikować się z hostami w innych sieciach."
+        },
+        {
+          "id": "c",
+          "text": "Ping do 127.0.0.1 nie powiedzie się."
+        },
+        {
+          "id": "d",
+          "text": "Host użyje ARP do automatycznego ustalenia prawidłowej bramy."
+        },
+        {
+          "id": "e",
+          "text": "Przełącznik przestanie przekazywać pakiety wysyłane przez hosta."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Brama jest potrzebna do komunikacji poza lokalną podsiecią. Zła brama nie blokuje sama w sobie lokalnej komunikacji ani pętli zwrotnej."
+    },
+    {
+      "id": "final-q049",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwie cechy opisują ARP? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Host używa tablicy MAC do odwzorowania IP na MAC podczas tworzenia ramki."
+        },
+        {
+          "id": "b",
+          "text": "Żądanie ARP trafia do wszystkich urządzeń LAN i zawiera IP odbiorcy oraz jego multicastowy MAC."
+        },
+        {
+          "id": "c",
+          "text": "Host znający lokalny docelowy IP, ale nie MAC, wysyła rozgłoszeniowe żądanie ARP."
+        },
+        {
+          "id": "d",
+          "text": "Gdy nie ma odpowiedzi ARP, nadawca rozsyła pakiet danych do wszystkich urządzeń segmentu."
+        },
+        {
+          "id": "e",
+          "text": "Urządzenie o żądanym IPv4 odpowiada komunikatem ARP Reply."
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "e"
+      ],
+      "explanation": "ARP rozwiązuje lokalny IPv4 na MAC. Żądanie jest broadcastem, a odpowiedź zwykle unicastem skierowanym do pytającego. Host korzysta z pamięci ARP, a nie tablicy przełączania MAC."
+    },
+    {
+      "id": "final-q050",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator dodaje sieć LAN w oddziale. Musi ona obsłużyć 90 urządzeń. Która maska zapewnia najmniejszą podsieć mieszczącą wymaganą liczbę hostów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.128"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.240"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.248"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.224"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Prefiks /25 pozostawia 7 bitów hosta, czyli 2^7 − 2 = 126 użytecznych adresów IPv4. Mniejsza podsieć nie pomieści wymaganej liczby urządzeń."
+    },
+    {
+      "id": "final-q051",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa komunikaty ICMPv6 nie występują w ICMP dla IPv4? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Żądanie informacji o sąsiedzie (Neighbor Solicitation)"
+        },
+        {
+          "id": "b",
+          "text": "Cel nieosiągalny (Destination Unreachable)"
+        },
+        {
+          "id": "c",
+          "text": "Potwierdzenie hosta (Host Confirmation)"
+        },
+        {
+          "id": "d",
+          "text": "Przekroczony czas (Time Exceeded)"
+        },
+        {
+          "id": "e",
+          "text": "Ogłoszenie routera (Router Advertisement)"
+        },
+        {
+          "id": "f",
+          "text": "Przekierowanie trasy (Route Redirection)"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "e"
+      ],
+      "explanation": "Neighbor Solicitation i Router Advertisement należą do mechanizmów Neighbor Discovery w IPv6. W tym porównaniu kursowym nie występują jako odpowiadające im komunikaty podstawowego ICMPv4."
+    },
+    {
+      "id": "final-q052",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Serwer odbiera pakiet klienta z docelowym numerem portu 80. Z jakiej usługi chce skorzystać klient?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DHCP"
+        },
+        {
+          "id": "b",
+          "text": "SMTP"
+        },
+        {
+          "id": "c",
+          "text": "DNS"
+        },
+        {
+          "id": "d",
+          "text": "HTTP"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Port 80 jest standardowo przypisany do HTTP. Numer portu docelowego identyfikuje usługę na serwerze."
+    },
+    {
+      "id": "final-q053",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką korzyść ma mała organizacja z użycia IMAP zamiast POP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "POP pozwala przechowywać wiadomości wyłącznie centralnie, a IMAP rozproszenie."
+        },
+        {
+          "id": "b",
+          "text": "Wiadomości pozostają na serwerze pocztowym, dopóki użytkownik nie usunie ich w kliencie."
+        },
+        {
+          "id": "c",
+          "text": "POP pozostawia kopie tylko przez krótki czas, a IMAP przez długi czas."
+        },
+        {
+          "id": "d",
+          "text": "IMAP wysyła i odbiera pocztę, a POP tylko ją odbiera."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "IMAP synchronizuje skrzynkę na serwerze i umożliwia dostęp z wielu urządzeń. POP może opcjonalnie pozostawiać kopie, ale nie zapewnia takiego samego modelu synchronizacji. Wysyłanie poczty realizuje SMTP."
+    },
+    {
+      "id": "final-q054",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Technik może wykonać ping do adresu IP zdalnego serwera WWW, ale nie do jego nazwy domenowej. Jakim narzędziem powinien zbadać problem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "tracert"
+        },
+        {
+          "id": "b",
+          "text": "ipconfig"
+        },
+        {
+          "id": "c",
+          "text": "netstat"
+        },
+        {
+          "id": "d",
+          "text": "nslookup"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Łączność po IP działa, więc podejrzenie pada na rozwiązywanie nazw. nslookup pozwala sprawdzić zapytania i odpowiedzi DNS."
+    },
+    {
+      "id": "final-q055",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwie funkcje podwarstwy LLC umożliwiają komunikację Ethernet? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Realizuje CSMA/CD we współdzielonych sieciach half-duplex."
+        },
+        {
+          "id": "b",
+          "text": "Pozwala IPv4 i IPv6 korzystać z tego samego medium fizycznego."
+        },
+        {
+          "id": "c",
+          "text": "Integruje ruch warstwy 2 między światłowodowym 10 Gigabit Ethernet a miedzianym 1 Gigabit Ethernet."
+        },
+        {
+          "id": "d",
+          "text": "Wyznacza granice pól ramki Ethernet II."
+        },
+        {
+          "id": "e",
+          "text": "Umieszcza w ramce informacje identyfikujące enkapsulowany protokół warstwy sieciowej."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "e"
+      ],
+      "explanation": "LLC zapewnia współpracę z protokołami warstwy sieciowej. Dostęp do medium i fizyczna enkapsulacja należą do MAC; źródło opisuje rozdział funkcji w modelu kursowym."
+    },
+    {
+      "id": "final-q056",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Na przełączniku wykonano polecenie ip default-gateway 172.16.100.1. Jaki jest jego efekt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Przełącznik może komunikować się z hostami w sieci 172.16.100.0."
+        },
+        {
+          "id": "b",
+          "text": "Przełącznikiem można zarządzać zdalnie z hosta w innej sieci."
+        },
+        {
+          "id": "c",
+          "text": "Przełącznik może wysyłać i odbierać ramki wyłącznie do i od bramy 172.16.100.1."
+        },
+        {
+          "id": "d",
+          "text": "Interfejs zarządzający przełącznika otrzymuje adres 172.16.100.1."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Brama domyślna umożliwia przełącznikowi warstwy 2 odsyłanie własnego ruchu zarządzającego poza lokalną podsieć. Wymaga to również poprawnie skonfigurowanego SVI i łączności; polecenie nie przypisuje IP interfejsowi."
+    },
+    {
+      "id": "final-q057",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Co oznacza wykonanie polecenia transport input ssh dla linii VTY przełącznika?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Włącza klienta SSH na przełączniku."
+        },
+        {
+          "id": "b",
+          "text": "Wymusza użycie nazwy użytkownika i hasła jako jedynej metody zdalnego dostępu."
+        },
+        {
+          "id": "c",
+          "text": "Połączenia zdalnych użytkowników z przełącznikiem są szyfrowane."
+        },
+        {
+          "id": "d",
+          "text": "Wymaga zastrzeżonego oprogramowania klienckiego."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Polecenie dopuszcza przychodzące sesje SSH na VTY. SSH szyfruje komunikację; uruchomienie usługi wymaga także pozostałych elementów konfiguracji SSH i uwierzytelniania."
+    },
+    {
+      "id": "final-q058",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj rodzaj zagrożenia do jego przyczyny.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Skoki napięcia, spadki napięcia, zakłócenia zasilania i całkowita utrata energii.",
+          "answer": "Zagrożenia elektryczne"
+        },
+        {
+          "id": "p2",
+          "prompt": "Fizyczne uszkodzenia serwerów, routerów, przełączników, okablowania i stacji roboczych.",
+          "answer": "Zagrożenia sprzętowe"
+        },
+        {
+          "id": "p3",
+          "prompt": "Skrajne temperatury lub zbyt wysoka albo zbyt niska wilgotność.",
+          "answer": "Zagrożenia środowiskowe"
+        },
+        {
+          "id": "p4",
+          "prompt": "Wyładowania elektrostatyczne przy obsłudze podzespołów, brak części zamiennych, złe okablowanie i oznaczenia.",
+          "answer": "Zagrożenia związane z utrzymaniem"
+        }
+      ],
+      "explanation": "Infrastrukturę należy chronić zarówno przed uszkodzeniami fizycznymi, zasilaniem i warunkami otoczenia, jak i błędami konserwacji."
+    },
+    {
+      "id": "final-q059",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Niezadowolony pracownik używa bezpłatnych narzędzi do zbierania informacji o firmowej sieci Wi-Fi. Chce wykorzystać je do późniejszego włamania. Jaki typ ataku wykonuje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DoS"
+        },
+        {
+          "id": "b",
+          "text": "Atak na dostęp"
+        },
+        {
+          "id": "c",
+          "text": "Rozpoznanie (reconnaissance)"
+        },
+        {
+          "id": "d",
+          "text": "Koń trojański"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Rozpoznanie polega na zbieraniu informacji o celu, np. sieciach, urządzeniach i usługach, które mogą posłużyć do zaplanowania ataku."
+    },
+    {
+      "id": "final-q060",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką usługę zapewnia HTTP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Szyfruje wymianę tekstu, grafiki, dźwięku i wideo w WWW."
+        },
+        {
+          "id": "b",
+          "text": "Pozwala przesyłać dane między klientem a serwerem plików."
+        },
+        {
+          "id": "c",
+          "text": "Umożliwia rozmowy tekstowe w czasie rzeczywistym."
+        },
+        {
+          "id": "d",
+          "text": "Definiuje zasady wymiany tekstu, grafiki, dźwięku, wideo i innych zasobów WWW."
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "HTTP jest protokołem wymiany zasobów WWW. Szyfrowanie tej komunikacji zapewnia HTTPS, czyli HTTP chronione TLS."
+    },
+    {
+      "id": "final-q061",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Serwer odbiera pakiet klienta z docelowym numerem portu 67. Z jakiej usługi chce skorzystać klient?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FTP"
+        },
+        {
+          "id": "b",
+          "text": "DHCP"
+        },
+        {
+          "id": "c",
+          "text": "Telnet"
+        },
+        {
+          "id": "d",
+          "text": "SSH"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Port 67 jest standardowo przypisany do serwera DHCPv4. Numer portu docelowego identyfikuje usługę na serwerze."
+    },
+    {
+      "id": "final-q062",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Jakie dwa problemy może wywołać bardzo duża liczba żądań i odpowiedzi ARP? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Przełączniki przeciążają się, ponieważ skupiają cały ruch z podłączonych podsieci."
+        },
+        {
+          "id": "b",
+          "text": "Żądania ARP są broadcastami i rozchodzą się po całej podsieci."
+        },
+        {
+          "id": "c",
+          "text": "Odpowiedzi ARP mają ogromny ładunek z powodu 48-bitowego MAC i 32-bitowego IP."
+        },
+        {
+          "id": "d",
+          "text": "Liczne wiadomości ARP wymuszają wiele zmian tablicy MAC i przez to spowalniają przełączanie."
+        },
+        {
+          "id": "e",
+          "text": "Wszystkie węzły lokalnej sieci muszą przetwarzać przychodzące rozgłoszeniowe żądania ARP."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "e"
+      ],
+      "explanation": "Broadcasty zużywają zasoby łącza oraz procesora odbiorców w tej samej domenie rozgłoszeniowej. Samo odświeżanie ARP nie oznacza ciągłej zmiany przypisania MAC do portów."
+    },
+    {
+      "id": "final-q063",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Nowe komputery Windows w podsieci mają dostęp do zasobów lokalnych, ale nie do Internetu. Technik chce sprawdzić konfigurację IP, DNS i łączność z lokalnym routerem. Których trzech narzędzi powinien użyć? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "netsh interface ipv6 show neighbor"
+        },
+        {
+          "id": "b",
+          "text": "arp -a"
+        },
+        {
+          "id": "c",
+          "text": "tracert"
+        },
+        {
+          "id": "d",
+          "text": "ping"
+        },
+        {
+          "id": "e",
+          "text": "ipconfig"
+        },
+        {
+          "id": "f",
+          "text": "nslookup"
+        },
+        {
+          "id": "g",
+          "text": "telnet"
+        }
+      ],
+      "correctOptionIds": [
+        "d",
+        "e",
+        "f"
+      ],
+      "explanation": "ipconfig pokazuje konfigurację IP, ping sprawdza osiągalność, a nslookup diagnozuje rozwiązywanie nazw DNS."
+    },
+    {
+      "id": "final-q064",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Co zrobi router bezpośrednio po dopasowaniu docelowego IP do wpisu sieci bezpośrednio połączonej w tablicy routingu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ponownie przeanalizuje docelowy adres IP."
+        },
+        {
+          "id": "b",
+          "text": "Skieruje pakiet do odpowiedniego bezpośrednio połączonego interfejsu."
+        },
+        {
+          "id": "c",
+          "text": "Wyszuka adres kolejnego routera na trasie."
+        },
+        {
+          "id": "d",
+          "text": "Odrzuci ruch po sprawdzeniu tablicy."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Trasa bezpośrednio połączona wskazuje interfejs wyjściowy do sieci odbiorcy. Router przygotowuje przekazanie nim pakietu, rozwiązując w razie potrzeby adres warstwy 2."
+    },
+    {
+      "id": "final-q065",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje oprogramowanie antyszpiegowskie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aplikacje chroniące urządzenia końcowe przed infekcją złośliwym oprogramowaniem"
+        },
+        {
+          "id": "b",
+          "text": "Urządzenie filtrujące dostęp i ruch przychodzący"
+        },
+        {
+          "id": "c",
+          "text": "Oprogramowanie routera filtrujące ruch według IP lub aplikacji"
+        },
+        {
+          "id": "d",
+          "text": "Protokół tunelowania zapewniający zdalny bezpieczny dostęp do sieci organizacji"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Oprogramowanie antyszpiegowskie wykrywa i usuwa spyware oraz zapobiega jego działaniu. Poprawna opcja źródłowa opisuje ogólnie ochronę przed malware."
+    },
+    {
+      "id": "final-q066",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator chce zachować poufność identyfikatora, hasła i treści sesji podczas zdalnego zarządzania przełącznikiem przez CLI. Jaką metodę dostępu powinien wybrać?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Telnet"
+        },
+        {
+          "id": "b",
+          "text": "AUX"
+        },
+        {
+          "id": "c",
+          "text": "SSH"
+        },
+        {
+          "id": "d",
+          "text": "Konsola"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "SSH zapewnia szyfrowane zdalne połączenie. Telnet przesyła dane jawnym tekstem, a konsola i AUX nie są w tym zadaniu szyfrowaną sesją sieciową CLI."
+    },
+    {
+      "id": "final-q067",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa działania najskuteczniej chronią przed malware spośród podanych? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wdrożenie VPN"
+        },
+        {
+          "id": "b",
+          "text": "Wdrożenie zapór sieciowych"
+        },
+        {
+          "id": "c",
+          "text": "Wdrożenie RAID"
+        },
+        {
+          "id": "d",
+          "text": "Stosowanie silnych haseł"
+        },
+        {
+          "id": "e",
+          "text": "Aktualizowanie systemu operacyjnego i aplikacji"
+        },
+        {
+          "id": "f",
+          "text": "Instalowanie i aktualizowanie antywirusa"
+        }
+      ],
+      "correctOptionIds": [
+        "e",
+        "f"
+      ],
+      "explanation": "Aktualizacje usuwają znane podatności, a aktualna ochrona antywirusowa wykrywa i blokuje złośliwy kod. Pozostałe mechanizmy rozwiązują inne problemy lub jedynie uzupełniają ochronę."
+    },
+    {
+      "id": "final-q068",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Dodatek do arkusza kalkulacyjnego wyłącza lokalną zaporę programową. Jaki typ zagrożenia najlepiej opisuje tę sytuację?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atak brute-force"
+        },
+        {
+          "id": "b",
+          "text": "Koń trojański"
+        },
+        {
+          "id": "c",
+          "text": "DoS"
+        },
+        {
+          "id": "d",
+          "text": "Przepełnienie bufora"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Pozornie przydatny dodatek wykonuje ukryte złośliwe działania, co jest typowym zachowaniem konia trojańskiego."
+    },
+    {
+      "id": "final-q069",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Które pole ramki jest tworzone przez nadawcę i używane przez odbiorcę do wykrywania zmian danych wskutek zakłóceń, zniekształcenia lub utraty sygnału?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pole UDP"
+        },
+        {
+          "id": "b",
+          "text": "Pole kontroli błędów warstwy transportowej"
+        },
+        {
+          "id": "c",
+          "text": "Pole kontroli przepływu"
+        },
+        {
+          "id": "d",
+          "text": "Sekwencja kontrolna ramki (FCS)"
+        },
+        {
+          "id": "e",
+          "text": "Pole procesu korekcji błędów"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "FCS przechowuje wartość CRC. Odbiorca oblicza ją ponownie i porównuje z wartością w odebranej ramce. Wykrywa to błędy, ale ich nie koryguje."
+    },
+    {
+      "id": "final-q070",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator dodaje sieć LAN w oddziale. Musi ona obsłużyć 4 urządzeń. Która maska zapewnia najmniejszą podsieć mieszczącą wymaganą liczbę hostów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.248"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.0"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.128"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.192"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Prefiks /29 pozostawia 3 bitów hosta, czyli 2^3 − 2 = 6 użytecznych adresów IPv4. Mniejsza podsieć nie pomieści wymaganej liczby urządzeń."
+    },
+    {
+      "id": "final-q071",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką usługę zapewnia POP3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pobiera pocztę z serwera do lokalnej aplikacji pocztowej klienta."
+        },
+        {
+          "id": "b",
+          "text": "Umożliwia rozmowy tekstowe w czasie rzeczywistym."
+        },
+        {
+          "id": "c",
+          "text": "Zapewnia zdalny dostęp do urządzeń sieciowych i serwerów."
+        },
+        {
+          "id": "d",
+          "text": "Szyfruje zdalny dostęp do urządzeń sieciowych i serwerów."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "POP3 służy do pobierania wiadomości. Wysyłaniem zajmuje się SMTP, a zdalnym dostępem np. SSH."
+    },
+    {
+      "id": "final-q072",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa rozwiązania bezpieczeństwa według klasyfikacji kursowej najczęściej wiążą się ze środowiskiem firmowym? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oprogramowanie antyszpiegowskie"
+        },
+        {
+          "id": "b",
+          "text": "Wirtualne sieci prywatne (VPN)"
+        },
+        {
+          "id": "c",
+          "text": "Systemy zapobiegania włamaniom (IPS)"
+        },
+        {
+          "id": "d",
+          "text": "Silne hasła"
+        },
+        {
+          "id": "e",
+          "text": "Oprogramowanie antywirusowe"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ],
+      "explanation": "Zachowano klucz źródłowy: VPN i IPS. Współcześnie VPN jest również szeroko używany poza firmami, dlatego odpowiedź nie oznacza technicznego ograniczenia tych rozwiązań do przedsiębiorstw."
+    },
+    {
+      "id": "final-q073",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje oprogramowanie antywirusowe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aplikacje chroniące urządzenia końcowe przed złośliwym oprogramowaniem"
+        },
+        {
+          "id": "b",
+          "text": "Urządzenie filtrujące dostęp i ruch przychodzący do sieci"
+        },
+        {
+          "id": "c",
+          "text": "Protokół tunelowania zapewniający bezpieczny zdalny dostęp"
+        },
+        {
+          "id": "d",
+          "text": "Oprogramowanie routera filtrujące ruch według IP lub aplikacji"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Antywirus działa na urządzeniu końcowym i służy wykrywaniu, blokowaniu oraz usuwaniu malware."
+    },
+    {
+      "id": "final-q074",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jak router zapobiega nieskończonemu krążeniu odebranego pakietu IPv4 po sieci?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jeśli TTL wynosi 0, odrzuca pakiet i wysyła Destination Unreachable."
+        },
+        {
+          "id": "b",
+          "text": "Jeśli TTL wynosi 100, odrzuca pakiet i wysyła Destination Unreachable."
+        },
+        {
+          "id": "c",
+          "text": "Zmniejsza TTL o 1; gdy wynik wyniesie 0, odrzuca pakiet i wysyła Time Exceeded."
+        },
+        {
+          "id": "d",
+          "text": "Zwiększa TTL o 1; gdy wynik wyniesie 100, odrzuca pakiet i wysyła Parameter Problem."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Każdy router zmniejsza TTL przekazywanego pakietu. Po wyczerpaniu wartości pakiet jest odrzucany, a w typowym przypadku do źródła wraca ICMP Time Exceeded."
+    },
+    {
+      "id": "final-q075",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Serwer odbiera pakiet klienta z docelowym numerem portu 69. Z jakiej usługi chce skorzystać klient?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DNS"
+        },
+        {
+          "id": "b",
+          "text": "DHCP"
+        },
+        {
+          "id": "c",
+          "text": "SMTP"
+        },
+        {
+          "id": "d",
+          "text": "TFTP"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Port 69 jest standardowo przypisany do TFTP, protokołu prostego transferu plików przez UDP. Numer portu docelowego identyfikuje usługę na serwerze."
+    },
+    {
+      "id": "final-q076",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Administrator utworzył na R1 lokalne konto z hasłem secret do SSH. Jakie trzy dalsze kroki są potrzebne, aby router przyjmował wyłącznie szyfrowane połączenia SSH? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Skonfigurowanie DNS na routerze"
+        },
+        {
+          "id": "b",
+          "text": "Wygenerowanie dwukierunkowych kluczy współdzielonych"
+        },
+        {
+          "id": "c",
+          "text": "Ustawienie nazwy domeny IP routera"
+        },
+        {
+          "id": "d",
+          "text": "Wygenerowanie kluczy SSH"
+        },
+        {
+          "id": "e",
+          "text": "Dopuszczenie przychodzących sesji SSH na VTY"
+        },
+        {
+          "id": "f",
+          "text": "Dopuszczenie przychodzących sesji Telnet na VTY"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Typowa konfiguracja IOS obejmuje nazwę hosta i domeny, klucze RSA oraz transport input ssh. Linie VTY muszą korzystać z poprawnego uwierzytelniania, np. login local dla przygotowanego konta."
+    },
+    {
+      "id": "final-q077",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwie funkcje podwarstwy MAC umożliwiają komunikację Ethernet? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zapewnia komunikację między oprogramowaniem wyższych warstw a sprzętem karty Ethernet."
+        },
+        {
+          "id": "b",
+          "text": "Dodaje stopkę FCS umożliwiającą wykrywanie błędów."
+        },
+        {
+          "id": "c",
+          "text": "Umieszcza informację identyfikującą protokół warstwy sieciowej enkapsulowany w ramce."
+        },
+        {
+          "id": "d",
+          "text": "Wyznacza granice pól ramki Ethernet II."
+        },
+        {
+          "id": "e",
+          "text": "Dodaje informacje sterujące Ethernet do danych protokołu sieciowego."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "Zachowano klucz źródłowy B i D. MAC odpowiada m.in. za format ramki i FCS; pytanie odróżnia te konkretne funkcje od ogólnie opisanej informacji sterującej przypisywanej LLC w kursie."
+    },
+    {
+      "id": "final-q078",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Urządzenie IPv6 wysyła pakiet pod adres FF02::2. Do kogo jest on skierowany?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do wszystkich urządzeń IPv6 na lokalnym łączu"
+        },
+        {
+          "id": "b",
+          "text": "Do wszystkich serwerów DHCPv6"
+        },
+        {
+          "id": "c",
+          "text": "Do wszystkich urządzeń IPv6 w całej sieci"
+        },
+        {
+          "id": "d",
+          "text": "Do wszystkich routerów IPv6 na lokalnym łączu"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "FF02::2 jest multicastowym adresem wszystkich routerów w zasięgu lokalnego łącza. FF02::1 oznacza wszystkie węzły."
+    },
+    {
+      "id": "final-q079",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Jakie trzy części składają się na globalny adres unicast IPv6? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identyfikator podsieci"
+        },
+        {
+          "id": "b",
+          "text": "Maska podsieci"
+        },
+        {
+          "id": "c",
+          "text": "Adres broadcast"
+        },
+        {
+          "id": "d",
+          "text": "Globalny prefiks routingu"
+        },
+        {
+          "id": "e",
+          "text": "Identyfikator interfejsu"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Globalny adres unicast dzieli się na globalny prefiks routingu, identyfikator podsieci i identyfikator interfejsu. IPv6 nie korzysta z broadcastu."
+    },
+    {
+      "id": "final-q080",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Jakie trzy kwestie należy uwzględnić przy projektowaniu nowej sieci bezprzewodowej? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rozbudowane okablowanie"
+        },
+        {
+          "id": "b",
+          "text": "Opcje mobilności"
+        },
+        {
+          "id": "c",
+          "text": "Kolizje pakietów"
+        },
+        {
+          "id": "d",
+          "text": "Zakłócenia"
+        },
+        {
+          "id": "e",
+          "text": "Bezpieczeństwo"
+        },
+        {
+          "id": "f",
+          "text": "Obszar pokrycia sygnałem"
+        }
+      ],
+      "correctOptionIds": [
+        "d",
+        "e",
+        "f"
+      ],
+      "explanation": "W tym zadaniu podstawowe zagadnienia planowania WLAN to interferencje, bezpieczeństwo oraz zasięg pokrycia."
+    },
+    {
+      "id": "final-q081",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator ustawił baner na urządzeniu Cisco. Jak najszybciej sprawdzi, czy komunikat jest poprawnie skonfigurowany?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naciśnie Ctrl-Z w uprzywilejowanym EXEC."
+        },
+        {
+          "id": "b",
+          "text": "Opuści tryb konfiguracji globalnej."
+        },
+        {
+          "id": "c",
+          "text": "Wyłączy i ponownie włączy zasilanie."
+        },
+        {
+          "id": "d",
+          "text": "Uruchomi urządzenie ponownie."
+        },
+        {
+          "id": "e",
+          "text": "Zakończy sesję z uprzywilejowanego EXEC i naciśnie Enter."
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "Baner można sprawdzić przez zakończenie sesji i rozpoczęcie nowej, bez restartu urządzenia. Samo przejście między trybami konfiguracji zwykle go nie wyświetla."
+    },
+    {
+      "id": "final-q082",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaka metoda zarządza rywalizacyjnym dostępem do medium w sieci bezprzewodowej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Przekazywanie tokena"
+        },
+        {
+          "id": "b",
+          "text": "CSMA/CA"
+        },
+        {
+          "id": "c",
+          "text": "Porządkowanie według priorytetów"
+        },
+        {
+          "id": "d",
+          "text": "CSMA/CD"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Wi-Fi używa CSMA/CA, czyli unikania kolizji. CSMA/CD dotyczy klasycznego współdzielonego Ethernetu half-duplex."
+    },
+    {
+      "id": "final-q083",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką funkcję realizuje warstwa łącza danych?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Formatuje dane do prezentacji."
+        },
+        {
+          "id": "b",
+          "text": "Zapewnia dostarczanie danych między końcowymi hostami przez całą trasę."
+        },
+        {
+          "id": "c",
+          "text": "Zapewnia dostarczanie danych między dwiema aplikacjami."
+        },
+        {
+          "id": "d",
+          "text": "Umożliwia wymianę ramek przez wspólne lokalne medium."
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Warstwa łącza danych obsługuje lokalne ramki i adresowanie fizyczne. Transport między procesami należy do warstwy transportowej, a komunikacja między sieciami do sieciowej."
+    },
+    {
+      "id": "final-q084",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Do czego służy mechanizm przesuwnego okna TCP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zapewnia, że segmenty fizycznie dotrą do odbiorcy w kolejności."
+        },
+        {
+          "id": "b",
+          "text": "Kończy komunikację po zakończeniu przesyłania danych."
+        },
+        {
+          "id": "c",
+          "text": "Nakazuje retransmisję od wskazanego miejsca."
+        },
+        {
+          "id": "d",
+          "text": "Pozwala odbiorcy zażądać zmniejszenia szybkości wysyłania danych przez nadawcę."
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Zachowano najlepszą odpowiedź źródłową D. Ogólna funkcja okna to kontrola przepływu: odbiorca ogłasza liczbę bajtów, które może przyjąć. Zmniejszenie okna ogranicza nadawcę; mechanizm nie służy wyłącznie spowalnianiu."
+    },
+    {
+      "id": "final-q085",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje spyware?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urządzenie filtrujące dostęp i ruch przychodzący"
+        },
+        {
+          "id": "b",
+          "text": "Oprogramowanie instalowane na urządzeniu i zbierające informacje o użytkowniku"
+        },
+        {
+          "id": "c",
+          "text": "Atak spowalniający lub unieruchamiający urządzenie albo usługę"
+        },
+        {
+          "id": "d",
+          "text": "Wykorzystywanie skradzionych danych logowania do dostępu do prywatnych danych"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Spyware potajemnie zbiera informacje o użytkowniku lub aktywności urządzenia."
+    },
+    {
+      "id": "final-q086",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która metoda przełączania odrzuca ramki, które nie przejdą kontroli FCS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Store-and-forward"
+        },
+        {
+          "id": "b",
+          "text": "Przełączanie bez granic (borderless)"
+        },
+        {
+          "id": "c",
+          "text": "Buforowanie portu wejściowego"
+        },
+        {
+          "id": "d",
+          "text": "Cut-through"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Store-and-forward odbiera całą ramkę i kontroluje FCS przed wysłaniem. Cut-through może rozpocząć przekazywanie jeszcze przed odebraniem stopki."
+    },
+    {
+      "id": "final-q087",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Który prefiks określa zakres adresów link-local IPv6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FEC0::/10"
+        },
+        {
+          "id": "b",
+          "text": "FDEE::/7"
+        },
+        {
+          "id": "c",
+          "text": "FE80::/10"
+        },
+        {
+          "id": "d",
+          "text": "FF00::/8"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Adresy link-local należą do FE80::/10 i mają zasięg pojedynczego łącza. FF00::/8 oznacza multicast."
+    },
+    {
+      "id": "final-q088",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką usługę zapewnia FTP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Definiuje zasady wymiany zasobów multimedialnych w WWW."
+        },
+        {
+          "id": "b",
+          "text": "Umożliwia rozmowy tekstowe w czasie rzeczywistym."
+        },
+        {
+          "id": "c",
+          "text": "Umożliwia transfer danych między klientem a serwerem plików."
+        },
+        {
+          "id": "d",
+          "text": "Szyfruje wymianę tekstu, grafiki, dźwięku i wideo w WWW."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "FTP służy do przesyłania plików. Klasyczny FTP nie szyfruje automatycznie komunikacji; szyfrowane rozwiązania to np. FTPS lub odrębny protokół SFTP."
+    },
+    {
+      "id": "final-q089",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Użytkownik nie może otworzyć http://www.cisco.com/. Które dwie wartości konfiguracji hosta są potrzebne do dostępu do zdalnej strony według tego scenariusza? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Serwer DNS"
+        },
+        {
+          "id": "b",
+          "text": "Źródłowy numer portu"
+        },
+        {
+          "id": "c",
+          "text": "Serwer HTTP"
+        },
+        {
+          "id": "d",
+          "text": "Źródłowy adres MAC"
+        },
+        {
+          "id": "e",
+          "text": "Brama domyślna"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "e"
+      ],
+      "explanation": "DNS rozwiązuje nazwę, a brama kieruje ruch do zdalnej sieci. Zakłada się, że host ma już poprawny adres IP, maskę oraz łączność lokalną."
+    },
+    {
+      "id": "final-q090",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa stwierdzenia opisują zaletę lub wadę wdrożenia NAT dla IPv4? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "NAT dodaje do IPv4 uwierzytelnianie."
+        },
+        {
+          "id": "b",
+          "text": "NAT utrudnia działanie części aplikacji wymagających łączności od końca do końca."
+        },
+        {
+          "id": "c",
+          "text": "NAT zawsze pogarsza wydajność przełączników."
+        },
+        {
+          "id": "d",
+          "text": "NAT pomaga spowolnić wyczerpywanie publicznych adresów IPv4."
+        },
+        {
+          "id": "e",
+          "text": "NAT usprawnia samo przetwarzanie pakietów."
+        },
+        {
+          "id": "f",
+          "text": "NAT wymusza przechowywanie większej ilości informacji w tablicach routingu."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "Współdzielenie publicznych adresów oszczędza IPv4, ale translacja może naruszać założenia aplikacji o bezpośredniej łączności. NAT nie jest mechanizmem uwierzytelniania."
+    },
+    {
+      "id": "final-q091",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaki identyfikator interfejsu IPv6 powstanie z MAC 1C-6F-65-C2-BD-F8 przy użyciu zmodyfikowanego EUI-64?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0C6F:65FF:FEC2:BDF8"
+        },
+        {
+          "id": "b",
+          "text": "1E6F:65FF:FEC2:BDF8"
+        },
+        {
+          "id": "c",
+          "text": "C16F:65FF:FEC2:BDF8"
+        },
+        {
+          "id": "d",
+          "text": "106F:65FF:FEC2:BDF8"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "W środek MAC wstawia się FF:FE i odwraca bit U/L pierwszego bajtu: 1C XOR 02 = 1E. Wynik to 1E6F:65FF:FEC2:BDF8."
+    },
+    {
+      "id": "final-q092",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "PC1 wysyła żądanie ARP, aby móc wysłać pakiet do PC2. Na podstawie schematu wskaż, co stanie się następnie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "SW1 odpowie adresem MAC własnego Fa0/1."
+        },
+        {
+          "id": "b",
+          "text": "SW1 odpowie adresem MAC PC2."
+        },
+        {
+          "id": "c",
+          "text": "PC2 odpowie własnym adresem MAC."
+        },
+        {
+          "id": "d",
+          "text": "RT1 odpowie adresem MAC własnego Fa0/0."
+        },
+        {
+          "id": "e",
+          "text": "RT1 odpowie adresem MAC PC2."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "PC1 i PC2 są w tym samym lokalnym segmencie. PC2 rozpoznaje swój IPv4 w żądaniu i wysyła ARP Reply z własnym MAC.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2016/03/i209824v1n1_209824.jpg",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 92 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q093",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką usługę zapewnia BOOTP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Szyfruje wymianę zasobów WWW."
+        },
+        {
+          "id": "b",
+          "text": "Umożliwia transfer między klientem i serwerem plików."
+        },
+        {
+          "id": "c",
+          "text": "Jest starszym protokołem pozwalającym bezdyskowej stacji uzyskać własny IP i odnaleźć serwer BOOTP."
+        },
+        {
+          "id": "d",
+          "text": "Definiuje zasady wymiany zasobów multimedialnych w WWW."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "BOOTP służył do uzyskiwania parametrów rozruchowych i adresowych urządzeń. Jest poprzednikiem DHCP, które rozszerzyło automatyczną konfigurację."
+    },
+    {
+      "id": "final-q094",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje adware według podanych odpowiedzi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urządzenie filtrujące dostęp i ruch przychodzący do sieci"
+        },
+        {
+          "id": "b",
+          "text": "Oprogramowanie instalowane na urządzeniu i zbierające informacje o użytkowniku"
+        },
+        {
+          "id": "c",
+          "text": "Używanie skradzionych danych logowania"
+        },
+        {
+          "id": "d",
+          "text": "Atak spowalniający lub unieruchamiający urządzenie albo usługę"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Zachowano klucz źródłowy B, choć opis pasuje przede wszystkim do spyware. Adware wyświetla reklamy i może dodatkowo śledzić użytkownika; nie każde adware zbiera jego dane."
+    },
+    {
+      "id": "final-q095",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Przełącznik obsługuje ustawiony dla portu próg błędów. Na jaką metodę przełączania przejdzie po osiągnięciu tego progu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cut-through"
+        },
+        {
+          "id": "b",
+          "text": "Store-and-forward"
+        },
+        {
+          "id": "c",
+          "text": "Fast-forward"
+        },
+        {
+          "id": "d",
+          "text": "Fragment-free"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "W opisanym adaptacyjnym mechanizmie przełącznik przechodzi na store-and-forward, aby kontrolować kompletne ramki. Nie każdy przełącznik obsługuje takie przełączanie adaptacyjne."
+    },
+    {
+      "id": "final-q096",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj stwierdzenia do sieci P2P albo aplikacji P2P.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Nie wymaga dedykowanego serwera.",
+          "answer": "Sieć peer-to-peer"
+        },
+        {
+          "id": "p2",
+          "prompt": "Role klienta i serwera są ustalane dla poszczególnych żądań.",
+          "answer": "Sieć peer-to-peer"
+        },
+        {
+          "id": "p3",
+          "prompt": "Wymaga określonego interfejsu użytkownika.",
+          "answer": "Aplikacja peer-to-peer"
+        },
+        {
+          "id": "p4",
+          "prompt": "Wymaga usługi działającej w tle.",
+          "answer": "Aplikacja peer-to-peer"
+        }
+      ],
+      "explanation": "Sieć P2P umożliwia urządzeniom pełnienie ról klienta i serwera bez dedykowanego serwera. Aplikacja P2P wymaga interfejsu oraz usługi w tle. Niewykorzystany opis z ilustracji: „Urządzenia mogą pełnić tylko jedną rolę naraz”. Nie utworzono dla niego pary bez prawidłowej odpowiedzi."
+    },
+    {
+      "id": "final-q097",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Jakie są dwa podstawowe zadania podwarstwy MAC Ethernet? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wykrywanie błędów"
+        },
+        {
+          "id": "b",
+          "text": "Wyznaczanie granic ramki"
+        },
+        {
+          "id": "c",
+          "text": "Dostęp do medium"
+        },
+        {
+          "id": "d",
+          "text": "Enkapsulacja danych"
+        },
+        {
+          "id": "e",
+          "text": "Adresowanie logiczne"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "d"
+      ],
+      "explanation": "Dwa główne obszary odpowiedzialności MAC to enkapsulacja danych i dostęp do medium. Wykrywanie błędów oraz wyznaczanie granic ramki są elementami enkapsulacji, a nie odrębnymi nadrzędnymi kategoriami w tym pytaniu."
+    },
+    {
+      "id": "final-q098",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Na podstawie wyniku show ip interface brief wskaż trzy możliwe ustalenia. Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Skonfigurowano dwa interfejsy fizyczne."
+        },
+        {
+          "id": "b",
+          "text": "Przełącznik może być zarządzany zdalnie."
+        },
+        {
+          "id": "c",
+          "text": "Do jednego interfejsu fizycznego jest podłączone urządzenie."
+        },
+        {
+          "id": "d",
+          "text": "Na przełączniku skonfigurowano hasła."
+        },
+        {
+          "id": "e",
+          "text": "Do przełącznika są podłączone dwa urządzenia."
+        },
+        {
+          "id": "f",
+          "text": "Skonfigurowano domyślny SVI."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "f"
+      ],
+      "explanation": "Ilustracja pokazuje adresowany Vlan1 oraz jeden fizyczny interfejs up/up. SVI umożliwia łączność zarządzającą, ale samo polecenie nie dowodzi skonfigurowania SSH, haseł czy kompletnego zdalnego dostępu. Zachowano interpretację klucza źródłowego.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2016/03/i274067v1n1_274067.jpg",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 98 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q099",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj pole ramki do jego funkcji.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Adresowanie",
+          "answer": "Kieruje ramkę do odbiorcy."
+        },
+        {
+          "id": "p2",
+          "prompt": "Wykrywanie błędów",
+          "answer": "Sprawdza, czy ramka nie została uszkodzona podczas przesyłania."
+        },
+        {
+          "id": "p3",
+          "prompt": "Typ",
+          "answer": "Umożliwia identyfikację protokołu warstwy 3."
+        },
+        {
+          "id": "p4",
+          "prompt": "Początek ramki",
+          "answer": "Wskazuje początek ramki."
+        }
+      ],
+      "explanation": "Pola adresowe wskazują odbiorcę, FCS wykrywa błędy, a pole typu identyfikuje przenoszony protokół. Dokładna struktura zależy od protokołu warstwy łącza danych."
+    },
+    {
+      "id": "final-q100",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaki prefiks podsieci odpowiada adresowi IPv6 2001:DA48:FC5:A4:3D1B::1/64?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2001:DA48::/64"
+        },
+        {
+          "id": "b",
+          "text": "2001:DA48:FC5::A4:/64"
+        },
+        {
+          "id": "c",
+          "text": "2001:DA48:FC5:A4::/64"
+        },
+        {
+          "id": "d",
+          "text": "2001::/64"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Przy /64 pierwsze cztery hekstety stanowią prefiks podsieci. Samo pole identyfikatora podsieci w typowym podziale /48 ma tu wartość A4; opcje źródłowe pytają w praktyce o cały prefiks, nie wyłącznie to pole."
+    },
+    {
+      "id": "final-q101",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj sposób ochrony zapory do mechanizmu filtrowania.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Ogranicza dostęp według numeru portu.",
+          "answer": "Filtrowanie aplikacji"
+        },
+        {
+          "id": "p2",
+          "prompt": "Ogranicza dostęp według adresu IP lub MAC.",
+          "answer": "Filtrowanie pakietów"
+        },
+        {
+          "id": "p3",
+          "prompt": "Blokuje niezamówione sesje przychodzące.",
+          "answer": "Stanowa inspekcja pakietów (SPI)"
+        },
+        {
+          "id": "p4",
+          "prompt": "Ogranicza dostęp do witryn internetowych.",
+          "answer": "Filtrowanie URL"
+        }
+      ],
+      "explanation": "Zachowano uproszczone kategorie kursowe. W praktyce filtrowanie numerów portów jest również elementem filtrowania pakietów, a filtrowanie aplikacji może rozpoznawać ruch głębiej niż po samym porcie."
+    },
+    {
+      "id": "final-q102",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Użytkownicy w pewnych porach tygodnia obserwują dłuższe logowanie i wolniejszy dostęp do zasobów. Co inżynier powinien sprawdzić, aby ocenić, czy to normalne zachowanie sieci?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rekordy i komunikaty syslog"
+        },
+        {
+          "id": "b",
+          "text": "Bazowy profil wydajności sieci (baseline)"
+        },
+        {
+          "id": "c",
+          "text": "Wyniki debugowania i przechwycone pakiety"
+        },
+        {
+          "id": "d",
+          "text": "Pliki konfiguracji sieci"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Baseline opisuje typowe parametry działania. Porównanie pomiarów z profilem odniesienia pozwala ustalić, czy obserwowane spowolnienie odbiega od normy."
+    },
+    {
+      "id": "final-q103",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jak service password-encryption poprawia ochronę haseł na routerach i przełącznikach Cisco?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wymaga zaszyfrowanych haseł podczas połączeń Telnet."
+        },
+        {
+          "id": "b",
+          "text": "Koduje hasła zapisane w plikach konfiguracji urządzenia."
+        },
+        {
+          "id": "c",
+          "text": "Wymaga wpisywania zaszyfrowanej postaci hasła przy dostępie konsolowym."
+        },
+        {
+          "id": "d",
+          "text": "Szyfruje hasła przesyłane przez sieć."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Polecenie ukrywa jawne hasła w konfiguracji. Tradycyjny typ 7 jest odwracalnym, słabym kodowaniem, a nie silną ochroną. Polecenie nie szyfruje transmisji Telnet."
+    },
+    {
+      "id": "final-q104",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa stwierdzenia poprawnie porównują nagłówki IPv4 i IPv6? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "W IPv6 zachowano pole adresu źródłowego."
+        },
+        {
+          "id": "b",
+          "text": "W IPv6 usunięto pole wersji."
+        },
+        {
+          "id": "c",
+          "text": "Pole adresu docelowego pojawiło się dopiero w IPv6."
+        },
+        {
+          "id": "d",
+          "text": "W IPv6 zachowano sumę kontrolną nagłówka."
+        },
+        {
+          "id": "e",
+          "text": "Pole TTL z IPv4 zastąpiono w IPv6 polem Hop Limit."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "e"
+      ],
+      "explanation": "Oba nagłówki mają wersję oraz adresy źródłowy i docelowy. IPv6 nie ma sumy kontrolnej nagłówka, a limit przeskoków pełni rolę podobną do TTL."
+    },
+    {
+      "id": "final-q105",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator dzieli 192.168.10.0/24 na cztery sieci o tej samej masce: telefony IP potrzebują 22 adresów, komputery 20, drukarki 2, a skanery 2. Która wspólna maska wykorzysta przestrzeń adresową najoszczędniej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.192"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.252"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.240"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.248"
+        },
+        {
+          "id": "e",
+          "text": "255.255.255.0"
+        },
+        {
+          "id": "f",
+          "text": "255.255.255.224"
+        }
+      ],
+      "correctOptionIds": [
+        "f"
+      ],
+      "explanation": "Wspólna maska musi pomieścić największą sieć, czyli 22 hosty. /27 daje 30 użytecznych adresów i jest najmniejszą odpowiednią podsiecią."
+    },
+    {
+      "id": "final-q106",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje kradzież tożsamości?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Używanie skradzionych danych logowania do dostępu do prywatnych danych"
+        },
+        {
+          "id": "b",
+          "text": "Oprogramowanie routera filtrujące ruch według IP lub aplikacji"
+        },
+        {
+          "id": "c",
+          "text": "Oprogramowanie wykrywające szybko rozprzestrzeniające się zagrożenia"
+        },
+        {
+          "id": "d",
+          "text": "Protokół tunelowania zapewniający bezpieczny zdalny dostęp do sieci organizacji"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Kradzież tożsamości obejmuje posługiwanie się cudzymi danymi lub kontem w celu uzyskania nieuprawnionego dostępu albo działania jako inna osoba."
+    },
+    {
+      "id": "final-q107",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator dodaje sieć LAN w oddziale. Musi ona obsłużyć 200 urządzeń. Która maska zapewnia najmniejszą podsieć mieszczącą wymaganą liczbę hostów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.240"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.0"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.248"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.224"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Prefiks /24 pozostawia 8 bitów hosta, czyli 2^8 − 2 = 254 użytecznych adresów IPv4. Mniejsza podsieć nie pomieści wymaganej liczby urządzeń."
+    },
+    {
+      "id": "final-q108",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Jakie trzy elementy określają powszechnie stosowane standardy budowy i instalowania okablowania? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Koszt metra kabla"
+        },
+        {
+          "id": "b",
+          "text": "Długości kabli"
+        },
+        {
+          "id": "c",
+          "text": "Kolor obudowy złącza"
+        },
+        {
+          "id": "d",
+          "text": "Przypisanie przewodów do pinów"
+        },
+        {
+          "id": "e",
+          "text": "Typy złączy"
+        },
+        {
+          "id": "f",
+          "text": "Wytrzymałość plastikowej izolacji na rozciąganie"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Standardy okablowania określają m.in. dopuszczalne długości, typy złączy i układy zakończeń, takie jak T568A oraz T568B."
+    },
+    {
+      "id": "final-q109",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaki błąd zakończenia kabla pokazano na ilustracji?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nie należało usuwać miedzianego oplotu."
+        },
+        {
+          "id": "b",
+          "text": "Zastosowano zły typ złącza."
+        },
+        {
+          "id": "c",
+          "text": "Odcinki rozplecionych przewodów są za długie."
+        },
+        {
+          "id": "d",
+          "text": "Żyły są zbyt grube dla złącza."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Należy zachować skręt par możliwie blisko styków i zacisnąć płaszcz kabla w złączu. Zbyt długie rozplecenie zwiększa podatność na przesłuchy.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/i274300v1n1_209630-300x221-1.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 109 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q110",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj cechę do adresu IP albo MAC.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Występuje w nagłówku warstwy 3.",
+          "answer": "Adres IP"
+        },
+        {
+          "id": "p2",
+          "prompt": "Dzieli się na część sieciową i identyfikator hosta lub interfejsu.",
+          "answer": "Adres IP"
+        },
+        {
+          "id": "p3",
+          "prompt": "Ma 32 albo 128 bitów.",
+          "answer": "Adres IP"
+        },
+        {
+          "id": "p4",
+          "prompt": "Występuje w nagłówku warstwy 2.",
+          "answer": "Adres MAC"
+        },
+        {
+          "id": "p5",
+          "prompt": "W typowym fabrycznym adresie dzieli się na OUI i identyfikator urządzenia.",
+          "answer": "Adres MAC"
+        },
+        {
+          "id": "p6",
+          "prompt": "Typowy adres Ethernet ma 48 bitów.",
+          "answer": "Adres MAC"
+        }
+      ],
+      "explanation": "IPv4 ma 32 bity, IPv6 – 128 bitów, a typowy MAC Ethernet – 48. Podział na OUI i część urządzenia dotyczy fabrycznego adresowania; lokalnie administrowane adresy nie muszą odzwierciedlać producenta."
+    },
+    {
+      "id": "final-q111",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Serwer odbiera pakiet klienta z docelowym numerem portu 143. Z jakiej usługi chce skorzystać klient?",
+      "options": [
+        {
+          "id": "a",
+          "text": "IMAP"
+        },
+        {
+          "id": "b",
+          "text": "FTP"
+        },
+        {
+          "id": "c",
+          "text": "SSH"
+        },
+        {
+          "id": "d",
+          "text": "Telnet"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Port 143 jest standardowo przypisany do IMAP, czyli dostępu do skrzynki pocztowej na serwerze. Numer portu docelowego identyfikuje usługę na serwerze."
+    },
+    {
+      "id": "final-q112",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwie cechy są wspólne dla TCP i UDP według klucza zadania? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Domyślny rozmiar okna"
+        },
+        {
+          "id": "b",
+          "text": "Komunikacja bezpołączeniowa"
+        },
+        {
+          "id": "c",
+          "text": "Numeracja portów"
+        },
+        {
+          "id": "d",
+          "text": "Trójetapowe uzgadnianie połączenia"
+        },
+        {
+          "id": "e",
+          "text": "Możliwość przesyłania cyfrowego głosu"
+        },
+        {
+          "id": "f",
+          "text": "Używanie sumy kontrolnej"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "f"
+      ],
+      "explanation": "Zachowano klucz C i F: oba protokoły mają numery portów i pole sumy kontrolnej. TCP ma połączenie i okna, UDP nie. Opcja o głosie nie jest dobrym rozróżnieniem: oba mogą przenosić takie dane, choć do komunikacji czasu rzeczywistego typowo wybiera się UDP. W IPv4 suma UDP może być pominięta."
+    },
+    {
+      "id": "final-q113",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Na podstawie schematu wybierz dwa adresy podsieci dla 10 hostów w obrębie 10.18.10.0/24. Zminimalizuj straty adresów i nie wykorzystuj już przydzielonych zakresów. Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "10.18.10.200/28"
+        },
+        {
+          "id": "b",
+          "text": "10.18.10.208/28"
+        },
+        {
+          "id": "c",
+          "text": "10.18.10.240/27"
+        },
+        {
+          "id": "d",
+          "text": "10.18.10.200/27"
+        },
+        {
+          "id": "e",
+          "text": "10.18.10.224/27"
+        },
+        {
+          "id": "f",
+          "text": "10.18.10.224/28"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "f"
+      ],
+      "explanation": "Dla 10 hostów wystarczy /28 z 14 użytecznymi adresami. Adres sieci /28 musi być wielokrotnością 16 w ostatnim oktecie; .200 nie spełnia tego warunku. W źródłowym scenariuszu wolne są .208/28 i .224/28.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/i274518v1n1_247518.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 113 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q114",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Serwer odbiera pakiet klienta z docelowym numerem portu 21. Z jakiej usługi chce skorzystać klient?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FTP"
+        },
+        {
+          "id": "b",
+          "text": "LDAP"
+        },
+        {
+          "id": "c",
+          "text": "SLP"
+        },
+        {
+          "id": "d",
+          "text": "SNMP"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Port 21 jest standardowo przypisany do połączenia sterującego FTP. Numer portu docelowego identyfikuje usługę na serwerze."
+    },
+    {
+      "id": "final-q115",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha karty sieciowej wiąże ją z warstwą łącza danych OSI?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Podłączony kabel Ethernet"
+        },
+        {
+          "id": "b",
+          "text": "Adres IP"
+        },
+        {
+          "id": "c",
+          "text": "Adres MAC"
+        },
+        {
+          "id": "d",
+          "text": "Gniazdo RJ-45"
+        },
+        {
+          "id": "e",
+          "text": "Stos TCP/IP"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Adres MAC jest adresem warstwy 2. Przewód i złącze dotyczą warstwy fizycznej, a adres IP – warstwy sieciowej."
+    },
+    {
+      "id": "final-q116",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator dodaje sieć LAN w oddziale. Musi ona obsłużyć 10 urządzeń. Która maska zapewnia najmniejszą podsieć mieszczącą wymaganą liczbę hostów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.192"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.248"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.224"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.240"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Prefiks /28 pozostawia 4 bitów hosta, czyli 2^4 − 2 = 14 użytecznych adresów IPv4. Mniejsza podsieć nie pomieści wymaganej liczby urządzeń."
+    },
+    {
+      "id": "final-q117",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaka technika w kablu UTP ogranicza przesłuchy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Owijanie par folią ekranującą"
+        },
+        {
+          "id": "b",
+          "text": "Skręcanie przewodów w pary"
+        },
+        {
+          "id": "c",
+          "text": "Stosowanie specjalnych uziemionych złączy"
+        },
+        {
+          "id": "d",
+          "text": "Otaczanie kabla elastycznym płaszczem z tworzywa"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Skręcanie par ogranicza wzajemne oddziaływanie sygnałów. UTP nie wykorzystuje metalowego ekranu."
+    },
+    {
+      "id": "final-q118",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Sieć LBMISS z zakresu 192.168.10.0 podzielono prefiksem /29. Dla nowego budynku wybrano piątą podsieć, licząc podsieć zerową jako pierwszą. Router otrzymuje pierwszy użyteczny adres, a serwer ostatni. Jak skonfigurować serwer, aby mógł korzystać z Internetu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "IP: 192.168.10.65; maska: 255.255.255.240; brama: 192.168.10.76"
+        },
+        {
+          "id": "b",
+          "text": "IP: 192.168.10.38; maska: 255.255.255.240; brama: 192.168.10.33"
+        },
+        {
+          "id": "c",
+          "text": "IP: 192.168.10.38; maska: 255.255.255.248; brama: 192.168.10.33"
+        },
+        {
+          "id": "d",
+          "text": "IP: 192.168.10.41; maska: 255.255.255.248; brama: 192.168.10.46"
+        },
+        {
+          "id": "e",
+          "text": "IP: 192.168.10.254; maska: 255.255.255.0; brama: 192.168.10.1"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Podsieci /29 rosną co 8: .0, .8, .16, .24, .32. Piąta to 192.168.10.32/29, hosty .33–.38, broadcast .39. Brama otrzymuje .33, a serwer .38.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2017/05/i209840v1n3_209840.jpg",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 118 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q119",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Przełączniki na schemacie mają ustawienia domyślne. Host A chce komunikować się z D, ale nie zna MAC bramy domyślnej. Kto otrzyma jego żądanie ARP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tylko D"
+        },
+        {
+          "id": "b",
+          "text": "Tylko router R1"
+        },
+        {
+          "id": "c",
+          "text": "Tylko A, B i C"
+        },
+        {
+          "id": "d",
+          "text": "Tylko A, B, C i D"
+        },
+        {
+          "id": "e",
+          "text": "Tylko B i C"
+        },
+        {
+          "id": "f",
+          "text": "Tylko B, C i router R1"
+        }
+      ],
+      "correctOptionIds": [
+        "f"
+      ],
+      "explanation": "Żądanie ARP jest broadcastem w lokalnej domenie A. Otrzymują je B, C i lokalny interfejs R1; router nie przekazuje broadcastu do odległego D.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2016/03/i275353v1n1_275353.jpg",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 119 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q120",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj stwierdzenia do sieci P2P albo aplikacji P2P.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Nie wymaga dedykowanego serwera.",
+          "answer": "Sieć peer-to-peer"
+        },
+        {
+          "id": "p2",
+          "prompt": "Role klienta i serwera są ustalane dla poszczególnych żądań.",
+          "answer": "Sieć peer-to-peer"
+        },
+        {
+          "id": "p3",
+          "prompt": "Wymaga określonego interfejsu użytkownika.",
+          "answer": "Aplikacja peer-to-peer"
+        },
+        {
+          "id": "p4",
+          "prompt": "Wymaga usługi działającej w tle.",
+          "answer": "Aplikacja peer-to-peer"
+        }
+      ],
+      "explanation": "Sieć P2P umożliwia urządzeniom pełnienie ról klienta i serwera bez dedykowanego serwera. Aplikacja P2P wymaga interfejsu oraz usługi w tle. Niewykorzystany opis z ilustracji: „Urządzenia mogą pełnić tylko jedną rolę naraz”. Nie utworzono dla niego pary bez prawidłowej odpowiedzi. Zachowano powtarzające się zadanie źródłowe jako odrębną pozycję 120."
+    },
+    {
+      "id": "final-q121",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Na podstawie schematu oblicz, ile użytecznych adresów hostów pozostanie łącznie niewykorzystanych w czterech podsieciach utworzonych z 192.168.99.0 przy masce 255.255.255.192.",
+      "options": [
+        {
+          "id": "a",
+          "text": "88"
+        },
+        {
+          "id": "b",
+          "text": "200"
+        },
+        {
+          "id": "c",
+          "text": "72"
+        },
+        {
+          "id": "d",
+          "text": "224"
+        },
+        {
+          "id": "e",
+          "text": "158"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "/26 daje 62 użyteczne adresy na podsieć, czyli 248 dla czterech. Zgodnie z wymaganiami schematu wykorzystywanych jest 48, więc 248 − 48 = 200 pozostaje wolnych.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/06/i304957v1n1_209418-1591171569.7915.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 121 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q122",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jakiego złącza używa się ze skrętką w sieci Ethernet LAN?",
+      "options": [
+        {
+          "id": "a",
+          "text": "LC"
+        },
+        {
+          "id": "b",
+          "text": "SC"
+        },
+        {
+          "id": "c",
+          "text": "BNC"
+        },
+        {
+          "id": "d",
+          "text": "RJ-11"
+        },
+        {
+          "id": "e",
+          "text": "RJ-45"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "Typowe zakończenie miedzianej skrętki Ethernet to złącze 8P8C, potocznie RJ-45. Źródłowe odpowiedzi były zdjęciami podpisanych złączy; zapisano te same nazwy jako opcje tekstowe."
+    },
+    {
+      "id": "final-q123",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Serwer odbiera pakiet klienta z docelowym numerem portu 22. Z jakiej usługi chce skorzystać klient?",
+      "options": [
+        {
+          "id": "a",
+          "text": "SSH"
+        },
+        {
+          "id": "b",
+          "text": "SMB/CIFS"
+        },
+        {
+          "id": "c",
+          "text": "HTTPS"
+        },
+        {
+          "id": "d",
+          "text": "SLP"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Port 22 jest standardowo przypisany do SSH. Numer portu docelowego identyfikuje usługę na serwerze."
+    },
+    {
+      "id": "final-q124",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje IPS według podanych odpowiedzi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Protokół tunelowania zapewniający zdalny bezpieczny dostęp do organizacji"
+        },
+        {
+          "id": "b",
+          "text": "Urządzenie filtrujące dostęp i ruch przychodzący do sieci"
+        },
+        {
+          "id": "c",
+          "text": "Oprogramowanie identyfikujące szybko rozprzestrzeniające się zagrożenia"
+        },
+        {
+          "id": "d",
+          "text": "Oprogramowanie routera filtrujące ruch według IP lub aplikacji"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "IPS monitoruje ruch pod kątem ataków i może je blokować. Opcja źródłowa jest uproszczona: IPS może być oprogramowaniem lub urządzeniem i nie ogranicza się do szybko rozprzestrzeniających się zagrożeń."
+    },
+    {
+      "id": "final-q125",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką usługę zapewnia DHCP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rozmowy tekstowe w czasie rzeczywistym"
+        },
+        {
+          "id": "b",
+          "text": "Zdalny dostęp do urządzeń sieciowych i serwerów"
+        },
+        {
+          "id": "c",
+          "text": "Dynamiczne przydzielanie adresów IP urządzeniom końcowym i pośredniczącym"
+        },
+        {
+          "id": "d",
+          "text": "Szyfrowany zdalny dostęp do urządzeń sieciowych i serwerów"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "DHCP automatycznie dostarcza konfigurację adresową, np. IPv4, maskę, bramę i serwery DNS. Adresy są przydzielane na czas dzierżawy."
+    },
+    {
+      "id": "final-q126",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj element nagłówka lub ramki do warstwy OSI.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Nagłówek 802.2",
+          "answer": "Warstwa 2"
+        },
+        {
+          "id": "p2",
+          "prompt": "Sekwencja kontrolna ramki FCS",
+          "answer": "Warstwa 2"
+        },
+        {
+          "id": "p3",
+          "prompt": "Docelowy adres MAC",
+          "answer": "Warstwa 2"
+        },
+        {
+          "id": "p4",
+          "prompt": "Źródłowy adres IP",
+          "answer": "Warstwa 3"
+        },
+        {
+          "id": "p5",
+          "prompt": "TTL",
+          "answer": "Warstwa 3"
+        },
+        {
+          "id": "p6",
+          "prompt": "Docelowy numer portu",
+          "answer": "Warstwa 4"
+        },
+        {
+          "id": "p7",
+          "prompt": "Numer potwierdzenia",
+          "answer": "Warstwa 4"
+        }
+      ],
+      "explanation": "Warstwa 2 obejmuje informacje ramki, warstwa 3 – pakietu IP, a warstwa 4 – TCP/UDP. FCS jest w stopce, mimo ogólnego odwołania do nagłówków w tytule źródłowym."
+    },
+    {
+      "id": "final-q127",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Przełączniki na schemacie mają ustawienia domyślne. A chce komunikować się z D, lecz nie zna MAC bramy. Które urządzenia otrzymają żądanie ARP wysłane przez A?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tylko D"
+        },
+        {
+          "id": "b",
+          "text": "Tylko A, B, C i D"
+        },
+        {
+          "id": "c",
+          "text": "Tylko B i C"
+        },
+        {
+          "id": "d",
+          "text": "Tylko B, C i router R1"
+        },
+        {
+          "id": "e",
+          "text": "Tylko A, B i C"
+        },
+        {
+          "id": "f",
+          "text": "Tylko router R1"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Broadcast ARP zostaje w lokalnej domenie rozgłoszeniowej: trafia do B, C i R1. Zachowano wariant źródłowy z inną kolejnością odpowiedzi.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/12/i360201v3n1_275353-1608482322.6606.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 127 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q128",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która technologia bezprzewodowa, dzięki małemu poborowi energii i niewielkiej szybkości transmisji, jest popularna w IoT?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bluetooth"
+        },
+        {
+          "id": "b",
+          "text": "Zigbee"
+        },
+        {
+          "id": "c",
+          "text": "WiMAX"
+        },
+        {
+          "id": "d",
+          "text": "Wi-Fi"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Zigbee jest przeznaczone m.in. dla małych, energooszczędnych czujników i urządzeń automatyki o niskiej wymaganej szybkości transmisji."
+    },
+    {
+      "id": "final-q129",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa typy ICMPv6 trzeba dopuścić w listach ACL, aby umożliwić odwzorowanie adresu warstwy 3 na MAC warstwy 2? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neighbor Solicitation – żądanie informacji o sąsiedzie"
+        },
+        {
+          "id": "b",
+          "text": "Echo Request – żądanie echa"
+        },
+        {
+          "id": "c",
+          "text": "Neighbor Advertisement – ogłoszenie sąsiada"
+        },
+        {
+          "id": "d",
+          "text": "Echo Reply – odpowiedź echa"
+        },
+        {
+          "id": "e",
+          "text": "Router Solicitation – żądanie ogłoszenia routera"
+        },
+        {
+          "id": "f",
+          "text": "Router Advertisement – ogłoszenie routera"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "IPv6 używa Neighbor Discovery zamiast ARP. Do rozwiązania adresu potrzebne są NS i NA; RS oraz RA służą m.in. odkrywaniu routerów i parametrów sieci."
+    },
+    {
+      "id": "final-q130",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Klient wygenerował adres IPv6 za pomocą SLAAC. Co musi zrobić przed rozpoczęciem korzystania z tego adresu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wysłać DHCPv6 INFORMATION-REQUEST, aby poznać DNS."
+        },
+        {
+          "id": "b",
+          "text": "Wysłać DHCPv6 REQUEST, aby otrzymać zgodę na adres."
+        },
+        {
+          "id": "c",
+          "text": "Wysłać Router Solicitation, aby ustalić bramę."
+        },
+        {
+          "id": "d",
+          "text": "Wysłać Neighbor Solicitation, aby sprawdzić, czy adres nie jest już używany."
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Duplicate Address Detection sprawdza unikalność adresu za pomocą NS. SLAAC nie wymaga przydziału adresu przez serwer DHCPv6."
+    },
+    {
+      "id": "final-q131",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Ping z hosta do bramy domyślnej nie powiódł się, ale ping do hosta poza lokalną siecią działa. Co może wyjaśniać brak odpowiedzi bramy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Brama nie działa."
+        },
+        {
+          "id": "b",
+          "text": "Brama ma niepoprawny IP."
+        },
+        {
+          "id": "c",
+          "text": "Reguły bezpieczeństwa na bramie blokują odpowiedzi na żądania ping."
+        },
+        {
+          "id": "d",
+          "text": "Stos TCP/IP bramy działa niepoprawnie."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Skoro działa komunikacja ze zdalną siecią, brama potrafi przekazywać pakiety. Może jednocześnie odrzucać ICMP kierowane do niej samej."
+    },
+    {
+      "id": "final-q132",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Organizacja otrzymała blok IPv6 2001:db8:0:ca00::/56. Ile podsieci /64 może utworzyć bez wykorzystywania bitów identyfikatora interfejsu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "256"
+        },
+        {
+          "id": "b",
+          "text": "512"
+        },
+        {
+          "id": "c",
+          "text": "1024"
+        },
+        {
+          "id": "d",
+          "text": "4096"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Między /56 a /64 pozostaje 8 bitów na podsieci: 2^8 = 256."
+    },
+    {
+      "id": "final-q133",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Sieć IPv4 musi obsłużyć 40 urządzeń wymagających IP. Która maska zapewni najmniejszą odpowiednią podsieć?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.0"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.240"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.128"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.192"
+        },
+        {
+          "id": "e",
+          "text": "255.255.255.224"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "/26, czyli 255.255.255.192, zapewnia 62 użyteczne adresy. /27 daje tylko 30, co jest niewystarczające."
+    },
+    {
+      "id": "final-q134",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Host A wysyła pakiet IP do B. Na podstawie schematu wskaż docelowy adres w ramce opuszczającej A.",
+      "options": [
+        {
+          "id": "a",
+          "text": "DD:DD:DD:DD:DD:DD"
+        },
+        {
+          "id": "b",
+          "text": "172.168.10.99"
+        },
+        {
+          "id": "c",
+          "text": "CC:CC:CC:CC:CC:CC"
+        },
+        {
+          "id": "d",
+          "text": "172.168.10.65"
+        },
+        {
+          "id": "e",
+          "text": "BB:BB:BB:BB:BB:BB"
+        },
+        {
+          "id": "f",
+          "text": "AA:AA:AA:AA:AA:AA"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "Dla zdalnego odbiorcy docelowy MAC lokalnej ramki należy do bramy. Na schemacie jest to BB:BB:BB:BB:BB:BB. Docelowy IP pakietu nadal wskazuje B.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/i274590v1n1_274590.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 134 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q135",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaką korzyść w sieciach daje przetwarzanie w chmurze?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urządzenia codziennego użytku stają się inteligentne dzięki połączeniom z innymi urządzeniami."
+        },
+        {
+          "id": "b",
+          "text": "Pozwala rozszerzać możliwości bez inwestowania we własną dodatkową infrastrukturę, personel lub oprogramowanie."
+        },
+        {
+          "id": "c",
+          "text": "Pozwala pracownikom korzystać z prywatnych narzędzi do komunikacji w sieci firmowej."
+        },
+        {
+          "id": "d",
+          "text": "Wykorzystuje istniejące przewody elektryczne zamiast nowych kabli sieciowych."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Chmura pozwala korzystać z zasobów usługodawcy zamiast samodzielnie budować i utrzymywać całość infrastruktury. Korzyść nie oznacza braku kosztów korzystania z usługi."
+    },
+    {
+      "id": "final-q136",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa stwierdzenia o MAC i IP są prawdziwe podczas transmisji bez NAT? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Docelowy IP w pakiecie pozostaje taki sam na całej trasie do odbiorcy."
+        },
+        {
+          "id": "b",
+          "text": "Docelowy MAC nigdy nie zmienia się przy przejściu przez siedem routerów."
+        },
+        {
+          "id": "c",
+          "text": "Każda zmiana docelowego MAC wymaga nowego docelowego IP."
+        },
+        {
+          "id": "d",
+          "text": "Źródłowy i docelowy MAC mają znaczenie lokalne i zmieniają się przy przejściu ramki między sieciami LAN."
+        },
+        {
+          "id": "e",
+          "text": "Pakiet po przejściu przez cztery routery zmienia docelowy IP czterokrotnie."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "Adresy IP identyfikują końce komunikacji, a MAC służą dostarczeniu na lokalnym łączu. Router usuwa ramkę wejściową i tworzy nową dla wyjścia."
+    },
+    {
+      "id": "final-q137",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha najlepiej opisuje warstwę łącza danych?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Generuje sygnały elektryczne lub optyczne reprezentujące 0 i 1."
+        },
+        {
+          "id": "b",
+          "text": "Zamienia strumień bitów na ustalony kod sygnałowy."
+        },
+        {
+          "id": "c",
+          "text": "Ukrywa przed protokołem wyższej warstwy szczegóły używanego medium fizycznego."
+        },
+        {
+          "id": "d",
+          "text": "Przyjmuje pakiety warstwy 3 i wyznacza ich trasę do zdalnej sieci."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Warstwa łącza danych zapewnia interfejs między pakietami wyższej warstwy a lokalnym medium. Generowanie sygnałów należy do fizycznej, a routing do sieciowej."
+    },
+    {
+      "id": "final-q138",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które trzy stwierdzenia opisują CSMA/CD? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Po kolizji nadawać może tylko urządzenie posiadające token."
+        },
+        {
+          "id": "b",
+          "text": "Urządzenie nasłuchuje i czeka na wolne medium przed nadawaniem."
+        },
+        {
+          "id": "c",
+          "text": "Po kolizji hosty próbują ponownie po losowym czasie odczekiwania."
+        },
+        {
+          "id": "d",
+          "text": "Urządzenia współdzielonego segmentu obserwują dane w tym samym medium."
+        },
+        {
+          "id": "e",
+          "text": "Sygnał jam oznacza usunięcie kolizji i zwolnienie medium."
+        },
+        {
+          "id": "f",
+          "text": "Urządzeniom można przydzielić wyższy priorytet nadawania."
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "CSMA/CD dotyczy współdzielonego Ethernetu half-duplex: nasłuch, wykrycie kolizji, sygnał jam i losowe odczekiwanie. Token nie jest częścią tej metody; współczesny Ethernet full-duplex jej nie używa."
+    },
+    {
+      "id": "final-q139",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Co wyświetla show startup-config?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obraz IOS skopiowany do RAM"
+        },
+        {
+          "id": "b",
+          "text": "Program rozruchowy w ROM"
+        },
+        {
+          "id": "c",
+          "text": "Bieżącą konfigurację roboczą z RAM"
+        },
+        {
+          "id": "d",
+          "text": "Zapisaną konfigurację startową z NVRAM"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Startup-config to konfiguracja odczytywana przy uruchomieniu, tradycyjnie zapisana w NVRAM. Bieżącą konfigurację pokazuje show running-config."
+    },
+    {
+      "id": "final-q140",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa polecenia na hoście Windows pokazują tablicę routingu? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "netstat -s"
+        },
+        {
+          "id": "b",
+          "text": "route print"
+        },
+        {
+          "id": "c",
+          "text": "show ip route"
+        },
+        {
+          "id": "d",
+          "text": "netstat -r"
+        },
+        {
+          "id": "e",
+          "text": "tracert"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "route print oraz netstat -r wyświetlają tablicę tras Windows. show ip route jest poleceniem Cisco IOS, a tracert bada drogę pakietów."
+    },
+    {
+      "id": "final-q141",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwie funkcje zapewnia warstwa sieciowa? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kierowanie pakietów do hostów w innych sieciach"
+        },
+        {
+          "id": "b",
+          "text": "Umieszczanie danych bezpośrednio w medium"
+        },
+        {
+          "id": "c",
+          "text": "Przenoszenie danych między procesami hostów źródłowego i docelowego"
+        },
+        {
+          "id": "d",
+          "text": "Zapewnianie dedykowanych połączeń od końca do końca"
+        },
+        {
+          "id": "e",
+          "text": "Zapewnianie urządzeniom końcowym identyfikatora sieciowego"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "e"
+      ],
+      "explanation": "Warstwa sieciowa obejmuje adresowanie logiczne oraz routing i przekazywanie pakietów. Komunikację procesów rozróżnia warstwa transportowa."
+    },
+    {
+      "id": "final-q142",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwa stwierdzenia opisują tablicę routingu IPv4 routera? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Interfejsy bezpośrednio połączone mają kody źródła tras C i S."
+        },
+        {
+          "id": "b",
+          "text": "Z wielu tras do tego samego celu wybiera się tę o wyższej metryce."
+        },
+        {
+          "id": "c",
+          "text": "Tablicę routingu routera wyświetla netstat -r."
+        },
+        {
+          "id": "d",
+          "text": "Zawiera MAC każdego aktywnego interfejsu."
+        },
+        {
+          "id": "e",
+          "text": "Przechowuje informacje o trasach wynikających z aktywnych interfejsów routera."
+        },
+        {
+          "id": "f",
+          "text": "Skonfigurowana statyczna trasa domyślna może występować z kodem źródła S."
+        }
+      ],
+      "correctOptionIds": [
+        "e",
+        "f"
+      ],
+      "explanation": "C oznacza sieć bezpośrednio połączoną, L – trasę lokalną, S – statyczną; domyślna często ma zapis S*. Wybrana trasa musi spełniać warunki instalacji, np. osiągalny next-hop. Tablica tras nie jest tablicą MAC."
+    },
+    {
+      "id": "final-q143",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Która cecha opisuje VPN według podanych odpowiedzi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oprogramowanie routera filtrujące ruch według IP lub aplikacji"
+        },
+        {
+          "id": "b",
+          "text": "Oprogramowanie identyfikujące szybko rozprzestrzeniające się zagrożenia"
+        },
+        {
+          "id": "c",
+          "text": "Tunelowanie zapewniające zdalnym użytkownikom bezpieczny dostęp do sieci organizacji"
+        },
+        {
+          "id": "d",
+          "text": "Urządzenie filtrujące dostęp i ruch przychodzący do sieci"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "VPN tworzy logiczne połączenie przez inną sieć. Zdalny VPN zwykle wykorzystuje uwierzytelnianie i szyfrowanie; VPN to rozwiązanie, nie nazwa pojedynczego protokołu."
+    },
+    {
+      "id": "final-q144",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Dlaczego przełącznik warstwy 2 może potrzebować adresu IP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aby wysyłać broadcasty do podłączonych komputerów"
+        },
+        {
+          "id": "b",
+          "text": "Aby działać jako brama domyślna"
+        },
+        {
+          "id": "c",
+          "text": "Aby umożliwić zdalne zarządzanie"
+        },
+        {
+          "id": "d",
+          "text": "Aby odbierać ramki od podłączonych komputerów"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Do samego przełączania ramek według MAC adres IP nie jest potrzebny. IP interfejsu zarządzającego umożliwia komunikację z usługami administracyjnymi przełącznika."
+    },
+    {
+      "id": "final-q145",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj opis do terminu.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Umieszczanie wiadomości jednego formatu wewnątrz wiadomości innego formatu.",
+          "answer": "Enkapsulacja wiadomości"
+        },
+        {
+          "id": "p2",
+          "prompt": "Dzielenie długiej wiadomości na mniejsze części przed wysłaniem do sieci.",
+          "answer": "Dobór rozmiaru wiadomości"
+        },
+        {
+          "id": "p3",
+          "prompt": "Przekształcenie informacji do formatu odpowiedniego do transmisji.",
+          "answer": "Kodowanie wiadomości"
+        }
+      ],
+      "explanation": "Enkapsulacja dodaje opakowanie protokołu, podział dopasowuje rozmiary jednostek, a kodowanie ustala reprezentację informacji."
+    },
+    {
+      "id": "final-q146",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Użytkownik wysyła żądanie HTTP do serwera WWW w zdalnej sieci. Jaki adres jest dodawany jako docelowy w lokalnej ramce?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Domena sieciowa hosta docelowego"
+        },
+        {
+          "id": "b",
+          "text": "Adres IP bramy domyślnej"
+        },
+        {
+          "id": "c",
+          "text": "MAC końcowego hosta docelowego"
+        },
+        {
+          "id": "d",
+          "text": "MAC bramy domyślnej"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Ramka lokalna trafia do bramy, która przekazuje pakiet dalej. Docelowy IP pakietu identyfikuje serwer, ale docelowy MAC ramki identyfikuje lokalnego następnego odbiorcę."
+    },
+    {
+      "id": "final-q147",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Jaka jest korzyść korzystania z protokołu określonego otwartym standardem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Firma może zmonopolizować rynek."
+        },
+        {
+          "id": "b",
+          "text": "Protokół działa tylko na sprzęcie jednego producenta."
+        },
+        {
+          "id": "c",
+          "text": "Protokół nie podlega żadnym organizacjom standaryzacyjnym."
+        },
+        {
+          "id": "d",
+          "text": "Sprzyja konkurencji i zwiększa wybór rozwiązań."
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Otwarte standardy ułatwiają interoperacyjność urządzeń różnych producentów i ograniczają zależność od jednego dostawcy."
+    },
+    {
+      "id": "final-q148",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Komputer wysyła dane do serwera. Które trzy stwierdzenia poprawnie opisują działanie TCP lub UDP? Wybierz trzy odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Port źródłowy wskazuje aplikację lub usługę, która obsłuży dane powracające do komputera."
+        },
+        {
+          "id": "b",
+          "text": "TCP losuje port docelowy podczas zestawiania sesji z serwerem."
+        },
+        {
+          "id": "c",
+          "text": "Jednostki UDP są enkapsulowane w pakietach IP przesyłanych przez sieć."
+        },
+        {
+          "id": "d",
+          "text": "Docelowy port UDP wskazuje aplikację lub usługę serwera obsługującą dane."
+        },
+        {
+          "id": "e",
+          "text": "TCP jest preferowany, gdy wymagany jest mniejszy narzut."
+        },
+        {
+          "id": "f",
+          "text": "Źródłowy port TCP identyfikuje hosta w sieci."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Porty identyfikują procesy lub usługi, a IP identyfikuje hosty. UDP ma mniejszy narzut niż TCP. W źródle użyto określenia „segmenty UDP”; dokładniejszy termin to datagramy."
+    },
+    {
+      "id": "final-q149",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj opis do mechanizmu TCP.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Liczba bajtów, które odbiorca może jednorazowo przyjąć i przetworzyć.",
+          "answer": "Rozmiar okna"
+        },
+        {
+          "id": "p2",
+          "prompt": "Umożliwia identyfikowanie brakujących fragmentów danych.",
+          "answer": "Numery sekwencyjne"
+        },
+        {
+          "id": "p3",
+          "prompt": "Sposób postępowania z utraconymi fragmentami danych.",
+          "answer": "Retransmisja"
+        },
+        {
+          "id": "p4",
+          "prompt": "Informacja odbierana przez nadawcę przed wysyłaniem dalszych danych po wyczerpaniu okna.",
+          "answer": "Potwierdzenie"
+        }
+      ],
+      "explanation": "Numery sekwencyjne identyfikują pozycję bajtów strumienia, potwierdzenia informują o odbiorze, retransmisja odtwarza braki, a okno ogranicza ilość niepotwierdzonych danych. Nie jest wymagane potwierdzenie każdego segmentu przed wysłaniem następnego."
+    },
+    {
+      "id": "final-q150",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Firma używa 128.107.0.0/16. Która maska daje najwięcej równych podsieci, zapewniając zarazem wystarczająco dużo adresów hostów dla każdej sieci na schemacie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.192"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.0"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.128"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.240"
+        },
+        {
+          "id": "e",
+          "text": "255.255.255.224"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Zgodnie z wymaganiami schematu potrzebna jest maska /25, dająca 126 użytecznych adresów hostów na podsieć. W bloku /16 można utworzyć 2^(25−16) = 512 takich podsieci.",
+      "image": {
+        "src": "https://itexamanswers.net/wp-content/uploads/2020/01/i207609v1n1_207609.png",
+        "alt": "Schemat lub wynik polecenia potrzebny do rozwiązania pytania 150 egzaminu końcowego."
+      }
+    },
+    {
+      "id": "final-q151",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Administrator chce użyć jednej maski w trzech podsieciach: A – telefony IP, 10 adresów; B – komputery, 8 adresów; C – drukarki, 2 adresy. Która maska jest najmniejszą odpowiednią?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.0"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.240"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.248"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.252"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Największa podsieć potrzebuje 10 hostów. /28 daje 14 użytecznych adresów, a /29 tylko 6. Wspólna maska musi spełniać wymaganie największej sieci."
+    },
+    {
+      "id": "final-q152",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj informację do rodzaju schematu topologii.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Miejsce ustawienia komputera w sali.",
+          "answer": "Schemat topologii fizycznej"
+        },
+        {
+          "id": "p2",
+          "prompt": "Trasa kabli łączących pomieszczenia z szafami okablowania.",
+          "answer": "Schemat topologii fizycznej"
+        },
+        {
+          "id": "p3",
+          "prompt": "Adres IP serwera.",
+          "answer": "Schemat topologii logicznej"
+        }
+      ],
+      "explanation": "Schemat fizyczny pokazuje lokalizacje i okablowanie. Schemat logiczny przedstawia sposób komunikacji, adresację i logiczne połączenia."
+    },
+    {
+      "id": "final-q153",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Które dwie informacje pokazuje show ip interface brief? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adresy IP"
+        },
+        {
+          "id": "b",
+          "text": "Opisy interfejsów"
+        },
+        {
+          "id": "c",
+          "text": "Adresy MAC"
+        },
+        {
+          "id": "d",
+          "text": "Adresy następnego skoku"
+        },
+        {
+          "id": "e",
+          "text": "Stan warstwy 1"
+        },
+        {
+          "id": "f",
+          "text": "Prędkość i tryb dupleksu"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "e"
+      ],
+      "explanation": "Polecenie podaje m.in. adres IP oraz Status i Protocol. Status opisuje stan interfejsu, a Protocol stan protokołu linii."
+    },
+    {
+      "id": "final-q154",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Zewnętrzna strona WWW ładuje się wolniej niż zwykle, choć ostatecznie się otwiera. Jakiego narzędzia powinien użyć technik, aby zlokalizować problem na trasie sieciowej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ping"
+        },
+        {
+          "id": "b",
+          "text": "nslookup"
+        },
+        {
+          "id": "c",
+          "text": "tracert"
+        },
+        {
+          "id": "d",
+          "text": "ipconfig /displaydns"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "tracert pokazuje kolejne przeskoki i czasy odpowiedzi, pomagając wskazać miejsce problemu. Brak lub wolna odpowiedź pojedynczego routera nie zawsze oznacza wolne przekazywanie ruchu."
+    },
+    {
+      "id": "final-q155",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Które pole nagłówka IPv4 jest zmniejszane przez każdy router przekazujący pakiet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Długość nagłówka (Header Length)"
+        },
+        {
+          "id": "b",
+          "text": "Usługi zróżnicowane (Differentiated Services)"
+        },
+        {
+          "id": "c",
+          "text": "Czas życia (Time-to-Live)"
+        },
+        {
+          "id": "d",
+          "text": "Przesunięcie fragmentu (Fragment Offset)"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "TTL jest zmniejszany przy przekazywaniu przez router. Po wyczerpaniu wartości pakiet jest odrzucany."
+    },
+    {
+      "id": "final-q156",
+      "moduleId": "final",
+      "type": "multiple_select",
+      "prompt": "Technik rozważa światłowód w nowym centrum technologicznym. Które dwie kwestie powinien uwzględnić? Wybierz dwie odpowiedzi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zakańczanie i łączenie światłowodów wymaga innych umiejętności niż praca z miedzią."
+        },
+        {
+          "id": "b",
+          "text": "Światłowód wymaga specjalnego uziemienia dla odporności na EMI."
+        },
+        {
+          "id": "c",
+          "text": "Światłowód traci sygnał wskutek RFI."
+        },
+        {
+          "id": "d",
+          "text": "Światłowód dobrze znosi nieostrożne obchodzenie się."
+        },
+        {
+          "id": "e",
+          "text": "Światłowód zapewnia większą pojemność transmisyjną, ale jest droższy od miedzi."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "e"
+      ],
+      "explanation": "Instalacja światłowodowa wymaga właściwych narzędzi, czystości złączy i umiejętności łączenia włókien. Tor optyczny jest odporny na EMI/RFI. Zachowano kursowe porównanie kosztów, które w praktyce zależą od instalacji."
+    },
+    {
+      "id": "final-q157",
+      "moduleId": "final",
+      "type": "matching",
+      "prompt": "Dopasuj opis do właściwego adresu IP.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Adres eksperymentalny lub zarezerwowany.",
+          "answer": "240.2.6.255"
+        },
+        {
+          "id": "p2",
+          "prompt": "Adres link-local.",
+          "answer": "169.254.1.5"
+        },
+        {
+          "id": "p3",
+          "prompt": "Adres publiczny.",
+          "answer": "198.133.219.2"
+        },
+        {
+          "id": "p4",
+          "prompt": "Adres pętli zwrotnej.",
+          "answer": "127.0.0.1"
+        }
+      ],
+      "explanation": "169.254.0.0/16 to IPv4 link-local, 127.0.0.0/8 to pętla zwrotna, a 240.0.0.0/4 jest zakresem zarezerwowanym, historycznie określanym jako eksperymentalny."
+    },
+    {
+      "id": "final-q158",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Użytkownik wykonuje tracert do zdalnego urządzenia. Kiedy router na trasie przestanie przekazywać dany pakiet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gdy otrzyma komunikat ICMP Time Exceeded."
+        },
+        {
+          "id": "b",
+          "text": "Gdy RTT osiągnie zero."
+        },
+        {
+          "id": "c",
+          "text": "Gdy host odpowie ICMP Echo Reply."
+        },
+        {
+          "id": "d",
+          "text": "Gdy wartość TTL spadnie do zera."
+        },
+        {
+          "id": "e",
+          "text": "Gdy wartości komunikatów Echo Request i Echo Reply spadną do zera."
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Po zmniejszeniu TTL do zera router odrzuca pakiet i zwykle wysyła ICMP Time Exceeded do źródła. Tracert wykorzystuje takie odpowiedzi do wykrywania trasy."
+    },
+    {
+      "id": "final-q159",
+      "moduleId": "final",
+      "type": "single_select",
+      "prompt": "Sieć działa wolno. Administrator ustalił, że pracownik pobrał zewnętrzny program do obsługi skanera drukarki. Jaki typ malware może rozprzestrzeniać się w sieci i powodować spowolnienie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wirus"
+        },
+        {
+          "id": "b",
+          "text": "Robak"
+        },
+        {
+          "id": "c",
+          "text": "Phishing"
+        },
+        {
+          "id": "d",
+          "text": "Spam"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Robak jest samodzielnym malware zdolnym do samoczynnego rozprzestrzeniania się, co może generować duży ruch. Sam fakt instalacji programu nie przesądza o rodzaju infekcji; zachowano scenariusz i klucz źródłowy."
+    }
+  ]
+}

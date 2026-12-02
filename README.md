@@ -1,6 +1,6 @@
 # Quizly
 
-A study app with quizzes imported from JSON files. Includes 150 Polish CCNA questions in separate checkpoints for modules 1–3 and 4–7.
+A study app with quizzes imported from JSON files. Includes 308 Polish CCNA questions in separate checkpoints for modules 1–3, modules 4–7, and the course final exam.
 
 - A 40-question random quiz with a score and answer review.
 - Single-question practice with feedback and an explanation.
@@ -31,7 +31,7 @@ npm run preview                 # preview the build locally
 
 ## Data and deployment
 
-Questions live in [public/questions.json](public/questions.json) (modules 1–3) and [public/questions-4-7.json](public/questions-4-7.json) (modules 4–7). See the [format example](public/example-bank.json).
+Questions live in [public/questions.json](public/questions.json) (modules 1–3), [public/questions-4-7.json](public/questions-4-7.json) (modules 4–7), and [public/questions-final-exam.json](public/questions-final-exam.json) (158 final exam questions). All three load automatically. See the [format example](public/example-bank.json) and [final exam source notes](docs/final-exam-import.md).
 
 Deploy the `dist/` directory. Configure `/moduly` to fall back to `index.html`.
 Search indexing is intentionally disabled: the HTML includes `noindex, nofollow`, and Vite adds an `X-Robots-Tag` header.
