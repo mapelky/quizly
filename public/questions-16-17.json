@@ -1,0 +1,1901 @@
+{
+  "version": 1,
+  "description": "Moduły 16–17: Budowa i zabezpieczanie małej sieci.",
+  "questions": [
+    {
+      "id": "m16-17-q001",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Który element służy do blokowania nieautoryzowanej komunikacji przychodzącej do komputera i wychodzącej z niego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Centrum zabezpieczeń"
+        },
+        {
+          "id": "b",
+          "text": "Skaner portów"
+        },
+        {
+          "id": "c",
+          "text": "Program antymalware"
+        },
+        {
+          "id": "d",
+          "text": "Program antywirusowy"
+        },
+        {
+          "id": "e",
+          "text": "Zapora sieciowa"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "Zapora filtruje ruch według reguł i może blokować nieautoryzowane połączenia."
+    },
+    {
+      "id": "m16-17-q002",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które polecenie zablokuje logowanie do RouterA na 30 sekund po dwóch nieudanych próbach w ciągu 10 sekund?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RouterA(config)# login block-for 10 attempts 2 within 30"
+        },
+        {
+          "id": "b",
+          "text": "RouterA(config)# login block-for 30 attempts 2 within 10"
+        },
+        {
+          "id": "c",
+          "text": "RouterA(config)# login block-for 2 attempts 30 within 10"
+        },
+        {
+          "id": "d",
+          "text": "RouterA(config)# login block-for 30 attempts 10 within 2"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "block-for określa czas blokady, attempts liczbę nieudanych prób, a within okres ich zliczania, w sekundach."
+    },
+    {
+      "id": "m16-17-q003",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Jaki jest cel funkcji rozliczania (accounting) w AAA?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wymaganie potwierdzenia tożsamości"
+        },
+        {
+          "id": "b",
+          "text": "Określenie dostępnych zasobów"
+        },
+        {
+          "id": "c",
+          "text": "Rejestrowanie działań użytkownika"
+        },
+        {
+          "id": "d",
+          "text": "Zadawanie pytań typu challenge–response"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Accounting zapisuje informacje o działaniach i wykorzystaniu usług. Authentication ustala tożsamość, a authorization uprawnienia."
+    },
+    {
+      "id": "m16-17-q004",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Z jakim etapem ataku może wiązać się użycie nslookup i fping do zbierania informacji o cudzej sieci?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atak dostępowy"
+        },
+        {
+          "id": "b",
+          "text": "Rozpoznanie (reconnaissance)"
+        },
+        {
+          "id": "c",
+          "text": "Odmowa usługi"
+        },
+        {
+          "id": "d",
+          "text": "Atak robaka"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Narzędzia mogą pomagać w poznawaniu nazw i aktywnych hostów. Mają też legalne zastosowania administracyjne."
+    },
+    {
+      "id": "m16-17-q005",
+      "moduleId": "16-17",
+      "type": "matching",
+      "prompt": "Dopasuj rodzaj słabości zabezpieczeń do przykładu.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Słabość polityki bezpieczeństwa",
+          "answer": "Administrator nie uwzględnił skutków dostępu nieuprawnionych użytkowników"
+        },
+        {
+          "id": "p2",
+          "prompt": "Błąd konfiguracji",
+          "answer": "Lista ACL routera nie filtruje określonego rodzaju szkodliwego ruchu"
+        },
+        {
+          "id": "p3",
+          "prompt": "Słabość technologiczna",
+          "answer": "System operacyjny urządzenia zawiera podatność"
+        }
+      ],
+      "explanation": "Polityka dotyczy zasad i planowania, konfiguracja ustawień, a słabości technologiczne wynikają z cech lub błędów sprzętu i oprogramowania."
+    },
+    {
+      "id": "m16-17-q006",
+      "moduleId": "16-17",
+      "type": "matching",
+      "prompt": "Dopasuj zagrożenie bezpieczeństwa informacji do scenariusza.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Kradzież informacji",
+          "answer": "Nielegalne zdobycie dokumentów z tajemnicą handlową"
+        },
+        {
+          "id": "p2",
+          "prompt": "Kradzież tożsamości",
+          "answer": "Użycie skradzionych danych osobowych do złożenia wniosku o kartę kredytową"
+        },
+        {
+          "id": "p3",
+          "prompt": "Utrata danych",
+          "answer": "Złośliwy kod niszczy nagrania monitoringu z wybranych dni"
+        },
+        {
+          "id": "p4",
+          "prompt": "Zakłócenie działania usługi",
+          "answer": "Zalewanie witryny żądaniami uniemożliwia użytkownikom dostęp"
+        }
+      ],
+      "explanation": "Zagrożenia obejmują naruszenie poufności, wykorzystanie cudzej tożsamości, utratę danych i niedostępność usług. Zgadywanie hasła jest techniką ataku dostępowego."
+    },
+    {
+      "id": "m16-17-q007",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Który przykład złośliwego kodu jest koniem trojańskim?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Malware udające grę wideo"
+        },
+        {
+          "id": "b",
+          "text": "Malware wymagające ręcznej ingerencji użytkownika do rozprzestrzeniania"
+        },
+        {
+          "id": "c",
+          "text": "Malware dołączające się do legalnego programu i infekujące kolejne po uruchomieniu"
+        },
+        {
+          "id": "d",
+          "text": "Malware samodzielnie przenoszące się przez podatność systemu docelowego"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Trojan podszywa się pod użyteczny lub nieszkodliwy program, aby skłonić użytkownika do uruchomienia."
+    },
+    {
+      "id": "m16-17-q008",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które stwierdzenie najtrafniej opisuje różnicę między wirusem a robakiem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wirusy się replikują, a robaki nie"
+        },
+        {
+          "id": "b",
+          "text": "Robak jest samodzielny i może rozprzestrzeniać się bez uruchamiania zakażonego pliku przez użytkownika"
+        },
+        {
+          "id": "c",
+          "text": "Robaki wymagają pliku nosiciela, a wirusy nie"
+        },
+        {
+          "id": "d",
+          "text": "Każdy wirus zawsze ukrywa się w legalnym programie, a robak nigdy nie używa kamuflażu"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Zarówno wirusy, jak i robaki mogą się replikować. Wirus infekuje plik lub inny obiekt nosiciela, a robak jest samodzielny i może propagować się automatycznie. Poprawiono błędne zdanie źródła, że wirusy się nie replikują."
+    },
+    {
+      "id": "m16-17-q009",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Jaki atak polega na przechwyceniu lub zmianie danych wymienianych między dwoma punktami końcowymi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Odmowa usługi"
+        },
+        {
+          "id": "b",
+          "text": "Man-in-the-middle"
+        },
+        {
+          "id": "c",
+          "text": "Pozyskanie parametrów zabezpieczeń"
+        },
+        {
+          "id": "d",
+          "text": "Wyliczanie nazw użytkowników"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Atakujący umieszcza się między stronami komunikacji i może podsłuchiwać lub modyfikować dane."
+    },
+    {
+      "id": "m16-17-q010",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Jak nazywa się zbieranie informacji o sieci w celu rozpoznania potencjalnych podatności?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rozpoznanie"
+        },
+        {
+          "id": "b",
+          "text": "DoS"
+        },
+        {
+          "id": "c",
+          "text": "Atak słownikowy"
+        },
+        {
+          "id": "d",
+          "text": "Man-in-the-middle"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Rozpoznanie obejmuje poznawanie infrastruktury, hostów i usług. Nie ogranicza się do sieci bezprzewodowych."
+    },
+    {
+      "id": "m16-17-q011",
+      "moduleId": "16-17",
+      "type": "matching",
+      "prompt": "Dopasuj rodzaj filtrowania zapory do opisu.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Inspekcja stanowa",
+          "answer": "Sprawdza zgodność ruchu ze stanem istniejących połączeń"
+        },
+        {
+          "id": "p2",
+          "prompt": "Filtrowanie URL",
+          "answer": "Pozwala lub blokuje dostęp według adresów WWW albo słów kluczowych"
+        },
+        {
+          "id": "p3",
+          "prompt": "Filtrowanie aplikacji",
+          "answer": "Pozwala lub blokuje ruch określonych aplikacji lub usług"
+        },
+        {
+          "id": "p4",
+          "prompt": "Filtrowanie pakietów",
+          "answer": "Sprawdza pola nagłówków, np. adresy źródła i celu"
+        }
+      ],
+      "explanation": "Inspekcja stanowa śledzi połączenia. Filtrowanie aplikacji może analizować protokół i dane aplikacyjne; sam numer portu nie identyfikuje aplikacji niezawodnie. W źródle opis uproszczono do portów."
+    },
+    {
+      "id": "m16-17-q012",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Jaki jest cel uwierzytelniania (authentication) w AAA?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Potwierdzenie tożsamości użytkownika"
+        },
+        {
+          "id": "b",
+          "text": "Określenie zasobów dostępnych użytkownikowi"
+        },
+        {
+          "id": "c",
+          "text": "Rejestrowanie działań użytkownika"
+        },
+        {
+          "id": "d",
+          "text": "Wyłącznie zadawanie pytań challenge–response"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Uwierzytelnianie odpowiada na pytanie, kim jest użytkownik. Autoryzacja określa, co wolno mu zrobić."
+    },
+    {
+      "id": "m16-17-q013",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Która funkcja zapory sprawdza, czy ruch przychodzący odpowiada połączeniom zainicjowanym z sieci wewnętrznej?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inspekcja stanowa"
+        },
+        {
+          "id": "b",
+          "text": "Filtrowanie URL"
+        },
+        {
+          "id": "c",
+          "text": "Filtrowanie aplikacji"
+        },
+        {
+          "id": "d",
+          "text": "Bezstanowe filtrowanie pakietów"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Zapora stanowa porównuje pakiety z tablicą stanów. Nie stanowi to samo w sobie gwarancji nieszkodliwości zawartości."
+    },
+    {
+      "id": "m16-17-q014",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które polecenie routera ogranicza skuteczność prób odgadywania hasła metodą brute force?",
+      "options": [
+        {
+          "id": "a",
+          "text": "exec-timeout 30"
+        },
+        {
+          "id": "b",
+          "text": "service password-encryption"
+        },
+        {
+          "id": "c",
+          "text": "banner motd $Max failed logins = 5$"
+        },
+        {
+          "id": "d",
+          "text": "login block-for 60 attempts 5 within 60"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Po pięciu nieudanych próbach w ciągu 60 sekund następuje 60-sekundowa blokada. exec-timeout zamyka bezczynne sesje; baner tylko wyświetla tekst."
+    },
+    {
+      "id": "m16-17-q015",
+      "moduleId": "16-17",
+      "type": "multiple_select",
+      "prompt": "Które pięć czynności należy wykonać w typowej konfiguracji SSH przełącznika Cisco IOS z lokalnym uwierzytelnianiem? Załóż, że nazwa urządzenia i adres zarządzania są już ustawione. (Wybierz pięć).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utworzyć użytkownika lokalnego"
+        },
+        {
+          "id": "b",
+          "text": "Wygenerować klucze RSA"
+        },
+        {
+          "id": "c",
+          "text": "Użyć wyłącznie login na linii VTY"
+        },
+        {
+          "id": "d",
+          "text": "Skonfigurować nazwę domeny"
+        },
+        {
+          "id": "e",
+          "text": "Użyć login local na linii VTY"
+        },
+        {
+          "id": "f",
+          "text": "Użyć wyłącznie password cisco na linii VTY"
+        },
+        {
+          "id": "g",
+          "text": "Użyć transport input ssh na linii VTY"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d",
+        "e",
+        "g"
+      ],
+      "explanation": "Lokalne konto i login local zapewniają uwierzytelnianie, nazwa domeny uczestniczy w typowej konfiguracji kluczy RSA, a transport input ssh ogranicza dostęp VTY do SSH. Zadanie graficzne przekształcono na wielokrotny wybór."
+    },
+    {
+      "id": "m16-17-q016",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Która cecha SSH zapewnia większe bezpieczeństwo niż Telnet podczas zarządzania urządzeniem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Poufność przez IPsec"
+        },
+        {
+          "id": "b",
+          "text": "Wymóg silniejszego hasła"
+        },
+        {
+          "id": "c",
+          "text": "Losowy port jednorazowego połączenia"
+        },
+        {
+          "id": "d",
+          "text": "Szyfrowanie danych logowania i przesyłanej treści"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "SSH szyfruje sesję, a Telnet przesyła dane jawnym tekstem. SSH nie wymaga IPsec."
+    },
+    {
+      "id": "m16-17-q017",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Jaka jest główna zaleta SSH w porównaniu z Telnetem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jest łatwiejszy w użyciu"
+        },
+        {
+          "id": "b",
+          "text": "Zawsze działa szybciej"
+        },
+        {
+          "id": "c",
+          "text": "Zapewnia chronioną komunikację przy dostępie zdalnym"
+        },
+        {
+          "id": "d",
+          "text": "Jako jedyny obsługuje uwierzytelnianie"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Oba protokoły mogą wymagać logowania, ale SSH chroni sesję kryptograficznie."
+    },
+    {
+      "id": "m16-17-q018",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Jaką rolę pełni IPS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wykrywa i blokuje ataki w czasie rzeczywistym"
+        },
+        {
+          "id": "b",
+          "text": "Łączy globalne informacje o zagrożeniach z urządzeniami Cisco"
+        },
+        {
+          "id": "c",
+          "text": "Wyłącznie uwierzytelnia ruch"
+        },
+        {
+          "id": "d",
+          "text": "Wyłącznie filtruje szkodliwe witryny"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "System zapobiegania włamaniom analizuje ruch i może aktywnie blokować wykryte zagrożenia."
+    },
+    {
+      "id": "m16-17-q019",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Firma wdraża zaporę z analizą aplikacji i wykrywaniem włamań na łączu ISP, drugą zaporę oddzielającą sieć firmową od publicznej oraz IPS wewnątrz sieci. Jakie podejście stosuje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oparte wyłącznie na atakach"
+        },
+        {
+          "id": "b",
+          "text": "Oparte wyłącznie na ryzyku"
+        },
+        {
+          "id": "c",
+          "text": "Wyłącznie strukturalne"
+        },
+        {
+          "id": "d",
+          "text": "Warstwowe"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Różne mechanizmy obrony w wielu miejscach tworzą ochronę warstwową, czyli defense in depth."
+    },
+    {
+      "id": "m16-17-q020",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Który opis odpowiada redundancji sieci?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Router przechowuje kompletną bazę MAC do przekazywania wszystkich ramek"
+        },
+        {
+          "id": "b",
+          "text": "Przełącznik filtruje cały ruch przez jeden interfejs"
+        },
+        {
+          "id": "c",
+          "text": "Wiele urządzeń wirtualnych gwarantuje najlepszą trasę"
+        },
+        {
+          "id": "d",
+          "text": "Wiele ścieżek między przełącznikami ogranicza pojedyncze punkty awarii"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Redundancja zapewnia alternatywne zasoby lub ścieżki. W sieci Ethernet potrzebne są też mechanizmy zapobiegania pętlom."
+    },
+    {
+      "id": "m16-17-q021",
+      "moduleId": "16-17",
+      "type": "multiple_select",
+      "prompt": "Administrator nadaje wysoki priorytet ruchowi aplikacji czasu rzeczywistego. Jakie dwie usługi ma przede wszystkim na uwadze? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Głos"
+        },
+        {
+          "id": "b",
+          "text": "Wideo"
+        },
+        {
+          "id": "c",
+          "text": "Komunikatory tekstowe"
+        },
+        {
+          "id": "d",
+          "text": "FTP"
+        },
+        {
+          "id": "e",
+          "text": "SNMP"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "Rozmowy głosowe i interaktywne wideo są szczególnie wrażliwe na opóźnienie i jego zmienność."
+    },
+    {
+      "id": "m16-17-q022",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Po co firma przechwytuje ruch analizatorem protokołów w segmentach planowanych do modernizacji?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wyłącznie do identyfikacji źródła i celu lokalnego ruchu"
+        },
+        {
+          "id": "b",
+          "text": "Wyłącznie do zmierzenia wymaganego łącza internetowego"
+        },
+        {
+          "id": "c",
+          "text": "Do udokumentowania i analizy potrzeb ruchowych każdego segmentu"
+        },
+        {
+          "id": "d",
+          "text": "Wyłącznie do ustalenia punktu odniesienia bezpieczeństwa po modernizacji"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Typ, natężenie i kierunki ruchu pomagają ocenić zapotrzebowanie oraz zaplanować rozbudowę."
+    },
+    {
+      "id": "m16-17-q023",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator wykonuje ping do 10.1.1.1 w Cisco IOS i otrzymuje wskaźniki UUUUU. Co może to oznaczać?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Łączność z celem zakończyła się powodzeniem"
+        },
+        {
+          "id": "b",
+          "text": "Router na ścieżce nie miał trasy do celu i zwrócił komunikat nieosiągalności"
+        },
+        {
+          "id": "c",
+          "text": "Urządzenie ochronne na pewno zablokowało pakiet"
+        },
+        {
+          "id": "d",
+          "text": "Wyłącznie upłynął czas oczekiwania na odpowiedź"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "U oznacza odebranie ICMP Destination Unreachable. Brak trasy jest jedną z możliwych przyczyn, ale sam symbol nie wskazuje jednoznacznie konkretnego kodu błędu."
+    },
+    {
+      "id": "m16-17-q024",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Jak w klasycznym interaktywnym Cisco IOS uruchomić rozszerzony ping umożliwiający podanie adresu źródłowego?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uruchomić ping z trybu konfiguracji interfejsu"
+        },
+        {
+          "id": "b",
+          "text": "Wpisać ping bez adresu docelowego w uprzywilejowanym EXEC"
+        },
+        {
+          "id": "c",
+          "text": "Uruchomić ping bez opcji rozszerzonych"
+        },
+        {
+          "id": "d",
+          "text": "Najpierw wyłączyć niepotrzebne interfejsy"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Interaktywny extended ping pozwala wybrać opcje rozszerzone i adres źródłowy. Wspierane wersje IOS pozwalają także użyć parametrów w jednym poleceniu."
+    },
+    {
+      "id": "m16-17-q025",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Która zmiana względem pomiaru bazowego może wskazywać problem z opóźnieniem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zmiana wartości bandwidth w show interfaces"
+        },
+        {
+          "id": "b",
+          "text": "Pojedynczy brak odpowiedzi następnego skoku w traceroute"
+        },
+        {
+          "id": "c",
+          "text": "Wzrost czasów odpowiedzi ping między hostami"
+        },
+        {
+          "id": "d",
+          "text": "Zmiana ilości RAM w show version"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Wzrost RTT wskazuje dłuższy czas drogi tam i z powrotem. Nie określa jeszcze przyczyny."
+    },
+    {
+      "id": "m16-17-q026",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które stwierdzenie o wskaźnikach ping w Cisco IOS jest poprawne?",
+      "options": [
+        {
+          "id": "a",
+          "text": "! oznacza niepowodzenie i możliwy problem z DNS"
+        },
+        {
+          "id": "b",
+          "text": "U oznacza nieosiągalność celu, np. z powodu braku trasy"
+        },
+        {
+          "id": "c",
+          "text": ". oznacza powodzenie z dłuższym czasem odpowiedzi"
+        },
+        {
+          "id": "d",
+          "text": "Mieszanka . i ! zawsze oznacza odebranie ICMP Unreachable"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "! oznacza odpowiedź, . przekroczenie czasu oczekiwania, a U odebrany komunikat nieosiągalności."
+    },
+    {
+      "id": "m16-17-q027",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Ping z komputera do innych hostów i do bramy domyślnej nie działa. Którą konkretną przyczynę można na pewno ustalić wyłącznie na tej podstawie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uszkodzona karta sieciowa"
+        },
+        {
+          "id": "b",
+          "text": "Wyłączony TCP/IP"
+        },
+        {
+          "id": "c",
+          "text": "Wyłączony lokalny router"
+        },
+        {
+          "id": "d",
+          "text": "Żadnej z tych przyczyn nie można jeszcze potwierdzić"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Przyczyną mogą być ustawienia, łącze, routing lub filtrowanie ICMP. Potrzebne są dalsze testy."
+    },
+    {
+      "id": "m16-17-q028",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Co robi opcja -6 w poleceniu Windows tracert -6 www.cisco.com?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wymusza użycie IPv6"
+        },
+        {
+          "id": "b",
+          "text": "Ogranicza trasę do 6 skoków"
+        },
+        {
+          "id": "c",
+          "text": "Ustawia czas oczekiwania na 6 ms"
+        },
+        {
+          "id": "d",
+          "text": "Wysyła 6 sond dla każdego TTL"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "-6 wybiera IPv6; nie określa liczby skoków ani czasu oczekiwania."
+    },
+    {
+      "id": "m16-17-q029",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Dlaczego administrator używa tracert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aby wyświetlić aktywne połączenia TCP"
+        },
+        {
+          "id": "b",
+          "text": "Aby sprawdzić rekord DNS bezpośrednio na serwerze"
+        },
+        {
+          "id": "c",
+          "text": "Aby ustalić trasę i pomóc zlokalizować utratę lub opóźnienie pakietów"
+        },
+        {
+          "id": "d",
+          "text": "Aby wyświetlić IP, bramę i DNS komputera"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Tracert pokazuje odpowiadające skoki i czasy sond. Brak odpowiedzi może wynikać z filtrowania lub ograniczania ICMP, więc nie dowodzi awarii danego skoku."
+    },
+    {
+      "id": "m16-17-q030",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Ping między bezpośrednio połączonymi routerami R1 i R2 nie działa. Dlaczego administrator uruchamia show cdp neighbors?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Podejrzewa wirusa"
+        },
+        {
+          "id": "b",
+          "text": "Chce sprawdzić sąsiedztwo i komunikację warstwy 2"
+        },
+        {
+          "id": "c",
+          "text": "Chce odczytać wszystkie adresy IP R2 tym podstawowym poleceniem"
+        },
+        {
+          "id": "d",
+          "text": "Chce zbadać urządzenia w niebezpośrednio połączonej sieci"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "CDP działa w warstwie 2 niezależnie od poprawnej adresacji IP. Znane sąsiedztwo może pomóc odróżnić problem lokalnego łącza od problemu IP; wpis może być przez krótki czas nieaktualny."
+    },
+    {
+      "id": "m16-17-q031",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które polecenie pokazuje m.in. adres IP, nazwę i wersję IOS sąsiednich urządzeń Cisco?",
+      "options": [
+        {
+          "id": "a",
+          "text": "show version"
+        },
+        {
+          "id": "b",
+          "text": "show ip route"
+        },
+        {
+          "id": "c",
+          "text": "show interfaces"
+        },
+        {
+          "id": "d",
+          "text": "show cdp neighbors detail"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Szczegóły CDP zawierają informacje ogłoszone przez bezpośrednich sąsiadów. Pozostałe polecenia dotyczą głównie urządzenia lokalnego."
+    },
+    {
+      "id": "m16-17-q032",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Którą informację można sprawdzić poleceniem show version na klasycznym routerze Cisco?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wersję uruchomionego protokołu routingu"
+        },
+        {
+          "id": "b",
+          "text": "Wartość rejestru konfiguracyjnego"
+        },
+        {
+          "id": "c",
+          "text": "Stan operacyjny interfejsów szeregowych"
+        },
+        {
+          "id": "d",
+          "text": "Odległości administracyjne tras"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "show version pokazuje informacje o oprogramowaniu i sprzęcie oraz na odpowiednich platformach rejestr konfiguracyjny."
+    },
+    {
+      "id": "m16-17-q033",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które polecenie umożliwia wyświetlanie komunikatów logowania w bieżącej sesji zdalnej Telnet lub SSH?",
+      "options": [
+        {
+          "id": "a",
+          "text": "debug all"
+        },
+        {
+          "id": "b",
+          "text": "logging synchronous"
+        },
+        {
+          "id": "c",
+          "text": "show running-config"
+        },
+        {
+          "id": "d",
+          "text": "terminal monitor"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "terminal monitor włącza wyświetlanie komunikatów w danej sesji. Ich zakres zależy także od konfiguracji logowania i poziomu ważności."
+    },
+    {
+      "id": "m16-17-q034",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które polecenie pozwala odbierać komunikaty debug w bieżącej sesji VTY?",
+      "options": [
+        {
+          "id": "a",
+          "text": "terminal monitor"
+        },
+        {
+          "id": "b",
+          "text": "logging console"
+        },
+        {
+          "id": "c",
+          "text": "logging buffered"
+        },
+        {
+          "id": "d",
+          "text": "logging synchronous"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "terminal monitor udostępnia komunikaty monitorowania w bieżącej sesji zdalnej; odpowiedni poziom logging monitor musi je dopuszczać."
+    },
+    {
+      "id": "m16-17-q035",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozpoznał problem po rozmowie z użytkownikiem. Jaki jest następny krok uporządkowanej diagnostyki?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sprawdzenie pełnej funkcjonalności systemu"
+        },
+        {
+          "id": "b",
+          "text": "Testowanie teorii przyczyny"
+        },
+        {
+          "id": "c",
+          "text": "Sformułowanie teorii prawdopodobnych przyczyn"
+        },
+        {
+          "id": "d",
+          "text": "Opracowanie planu naprawy"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Po identyfikacji problemu powstaje hipoteza, następnie jest testowana, a dopiero później planuje się naprawę."
+    },
+    {
+      "id": "m16-17-q036",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Serwer WWW odpowiada na ping po IP, ale użytkownik nie może otworzyć witryny po nazwie. Które narzędzie najlepiej pomoże sprawdzić rozwiązywanie nazwy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "netstat"
+        },
+        {
+          "id": "b",
+          "text": "tracert"
+        },
+        {
+          "id": "c",
+          "text": "nslookup"
+        },
+        {
+          "id": "d",
+          "text": "ipconfig"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "nslookup odpytuje DNS i pozwala sprawdzić odpowiedź dla konkretnej nazwy."
+    },
+    {
+      "id": "m16-17-q037",
+      "moduleId": "16-17",
+      "type": "multiple_select",
+      "prompt": "Komputer Windows skonfigurowany standardowo ma automatycznie przydzielony adres 169.254.10.3. Jakie dwa wnioski są najbardziej prawdopodobne? (Wybierz dwa).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nie uzyskał konfiguracji od DHCP"
+        },
+        {
+          "id": "b",
+          "text": "Ma błędny adres DNS"
+        },
+        {
+          "id": "c",
+          "text": "Na pewno ręcznie pominięto bramę"
+        },
+        {
+          "id": "d",
+          "text": "Jest ustawiony na automatyczne uzyskiwanie IPv4"
+        },
+        {
+          "id": "e",
+          "text": "Firma źle skonfigurowała routing dynamiczny"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "APIPA jest typowym mechanizmem awaryjnym Windows, gdy klient automatycznej konfiguracji nie otrzyma dzierżawy DHCP. Sam adres nie dowodzi fizycznej przyczyny awarii."
+    },
+    {
+      "id": "m16-17-q038",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "H3 nie może skomunikować się z H1. Jak na R2 sprawdzić osiągalność H1 z adresem źródłowym interfejsu LAN używanego przez H3 jako brama?",
+      "options": [
+        {
+          "id": "a",
+          "text": "traceroute bez opcji"
+        },
+        {
+          "id": "b",
+          "text": "show cdp neighbors"
+        },
+        {
+          "id": "c",
+          "text": "Telnet"
+        },
+        {
+          "id": "d",
+          "text": "Rozszerzony ping"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Extended ping pozwala wskazać źródłowy interfejs lub IP R2 i docelowy adres H1. Sukces potwierdza testowaną łączność, ale nie całą konfigurację R2 ani sprawność H3."
+    },
+    {
+      "id": "m16-17-q039",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Bazowe czasy RTT min/średni/max między H1 i H3 wynosiły 36/97/132 ms. Obecnie wynoszą 1458/2390/6066 ms. Co to wskazuje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Łączność ma prawidłowe parametry"
+        },
+        {
+          "id": "b",
+          "text": "H3 na pewno jest źle podłączony"
+        },
+        {
+          "id": "c",
+          "text": "Na pewno występują zakłócenia między H1 i R1"
+        },
+        {
+          "id": "d",
+          "text": "Wydajność pozostaje zgodna z bazową"
+        },
+        {
+          "id": "e",
+          "text": "Na ścieżce występuje znacznie większe opóźnienie"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "Wzrost RTT względem pomiaru bazowego wskazuje pogorszenie czasu odpowiedzi. Sam pomiar nie lokalizuje przyczyny."
+    },
+    {
+      "id": "m16-17-q040",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Która usługa automatycznie przydziela urządzeniom konfigurację IPv4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DHCP"
+        },
+        {
+          "id": "b",
+          "text": "Telnet"
+        },
+        {
+          "id": "c",
+          "text": "DNS"
+        },
+        {
+          "id": "d",
+          "text": "traceroute"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "DHCP może przekazać adres IPv4, maskę, bramę domyślną i serwery DNS."
+    },
+    {
+      "id": "m16-17-q041",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które polecenie pozwala ustalić trasę i interfejs wyjściowy routera do zdalnych sieci IPv4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "show arp"
+        },
+        {
+          "id": "b",
+          "text": "show interfaces"
+        },
+        {
+          "id": "c",
+          "text": "show ip route"
+        },
+        {
+          "id": "d",
+          "text": "show protocols"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Tablica routingu zawiera znane prefiksy, następne skoki i informacje o interfejsach wyjściowych."
+    },
+    {
+      "id": "m16-17-q042",
+      "moduleId": "16-17",
+      "type": "multiple_select",
+      "prompt": "Na których dwóch liniach dostęp do urządzenia można zabezpieczyć automatycznym kończeniem bezczynnych sesji EXEC? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Interfejsy Fast Ethernet"
+        },
+        {
+          "id": "b",
+          "text": "Konsola"
+        },
+        {
+          "id": "c",
+          "text": "Interfejsy szeregowe"
+        },
+        {
+          "id": "d",
+          "text": "Linie VTY"
+        },
+        {
+          "id": "e",
+          "text": "Interfejsy loopback"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "exec-timeout stosuje się do linii terminalowych, m.in. konsoli i VTY, a na odpowiednich urządzeniach także AUX."
+    },
+    {
+      "id": "m16-17-q043",
+      "moduleId": "16-17",
+      "type": "multiple_select",
+      "prompt": "Na VTY skonfigurowano login local i transport input ssh. Router ma już właściwą nazwę i adres IP. Jakie trzy dalsze czynności należą do typowej konfiguracji SSH w Cisco IOS? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ustalenie poziomów uprawnień użytkowników"
+        },
+        {
+          "id": "b",
+          "text": "Wygenerowanie asymetrycznych kluczy RSA"
+        },
+        {
+          "id": "c",
+          "text": "Skonfigurowanie nazwy domeny IP"
+        },
+        {
+          "id": "d",
+          "text": "Skonfigurowanie dostępu CLI opartego na rolach"
+        },
+        {
+          "id": "e",
+          "text": "Utworzenie lokalnego konta z hasłem lub sekretem"
+        },
+        {
+          "id": "f",
+          "text": "Ręczne włączenie SSH po wygenerowaniu kluczy"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "W typowym scenariuszu potrzebne są klucze serwera, nazwa domeny oraz konto dla login local. Sposób generowania kluczy i dostępne algorytmy zależą od platformy IOS."
+    },
+    {
+      "id": "m16-17-q044",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które z podanych działań najskuteczniej ogranicza ataki robaka wykorzystującego znaną podatność systemu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zmiana haseł co 30 dni"
+        },
+        {
+          "id": "b",
+          "text": "Wyłącznie aktualizacja sygnatur antywirusa"
+        },
+        {
+          "id": "c",
+          "text": "Wyłącznie konfiguracja AAA"
+        },
+        {
+          "id": "d",
+          "text": "Instalacja poprawek producenta we wszystkich podatnych systemach"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Usunięcie podatności odbiera robakowi wykorzystywaną drogę infekcji. Pozostałe zabezpieczenia mogą uzupełniać ochronę."
+    },
+    {
+      "id": "m16-17-q045",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które stwierdzenie porównuje podstawowe funkcje ping i tracert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tracert pokazuje odpowiadające skoki trasy, a ping przede wszystkim odpowiedź celu"
+        },
+        {
+          "id": "b",
+          "text": "Tracert używa adresów IP, a ping nie"
+        },
+        {
+          "id": "c",
+          "text": "Oba standardowo pokazują wykres graficzny"
+        },
+        {
+          "id": "d",
+          "text": "Ping sprawdza powodzenie transmisji, a tracert nigdy tego nie robi"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Ping sprawdza osiągalność celu i czas odpowiedzi; tracert pomaga poznać trasę. Nie każdy router musi odpowiadać na sondy."
+    },
+    {
+      "id": "m16-17-q046",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Technik dokumentuje konfiguracje urządzeń w budynkach uczelni, także zdalnych. Który protokół zapewni bezpieczny dostęp do ich CLI?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FTP"
+        },
+        {
+          "id": "b",
+          "text": "HTTP"
+        },
+        {
+          "id": "c",
+          "text": "SSH"
+        },
+        {
+          "id": "d",
+          "text": "Telnet"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "SSH chroni zdalną sesję administracyjną. Telnet nie szyfruje danych."
+    },
+    {
+      "id": "m16-17-q048",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „WhatAreyouwaiting4”. Która ocena odpowiada uzasadnieniu podanemu w dydaktycznym zestawie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ jest długą frazą hasłową"
+        },
+        {
+          "id": "b",
+          "text": "Jest słabe, ponieważ należy do typowych haseł domyślnych"
+        },
+        {
+          "id": "c",
+          "text": "Jest słabe, ponieważ może opierać się na łatwo dostępnych danych osobowych"
+        },
+        {
+          "id": "d",
+          "text": "Jest słabe, ponieważ jest łatwym słowem słownikowym"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Zachowano klasyfikację egzaminacyjną źródła. Długość i różnorodność znaków nie wystarczają do oceny odporności: znaczenie mają losowość, unikatowość i przewidywalność. Jawnie opublikowane przykłady nie są odpowiednimi sekretami do użycia w rzeczywistych urządzeniach."
+    },
+    {
+      "id": "m16-17-q049",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „pR3s!d7n&0”. Która ocena odpowiada uzasadnieniu podanemu w dydaktycznym zestawie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ ma co najmniej 10 znaków różnych typów"
+        },
+        {
+          "id": "b",
+          "text": "Jest słabe, ponieważ należy do typowych haseł domyślnych"
+        },
+        {
+          "id": "c",
+          "text": "Jest słabe, ponieważ może opierać się na łatwo dostępnych danych osobowych"
+        },
+        {
+          "id": "d",
+          "text": "Jest słabe, ponieważ jest łatwym słowem słownikowym"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Zachowano klasyfikację egzaminacyjną źródła. Długość i różnorodność znaków nie wystarczają do oceny odporności: znaczenie mają losowość, unikatowość i przewidywalność. Jawnie opublikowane przykłady nie są odpowiednimi sekretami do użycia w rzeczywistych urządzeniach."
+    },
+    {
+      "id": "m16-17-q050",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „5$7*4#033!”. Która ocena odpowiada uzasadnieniu podanemu w dydaktycznym zestawie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ zawiera 10 cyfr i znaków specjalnych"
+        },
+        {
+          "id": "b",
+          "text": "Jest słabe, ponieważ należy do typowych haseł domyślnych"
+        },
+        {
+          "id": "c",
+          "text": "Jest słabe, ponieważ może opierać się na łatwo dostępnych danych osobowych"
+        },
+        {
+          "id": "d",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ ma co najmniej 10 znaków różnych typów"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Zachowano klasyfikację egzaminacyjną źródła. Długość i różnorodność znaków nie wystarczają do oceny odporności: znaczenie mają losowość, unikatowość i przewidywalność. Jawnie opublikowane przykłady nie są odpowiednimi sekretami do użycia w rzeczywistych urządzeniach."
+    },
+    {
+      "id": "m16-17-q051",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „pR3s!d7n&0”. Która ocena odpowiada uzasadnieniu podanemu w dydaktycznym zestawie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ ma co najmniej 10 znaków różnych typów"
+        },
+        {
+          "id": "b",
+          "text": "Jest słabe, ponieważ jest łatwym słowem słownikowym"
+        },
+        {
+          "id": "c",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ jest długą frazą hasłową"
+        },
+        {
+          "id": "d",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ zawiera 10 cyfr i znaków specjalnych"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Zachowano klasyfikację egzaminacyjną źródła. Długość i różnorodność znaków nie wystarczają do oceny odporności: znaczenie mają losowość, unikatowość i przewidywalność. Jawnie opublikowane przykłady nie są odpowiednimi sekretami do użycia w rzeczywistych urządzeniach."
+    },
+    {
+      "id": "m16-17-q052",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „12345678!”. Która ocena odpowiada uzasadnieniu podanemu w dydaktycznym zestawie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jest słabe, ponieważ zawiera przewidywalną sekwencję cyfr"
+        },
+        {
+          "id": "b",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ jest długą frazą hasłową"
+        },
+        {
+          "id": "c",
+          "text": "Jest słabe, ponieważ jest łatwym słowem słownikowym"
+        },
+        {
+          "id": "d",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ ma co najmniej 10 znaków różnych typów"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Przewidywalne sekwencje, popularne hasła, nazwy domyślne i dane osobowe są łatwiejsze do odgadnięcia. Zmiana wielkości liter lub dodanie pojedynczego symbolu nie usuwa tego problemu."
+    },
+    {
+      "id": "m16-17-q053",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „admin”. Która ocena odpowiada uzasadnieniu podanemu w dydaktycznym zestawie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jest słabe, ponieważ należy do typowych haseł domyślnych"
+        },
+        {
+          "id": "b",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ jest długą frazą hasłową"
+        },
+        {
+          "id": "c",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ ma co najmniej 10 znaków różnych typów"
+        },
+        {
+          "id": "d",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ zawiera 10 cyfr i znaków specjalnych"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Przewidywalne sekwencje, popularne hasła, nazwy domyślne i dane osobowe są łatwiejsze do odgadnięcia. Zmiana wielkości liter lub dodanie pojedynczego symbolu nie usuwa tego problemu."
+    },
+    {
+      "id": "m16-17-q054",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „Feb121978” oparte na swojej dacie urodzenia. Która ocena jest trafna?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jest słabe, ponieważ może opierać się na łatwo dostępnych danych osobowych"
+        },
+        {
+          "id": "b",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ jest długą frazą hasłową"
+        },
+        {
+          "id": "c",
+          "text": "Jest słabe, ponieważ jest łatwym słowem słownikowym"
+        },
+        {
+          "id": "d",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ ma co najmniej 10 znaków różnych typów"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Przewidywalne sekwencje, popularne hasła, nazwy domyślne i dane osobowe są łatwiejsze do odgadnięcia. Zmiana wielkości liter lub dodanie pojedynczego symbolu nie usuwa tego problemu."
+    },
+    {
+      "id": "m16-17-q055",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „password”. Która ocena wskazuje na powszechność używania takiego hasła?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jest słabe, ponieważ jest powszechnie używanym hasłem"
+        },
+        {
+          "id": "b",
+          "text": "Jest słabe, ponieważ jest łatwym słowem słownikowym"
+        },
+        {
+          "id": "c",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ jest długą frazą hasłową"
+        },
+        {
+          "id": "d",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ ma co najmniej 10 znaków różnych typów"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Przewidywalne sekwencje, popularne hasła, nazwy domyślne i dane osobowe są łatwiejsze do odgadnięcia. Zmiana wielkości liter lub dodanie pojedynczego symbolu nie usuwa tego problemu."
+    },
+    {
+      "id": "m16-17-q056",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „RobErT” oparte na imieniu bliskiej osoby. Która ocena wskazuje problem z danymi osobowymi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jest słabe, ponieważ może opierać się na łatwo dostępnych danych osobowych"
+        },
+        {
+          "id": "b",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ jest długą frazą hasłową"
+        },
+        {
+          "id": "c",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ ma co najmniej 10 znaków różnych typów"
+        },
+        {
+          "id": "d",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ zawiera 10 cyfr i znaków specjalnych"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Przewidywalne sekwencje, popularne hasła, nazwy domyślne i dane osobowe są łatwiejsze do odgadnięcia. Zmiana wielkości liter lub dodanie pojedynczego symbolu nie usuwa tego problemu."
+    },
+    {
+      "id": "m16-17-q057",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator rozważa hasło „Elizabeth” oparte na imieniu bliskiej osoby. Która ocena wskazuje problem z danymi osobowymi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jest słabe, ponieważ może opierać się na łatwo dostępnych danych osobowych"
+        },
+        {
+          "id": "b",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ jest długą frazą hasłową"
+        },
+        {
+          "id": "c",
+          "text": "Jest słabe, ponieważ jest łatwym słowem słownikowym"
+        },
+        {
+          "id": "d",
+          "text": "W zestawie oceniono je jako silniejsze, ponieważ ma co najmniej 10 znaków różnych typów"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Przewidywalne sekwencje, popularne hasła, nazwy domyślne i dane osobowe są łatwiejsze do odgadnięcia. Zmiana wielkości liter lub dodanie pojedynczego symbolu nie usuwa tego problemu."
+    },
+    {
+      "id": "m16-17-q058",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Technik chce szybko sprawdzić adresy IPv4 wszystkich interfejsów routera. Jakiego polecenia użyje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "show ip interface brief"
+        },
+        {
+          "id": "b",
+          "text": "nslookup"
+        },
+        {
+          "id": "c",
+          "text": "ipconfig getifaddr en0"
+        },
+        {
+          "id": "d",
+          "text": "show ip route"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Polecenie pokazuje zbiorczo interfejsy, ich IPv4 oraz status i stan protokołu."
+    },
+    {
+      "id": "m16-17-q059",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Użytkownicy jednego przełącznika mają wolniejsze odpowiedzi. Administrator podejrzewa problem z ustawieniem duplex. Które polecenie pomoże?",
+      "options": [
+        {
+          "id": "a",
+          "text": "show interfaces"
+        },
+        {
+          "id": "b",
+          "text": "ipconfig getifaddr en0"
+        },
+        {
+          "id": "c",
+          "text": "copy running-config startup-config"
+        },
+        {
+          "id": "d",
+          "text": "show ip nat translations"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "show interfaces ujawnia parametry łącza oraz liczniki błędów przydatne przy diagnostyce duplex."
+    },
+    {
+      "id": "m16-17-q060",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Użytkownik Windows chce poznać adres IPv4 swojego komputera. Którego polecenia użyje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ipconfig"
+        },
+        {
+          "id": "b",
+          "text": "copy running-config startup-config"
+        },
+        {
+          "id": "c",
+          "text": "show interfaces"
+        },
+        {
+          "id": "d",
+          "text": "show ip nat translations"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "ipconfig wyświetla podstawową konfigurację IP kart komputera Windows."
+    },
+    {
+      "id": "m16-17-q061",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Student chce zapisać bieżącą konfigurację routera jako konfigurację startową w NVRAM. Które polecenie wybierze?",
+      "options": [
+        {
+          "id": "a",
+          "text": "copy running-config startup-config"
+        },
+        {
+          "id": "b",
+          "text": "show interfaces"
+        },
+        {
+          "id": "c",
+          "text": "show ip nat translations"
+        },
+        {
+          "id": "d",
+          "text": "show ip route"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Polecenie zapisuje konfigurację do użycia po ponownym uruchomieniu."
+    },
+    {
+      "id": "m16-17-q062",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Technik chce odczytać IPv4 interfejsu Wi-Fi na Macu. Załóż, że interfejs Wi-Fi tego komputera ma nazwę en0. Którego polecenia użyje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ipconfig getifaddr en0"
+        },
+        {
+          "id": "b",
+          "text": "copy running-config startup-config"
+        },
+        {
+          "id": "c",
+          "text": "show interfaces"
+        },
+        {
+          "id": "d",
+          "text": "show ip nat translations"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "macOS ipconfig getifaddr odczytuje IPv4 wskazanego interfejsu. Wi-Fi nie na każdym Macu musi mieć nazwę en0."
+    },
+    {
+      "id": "m16-17-q063",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Technik chce sprawdzić wszystkie adresy IPv6 interfejsów routera. Które polecenie wybierze?",
+      "options": [
+        {
+          "id": "a",
+          "text": "show ipv6 interface"
+        },
+        {
+          "id": "b",
+          "text": "show interfaces"
+        },
+        {
+          "id": "c",
+          "text": "show ip nat translations"
+        },
+        {
+          "id": "d",
+          "text": "show ip route"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "show ipv6 interface pokazuje informacje IPv6, w tym adresy globalne i link-local."
+    },
+    {
+      "id": "m16-17-q064",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Nauczyciel chce sprawdzić, czy komputer Windows ma prawidłową bramę domyślną. Które polecenie wybierze?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ipconfig"
+        },
+        {
+          "id": "b",
+          "text": "copy running-config startup-config"
+        },
+        {
+          "id": "c",
+          "text": "show interfaces"
+        },
+        {
+          "id": "d",
+          "text": "show ip nat translations"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "ipconfig pokazuje m.in. adres, maskę i bramę domyślną."
+    },
+    {
+      "id": "m16-17-q065",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Tylko użytkownicy IPv6 mają problem z sieciami zdalnymi. Analityk chce sprawdzić, czy skonfigurowano ipv6 unicast-routing. Które polecenie wybierze?",
+      "options": [
+        {
+          "id": "a",
+          "text": "show running-config"
+        },
+        {
+          "id": "b",
+          "text": "show interfaces"
+        },
+        {
+          "id": "c",
+          "text": "copy running-config startup-config"
+        },
+        {
+          "id": "d",
+          "text": "show ip nat translations"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Konfiguracja bieżąca pozwala sprawdzić obecność polecenia włączającego przekazywanie IPv6."
+    },
+    {
+      "id": "m16-17-q066",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Administrator potrzebuje adresu IP przypisanego do nazwy witryny. Którego polecenia użyje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "nslookup"
+        },
+        {
+          "id": "b",
+          "text": "show ipv6 route"
+        },
+        {
+          "id": "c",
+          "text": "show ipv6 interface"
+        },
+        {
+          "id": "d",
+          "text": "copy startup-config running-config"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "nslookup odpytuje DNS o rekordy odpowiadające nazwie."
+    },
+    {
+      "id": "m16-17-q067",
+      "moduleId": "16-17",
+      "type": "single_select",
+      "prompt": "Które stwierdzenie poprawnie opisuje UDP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Datagramy zawsze idą tą samą trasą i docierają w kolejności"
+        },
+        {
+          "id": "b",
+          "text": "Aplikacje korzystające z UDP są zawsze zawodne"
+        },
+        {
+          "id": "c",
+          "text": "UDP przekazuje odebrane datagramy bez przywracania kolejności wysłania"
+        },
+        {
+          "id": "d",
+          "text": "UDP wysyła dane dopiero po uzyskaniu gotowości odbiorcy"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "UDP nie porządkuje datagramów, nie potwierdza ich i nie retransmituje. Aplikacja może samodzielnie zapewnić potrzebną niezawodność."
+    }
+  ]
+}

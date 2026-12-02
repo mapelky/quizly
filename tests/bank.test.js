@@ -142,3 +142,24 @@ test('imports all modules 14–15 questions alongside the other five banks', asy
     assert.ok(isCorrect(q, answer), q.id);
   }
 });
+
+
+test('imports modules 16–17 without the external Packet Tracer activity', async () => {
+  const files = ['questions.json', 'questions-4-7.json', 'questions-8-10.json', 'questions-11-13.json', 'questions-14-15.json', 'questions-final-exam.json', 'questions-16-17.json'];
+  const banks = await Promise.all(files.map(file => readFile(new URL(`../public/${file}`, import.meta.url), 'utf8').then(parseBank)));
+  const security = banks[6];
+  const numbers = Array.from({ length: 67 }, (_, i) => i + 1).filter(n => n !== 47);
+  assert.deepEqual(security.questions.map(q => q.id), numbers.map(n => `m16-17-q${String(n).padStart(3, '0')}`));
+  assert.ok(security.questions.every(q => q.moduleId === '16-17'));
+  assert.equal(security.questions.filter(q => q.type === 'single_select').length, 58);
+  assert.equal(security.questions.filter(q => q.type === 'multiple_select').length, 5);
+  assert.equal(security.questions.filter(q => q.type === 'matching').length, 3);
+  const merged = banks.reduce(mergeBanks);
+  assert.equal(merged.questions.length, 581);
+  assert.equal(selectQuestions(merged.questions, '16-17', 100).length, 66);
+  assert.equal(selectQuestions(merged.questions, '16-17', 40).length, 40);
+  for (const q of security.questions) {
+    const answer = q.type === 'matching' ? Object.fromEntries(q.pairs.map(pair => [pair.id, pair.answer])) : q.correctOptionIds;
+    assert.ok(isCorrect(q, answer), q.id);
+  }
+});

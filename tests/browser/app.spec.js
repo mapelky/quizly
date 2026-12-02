@@ -7,6 +7,7 @@ const finalExam = JSON.parse(readFileSync(new URL('../../public/questions-final-
 const networks = JSON.parse(readFileSync(new URL('../../public/questions-8-10.json', import.meta.url)));
 const addressing = JSON.parse(readFileSync(new URL('../../public/questions-11-13.json', import.meta.url)));
 const applications = JSON.parse(readFileSync(new URL('../../public/questions-14-15.json', import.meta.url)));
+const security = JSON.parse(readFileSync(new URL('../../public/questions-16-17.json', import.meta.url)));
 const single = bank.questions.find(q => q.type === 'single_select');
 const multiple = bank.questions.find(q => q.type === 'multiple_select');
 const matching = bank.questions.find(q => q.type === 'matching');
@@ -18,6 +19,7 @@ async function useQuestions(page, questions) {
   await page.route('**/questions-8-10.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-11-13.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-14-15.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
+  await page.route('**/questions-16-17.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
 }
 
 async function start(page, mode = 'quick', url = '/') {
@@ -61,7 +63,7 @@ test('blocks indexing in HTML and HTTP headers, including assets and dev', async
 
 test('keeps checkpoints separate and completes a 40-question modules 4–7 exam', async ({ page }) => {
   await page.goto('/moduly');
-  await expect(page.locator('.bank-information')).toContainText('515 pytań');
+  await expect(page.locator('.bank-information')).toContainText('581 pytań');
   await expect(page.locator('.question-previews > *')).toHaveCount(75);
   await page.getByRole('button', { name: /4-7.*Pojęcia Ethernet/ }).click();
   await expect(page.locator('#module-title')).toHaveText('Pojęcia Ethernet');
@@ -82,7 +84,7 @@ test('keeps checkpoints separate and completes a 40-question modules 4–7 exam'
 
 test('opens the final exam module and completes 40 of its real questions', async ({ page }) => {
   await page.goto('/moduly');
-  await expect(page.locator('.bank-information')).toContainText('515 pytań');
+  await expect(page.locator('.bank-information')).toContainText('581 pytań');
   await page.getByRole('button', { name: /final.*Egzamin końcowy/ }).click();
   await expect(page.locator('#module-title')).toHaveText('Egzamin końcowy');
   await expect(page.locator('.question-previews > *')).toHaveCount(158);
@@ -102,7 +104,7 @@ test('opens the final exam module and completes 40 of its real questions', async
 
 test('opens modules 8–10 and completes 40 of its real questions', async ({ page }) => {
   await page.goto('/moduly');
-  await expect(page.locator('.bank-information')).toContainText('515 pytań');
+  await expect(page.locator('.bank-information')).toContainText('581 pytań');
   await page.getByRole('button', { name: /8-10.*Komunikacja między sieciami/ }).click();
   await expect(page.locator('#module-title')).toHaveText('Komunikacja między sieciami');
   await expect(page.locator('.question-previews > *')).toHaveCount(76);
@@ -122,7 +124,7 @@ test('opens modules 8–10 and completes 40 of its real questions', async ({ pag
 
 test('opens modules 11–13 and completes 40 of its real questions', async ({ page }) => {
   await page.goto('/moduly');
-  await expect(page.locator('.bank-information')).toContainText('515 pytań');
+  await expect(page.locator('.bank-information')).toContainText('581 pytań');
   await page.getByRole('button', { name: /11-13.*Adresowanie IP/ }).click();
   await expect(page.locator('#module-title')).toHaveText('Adresowanie IP');
   await expect(page.locator('.question-previews > *')).toHaveCount(70);
@@ -142,7 +144,7 @@ test('opens modules 11–13 and completes 40 of its real questions', async ({ pa
 
 test('opens modules 14–15 and completes 40 of its real questions', async ({ page }) => {
   await page.goto('/moduly');
-  await expect(page.locator('.bank-information')).toContainText('515 pytań');
+  await expect(page.locator('.bank-information')).toContainText('581 pytań');
   await page.getByRole('button', { name: /14-15.*Komunikacja aplikacji sieciowych/ }).click();
   await expect(page.locator('#module-title')).toHaveText('Komunikacja aplikacji sieciowych');
   await expect(page.locator('.question-previews > *')).toHaveCount(61);
@@ -160,11 +162,31 @@ test('opens modules 14–15 and completes 40 of its real questions', async ({ pa
   await expect(page.locator('.score-summary')).toContainText('40 z 40 poprawnych');
 });
 
+test('opens modules 16–17 and completes 40 of its real questions', async ({ page }) => {
+  await page.goto('/moduly');
+  await expect(page.locator('.bank-information')).toContainText('581 pytań');
+  await page.getByRole('button', { name: /16-17.*Budowa i zabezpieczanie małej sieci/ }).click();
+  await expect(page.locator('#module-title')).toHaveText('Budowa i zabezpieczanie małej sieci');
+  await expect(page.locator('.question-previews > *')).toHaveCount(66);
+  await page.getByRole('button', { name: 'Test z modułu', exact: true }).click();
+  for (let i = 0; i < 40; i++) {
+    await expect(page.locator('.question-meta')).toContainText('16-17');
+    const prompt = await page.locator('#question-title').textContent();
+    const inputs = page.locator('.answers input');
+    const id = await inputs.count() ? await inputs.first().getAttribute('name') : null;
+    const question = security.questions.find(q => id ? q.id === id : q.prompt === prompt);
+    expect(question).toBeTruthy();
+    await answer(page, question);
+    await page.getByRole('button', { name: i === 39 ? 'Zakończ test' : 'Dalej', exact: false }).click();
+  }
+  await expect(page.locator('.score-summary')).toContainText('40 z 40 poprawnych');
+});
+
 test('home scope filters the exam and stays selected after returning home', async ({ page }) => {
   await page.goto('/');
   const scope = page.getByLabel('Zakres pytań');
   await expect(scope).toBeEnabled();
-  await expect(scope.locator('option')).toHaveCount(7);
+  await expect(scope.locator('option')).toHaveCount(8);
   await scope.selectOption('4-7');
   await page.getByRole('button', { name: 'Losuj 40 pytań', exact: true }).click();
   await expect(page.locator('.quiz-progress-label')).toContainText('Pytanie 1 z 40');
@@ -215,6 +237,7 @@ test('keeps modules 1–3 usable when the modules 4–7 bank cannot load', async
   await page.route('**/questions-8-10.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-11-13.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-14-15.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
+  await page.route('**/questions-16-17.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-4-7.json', route => route.abort());
   await page.goto('/moduly');
   await expect(page.getByRole('alert')).toContainText('części wbudowanych pytań');
@@ -229,6 +252,7 @@ test('times out a stalled modules 4–7 request and keeps modules 1–3 usable',
   await page.route('**/questions-8-10.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-11-13.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-14-15.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
+  await page.route('**/questions-16-17.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.clock.install();
   await page.route('**/questions-4-7.json', () => {});
   const stalledRequest = page.waitForRequest('**/questions-4-7.json');
