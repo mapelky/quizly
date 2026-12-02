@@ -71,10 +71,8 @@ test('keeps checkpoints separate and completes a 40-question modules 4–7 exam'
   await page.getByRole('button', { name: 'Test z modułu', exact: true }).click();
   for (let i = 0; i < 40; i++) {
     await expect(page.locator('.question-meta')).toContainText('4-7');
-    const prompt = await page.locator('#question-title').textContent();
-    const inputs = page.locator('.answers input');
-    const id = await inputs.count() ? await inputs.first().getAttribute('name') : null;
-    const question = ethernet.questions.find(q => id ? q.id === id : q.prompt === prompt);
+    const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+    const question = ethernet.questions.find(q => q.id === id);
     expect(question).toBeTruthy();
     await answer(page, question);
     await page.getByRole('button', { name: i === 39 ? 'Zakończ test' : 'Dalej', exact: false }).click();
@@ -91,10 +89,8 @@ test('opens the final exam module and completes 40 of its real questions', async
   await page.getByRole('button', { name: 'Test z modułu', exact: true }).click();
   for (let i = 0; i < 40; i++) {
     await expect(page.locator('.question-meta')).toContainText('final');
-    const prompt = await page.locator('#question-title').textContent();
-    const inputs = page.locator('.answers input');
-    const id = await inputs.count() ? await inputs.first().getAttribute('name') : null;
-    const question = finalExam.questions.find(q => id ? q.id === id : q.prompt === prompt);
+    const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+    const question = finalExam.questions.find(q => q.id === id);
     expect(question).toBeTruthy();
     await answer(page, question);
     await page.getByRole('button', { name: i === 39 ? 'Zakończ test' : 'Dalej', exact: false }).click();
@@ -111,15 +107,25 @@ test('opens modules 8–10 and completes 40 of its real questions', async ({ pag
   await page.getByRole('button', { name: 'Test z modułu', exact: true }).click();
   for (let i = 0; i < 40; i++) {
     await expect(page.locator('.question-meta')).toContainText('8-10');
-    const prompt = await page.locator('#question-title').textContent();
-    const inputs = page.locator('.answers input');
-    const id = await inputs.count() ? await inputs.first().getAttribute('name') : null;
-    const question = networks.questions.find(q => id ? q.id === id : q.prompt === prompt);
+    const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+    const question = networks.questions.find(q => q.id === id);
     expect(question).toBeTruthy();
     await answer(page, question);
     await page.getByRole('button', { name: i === 39 ? 'Zakończ test' : 'Dalej', exact: false }).click();
   }
   await expect(page.locator('.score-summary')).toContainText('40 z 40 poprawnych');
+});
+
+test('grades matching questions with identical prompts by their IDs', async ({ page }) => {
+  const questions = finalExam.questions.filter(q => ['final-q017', 'final-q028'].includes(q.id));
+  await useQuestions(page, questions);
+  await start(page, 'exam');
+  for (let i = 0; i < questions.length; i++) {
+    const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+    await answer(page, questions.find(q => q.id === id));
+    await page.getByRole('button', { name: i === questions.length - 1 ? 'Zakończ test' : 'Dalej' }).click();
+  }
+  await expect(page.locator('.score-summary')).toContainText('2 z 2 poprawnych');
 });
 
 test('opens modules 11–13 and completes 40 of its real questions', async ({ page }) => {
@@ -131,10 +137,8 @@ test('opens modules 11–13 and completes 40 of its real questions', async ({ pa
   await page.getByRole('button', { name: 'Test z modułu', exact: true }).click();
   for (let i = 0; i < 40; i++) {
     await expect(page.locator('.question-meta')).toContainText('11-13');
-    const prompt = await page.locator('#question-title').textContent();
-    const inputs = page.locator('.answers input');
-    const id = await inputs.count() ? await inputs.first().getAttribute('name') : null;
-    const question = addressing.questions.find(q => id ? q.id === id : q.prompt === prompt);
+    const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+    const question = addressing.questions.find(q => q.id === id);
     expect(question).toBeTruthy();
     await answer(page, question);
     await page.getByRole('button', { name: i === 39 ? 'Zakończ test' : 'Dalej', exact: false }).click();
@@ -151,10 +155,8 @@ test('opens modules 14–15 and completes 40 of its real questions', async ({ pa
   await page.getByRole('button', { name: 'Test z modułu', exact: true }).click();
   for (let i = 0; i < 40; i++) {
     await expect(page.locator('.question-meta')).toContainText('14-15');
-    const prompt = await page.locator('#question-title').textContent();
-    const inputs = page.locator('.answers input');
-    const id = await inputs.count() ? await inputs.first().getAttribute('name') : null;
-    const question = applications.questions.find(q => id ? q.id === id : q.prompt === prompt);
+    const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+    const question = applications.questions.find(q => q.id === id);
     expect(question).toBeTruthy();
     await answer(page, question);
     await page.getByRole('button', { name: i === 39 ? 'Zakończ test' : 'Dalej', exact: false }).click();
@@ -171,10 +173,8 @@ test('opens modules 16–17 and completes 40 of its real questions', async ({ pa
   await page.getByRole('button', { name: 'Test z modułu', exact: true }).click();
   for (let i = 0; i < 40; i++) {
     await expect(page.locator('.question-meta')).toContainText('16-17');
-    const prompt = await page.locator('#question-title').textContent();
-    const inputs = page.locator('.answers input');
-    const id = await inputs.count() ? await inputs.first().getAttribute('name') : null;
-    const question = security.questions.find(q => id ? q.id === id : q.prompt === prompt);
+    const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+    const question = security.questions.find(q => q.id === id);
     expect(question).toBeTruthy();
     await answer(page, question);
     await page.getByRole('button', { name: i === 39 ? 'Zakończ test' : 'Dalej', exact: false }).click();
@@ -207,8 +207,8 @@ test('home scope also filters successive quick questions and accepts all modules
   await page.getByRole('button', { name: 'Losuj 1 pytanie', exact: true }).click();
   for (let i = 0; i < 3; i++) {
     await expect(page.locator('.question-meta')).toContainText('Moduł final');
-    const prompt = await page.locator('#question-title').textContent();
-    const question = finalExam.questions.find(q => q.prompt === prompt);
+    const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+    const question = finalExam.questions.find(q => q.id === id);
     await answer(page, question);
     await page.getByRole('button', { name: 'Sprawdź odpowiedź', exact: true }).click();
     await page.getByRole('button', { name: 'Następne pytanie', exact: true }).click();
@@ -247,17 +247,32 @@ test('keeps modules 1–3 usable when the modules 4–7 bank cannot load', async
   await expect(page.locator('.question-meta')).toContainText('1-3');
 });
 
-test('times out a stalled modules 4–7 request and keeps modules 1–3 usable', async ({ page }) => {
-  await page.route('**/questions-final-exam.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
+test('shows a partial-bank error on home and keeps available questions usable', async ({ page }) => {
+  await useQuestions(page, [single]);
+  await page.route('**/questions-4-7.json', route => route.abort());
+  await page.goto('/');
+  await expect(page.getByRole('alert')).toContainText('części wbudowanych pytań');
+  await expect(page.getByLabel('Zakres pytań')).toContainText('Wszystkie moduły — 1 pytanie');
+  await page.getByRole('button', { name: 'Zamknij komunikat' }).click();
+  await expect(page.getByRole('alert')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Losuj 1 pytanie', exact: true }).click();
+  await expect(page.locator('#question-title')).toHaveText(single.prompt);
+});
+
+test('starts bank requests in parallel and times out stalled requests together', async ({ page }) => {
   await page.route('**/questions-8-10.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-11-13.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-14-15.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.route('**/questions-16-17.json', route => route.fulfill({ json: { version: 1, questions: [] } }));
   await page.clock.install();
   await page.route('**/questions-4-7.json', () => {});
-  const stalledRequest = page.waitForRequest('**/questions-4-7.json');
+  await page.route('**/questions-final-exam.json', () => {});
+  const stalledRequests = Promise.all([
+    page.waitForRequest('**/questions-4-7.json'),
+    page.waitForRequest('**/questions-final-exam.json'),
+  ]);
   await page.goto('/moduly');
-  await stalledRequest;
+  await stalledRequests;
   await page.clock.fastForward(10_000);
   await expect(page.getByRole('alert')).toContainText('części wbudowanych pytań');
   await expect(page.locator('.bank-information')).toContainText('75 pytań');
@@ -299,8 +314,8 @@ test('completes 40 real questions with all answer types and correct grading', as
   await expect(page).toHaveTitle('Quizly | Zaznacz odpowiedź');
   const types = new Set();
   for (let i = 0; i < 40; i++) {
-    const prompt = await page.locator('#question-title').textContent();
-    const question = questions.find(q => q.prompt === prompt);
+    const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+    const question = questions.find(q => q.id === id);
     expect(question).toBeTruthy();
     types.add(question.type);
     await answer(page, question);
@@ -320,12 +335,32 @@ test('releases graphics across 25 quick answers and preserves feedback focus and
     await answer(page, single);
     await page.getByRole('button', { name: 'Sprawdź odpowiedź' }).click();
     const next = page.getByRole('button', { name: 'Następne pytanie' });
-    await expect(next).toBeFocused();
-    expect(await page.evaluate(() => window.scrollY)).toBe(0);
+    await expect(page.locator('.quick-feedback')).toBeFocused();
+    await expect(page.locator('.feedback-title')).toBeInViewport({ ratio: 1 });
     await next.click();
   }
   expect(warnings).toEqual([]);
   await expectLiveGraphics(page);
+});
+
+test.describe('mobile feedback', () => {
+  test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+
+  test('shows the verdict for a long matching question and keeps keyboard navigation usable', async ({ page }) => {
+    const question = bank.questions.filter(q => q.type === 'matching').sort((a, b) => b.pairs.length - a.pairs.length)[0];
+    await useQuestions(page, [question]);
+    await start(page);
+    await answer(page, question);
+    await page.getByRole('button', { name: 'Sprawdź odpowiedź' }).click();
+    await expect(page.locator('.quick-feedback')).toBeFocused();
+    await expect(page.locator('.feedback-title')).toHaveText('✓Poprawna odpowiedź.');
+    await expect(page.locator('.feedback-title')).toBeInViewport({ ratio: 1 });
+    await page.keyboard.press('Tab');
+    await expect(page.getByRole('button', { name: 'Następne pytanie' })).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(page.locator('#question-title')).toBeFocused();
+    await expect(page.locator('#question-title')).toBeInViewport({ ratio: 1 });
+  });
 });
 
 test('keeps graphics alive through the dev StrictMode effect replay', async ({ page }) => {

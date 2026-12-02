@@ -29,27 +29,28 @@ export default function App() {
     async function load() {
       let storageNotice = '';
       let savedBank = { version: 1, questions: [], description: '' };
-      let builtInBank = { version: 1, questions: [], description: '' };
       try {
         const saved = localStorage.getItem(BANK_STORAGE_KEY);
         if (saved !== null) {
           savedBank = parseBank(saved);
         }
       } catch { storageNotice = 'Nie udało się odczytać zapisanych pytań. Wyświetlamy dostępną bazę.'; }
-      for (const path of ['/questions.json', '/questions-4-7.json', '/questions-8-10.json', '/questions-11-13.json', '/questions-14-15.json', '/questions-16-17.json', '/questions-final-exam.json']) {
+      const builtInBanks = await Promise.all(['/questions.json', '/questions-4-7.json', '/questions-8-10.json', '/questions-11-13.json', '/questions-14-15.json', '/questions-16-17.json', '/questions-final-exam.json'].map(async path => {
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 10_000);
         try {
           const response = await fetch(path, { signal: controller.signal });
           if (!response.ok) throw new Error();
-          builtInBank = mergeBanks(builtInBank, parseBank(await response.text()));
+          return parseBank(await response.text());
         } catch {
           storageNotice = 'Nie udało się wczytać części wbudowanych pytań. Odśwież stronę i spróbuj ponownie.';
+          return { version: 1, questions: [], description: '' };
         } finally {
           clearTimeout(timeout);
         }
-      }
+      }));
       if (active) {
+        const builtInBank = builtInBanks.reduce(mergeBanks, { version: 1, questions: [], description: '' });
         setBank(mergeBanks(builtInBank, savedBank));
         if (storageNotice) setNotice({ kind: 'error', text: storageNotice });
         setLoading(false);
@@ -88,12 +89,11 @@ export default function App() {
     </header>
 
     <main id="main" className={session ? 'main-container quiz-container' : isModules ? 'main-container modules-container' : 'home-container'}>
+      {!session && notice && <div className={`notice notice-${notice.kind}`} role={notice.kind === 'error' ? 'alert' : 'status'}><span>{notice.text}</span><Button variant="ghost" isIconOnly aria-label="Zamknij komunikat" onPress={() => setNotice(null)}>×</Button></div>}
       {session ? <Quiz session={session} bank={bank.questions} onHome={goHome} backLabel={isModules ? 'Moduły i pytania' : 'Strona główna'} /> : isModules ? <>
         <div className="page-heading">
           <div><h1 ref={heading} tabIndex={-1}>Moduły i pytania.</h1><p>Wybierz moduł, aby zobaczyć jego zakres i dostępne pytania.</p></div>
         </div>
-
-        {notice && <div className={`notice notice-${notice.kind}`} role={notice.kind === 'error' ? 'alert' : 'status'}><span>{notice.text}</span><Button variant="ghost" isIconOnly aria-label="Zamknij komunikat" onPress={() => setNotice(null)}>×</Button></div>}
 
         <div className="bank-information">
           <p>{loading ? 'Wczytywanie pytań…' : `${questionCount(bank.questions.length)} w bazie.`}</p>

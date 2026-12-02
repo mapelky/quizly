@@ -22,7 +22,7 @@ export default function Quiz({ session, bank, onHome, backLabel }) {
   const [finished, setFinished] = useState(false);
   const [quitting, setQuitting] = useState(false);
   const title = useRef(null);
-  const nextButton = useRef(null);
+  const feedback = useRef(null);
   const isQuick = session.mode === 'quick';
   const question = questions[index];
   const answer = Object.hasOwn(answers, question.id) ? answers[question.id] : undefined;
@@ -50,8 +50,8 @@ export default function Quiz({ session, bank, onHome, backLabel }) {
 
   useEffect(() => {
     if (submitted) {
-      nextButton.current?.focus({ preventScroll: true });
-      window.scrollTo({ top: 0, behavior: 'instant' });
+      feedback.current?.focus({ preventScroll: true });
+      feedback.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
     }
     else title.current?.focus();
   }, [index, question.id, finished, submitted]);
@@ -80,7 +80,7 @@ export default function Quiz({ session, bank, onHome, backLabel }) {
       <div className="result-heading"><div><span className="eyebrow">Podsumowanie sesji</span><h1 id="result-title" ref={title} tabIndex={-1}>Wynik testu.</h1><p>Przejrzyj odpowiedzi i sprawdź, które zagadnienia wymagają powtórki.</p><div className="result-actions"><SpecularButton size="sm" type="button" className="quiz-action" onClick={restart}>Wylosuj nowy test</SpecularButton><SpecularButton size="sm" type="button" className="quiz-action" onClick={onHome}>{backLabel}</SpecularButton></div></div><div className="score-summary"><strong>{score.percentage}<small>%</small></strong><span>{score.correct} z {score.total} poprawnych</span></div></div>
       <div className="review-heading"><h2>Twoje odpowiedzi</h2><span>{questionCount(questions.length)} · {score.total - score.correct} do powtórki</span></div>
       <div className="results-list">{questions.map((q, i) => <details className="result-item" key={q.id}><summary><span className={`result-symbol ${isCorrect(q, answers[q.id]) ? 'is-correct' : ''}`}>{isCorrect(q, answers[q.id]) ? '✓' : '×'}<span className="visually-hidden">{isCorrect(q, answers[q.id]) ? 'Poprawnie' : 'Niepoprawnie'}</span></span><span><small>Pytanie {i + 1} · Moduł {q.moduleId}</small><strong>{q.prompt}</strong></span><span className="details-chevron" aria-hidden="true">⌄</span></summary><div className="result-item-body">{q.image && <img className="question-image" src={q.image.src} alt={q.image.alt} loading="lazy" />}<AnswerReview question={q} answer={answers[q.id]} /></div></details>)}</div>
-    </section> : <section className={`quiz-content${isQuick ? '' : ' quiz-content--exam'}`} aria-labelledby="question-title">
+    </section> : <section className={`quiz-content${isQuick ? '' : ' quiz-content--exam'}`} aria-labelledby="question-title" data-question-id={question.id}>
       {!isQuick && <div className="quiz-progress-label"><span>Pytanie {index + 1} z {questions.length}</span><span>{answeredCount} z {questions.length} uzupełnionych</span></div>}
       {!isQuick && <progress className="quiz-progress" value={index + 1} max={questions.length} aria-label="Pozycja w teście" />}
       <div className="question-surface">
@@ -101,7 +101,7 @@ export default function Quiz({ session, bank, onHome, backLabel }) {
           {isQuick && !submitted && <SpecularButton size="sm" type="submit" className="quiz-action check-button" disabled={!isComplete}>Sprawdź odpowiedź</SpecularButton>}
         </form>
 
-        {isQuick && submitted && <div className="quick-feedback" role="status"><AnswerReview question={question} answer={answer} /><SpecularButton size="sm" type="button" className="quiz-action" ref={nextButton} onClick={nextQuestion}>Następne pytanie</SpecularButton>{bank.filter(q => session.moduleId === 'all' || q.moduleId === session.moduleId).length === 1 && <p className="start-hint">To jedyne pytanie w tym zakresie. Kolejne losowanie je powtórzy.</p>}</div>}
+        {isQuick && submitted && <div className="quick-feedback" role="status" ref={feedback} tabIndex={-1}><AnswerReview question={question} answer={answer} /><SpecularButton size="sm" type="button" className="quiz-action" onClick={nextQuestion}>Następne pytanie</SpecularButton>{bank.filter(q => session.moduleId === 'all' || q.moduleId === session.moduleId).length === 1 && <p className="start-hint">To jedyne pytanie w tym zakresie. Kolejne losowanie je powtórzy.</p>}</div>}
 
         {!isQuick && <div className="exam-navigation"><SpecularButton size="sm" type="button" className="quiz-action" disabled={index === 0} onClick={() => setIndex(index - 1)}>Poprzednie</SpecularButton><span>{index === questions.length - 1 ? `Bez odpowiedzi: ${questions.length - answeredCount}` : 'Odpowiedzi sprawdzisz na końcu'}</span><SpecularButton size="sm" type="button" className="quiz-action" onClick={() => index === questions.length - 1 ? setFinished(true) : setIndex(index + 1)}>{index === questions.length - 1 ? 'Zakończ test' : 'Dalej'}</SpecularButton></div>}
       </div>
