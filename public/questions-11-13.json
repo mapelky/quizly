@@ -1,0 +1,2082 @@
+{
+  "version": 1,
+  "description": "Moduły 11–13: Adresowanie IP.",
+  "questions": [
+    {
+      "id": "m11-13-q001",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Jaka długość prefiksu odpowiada masce 255.255.255.224?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/25"
+        },
+        {
+          "id": "b",
+          "text": "/26"
+        },
+        {
+          "id": "c",
+          "text": "/27"
+        },
+        {
+          "id": "d",
+          "text": "/28"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Maska ma 27 kolejnych bitów równych 1: 11111111.11111111.11111111.11100000."
+    },
+    {
+      "id": "m11-13-q002",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Ile poprawnych adresów hostów jest dostępnych w podsieci IPv4 z maską /26?",
+      "options": [
+        {
+          "id": "a",
+          "text": "254"
+        },
+        {
+          "id": "b",
+          "text": "190"
+        },
+        {
+          "id": "c",
+          "text": "192"
+        },
+        {
+          "id": "d",
+          "text": "62"
+        },
+        {
+          "id": "e",
+          "text": "64"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Pozostaje 6 bitów hosta: 2⁶ − 2 = 62. Odejmujemy adres sieci i broadcast."
+    },
+    {
+      "id": "m11-13-q003",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Którą maskę podsieci zastosować, jeśli dostępnych jest 5 bitów hosta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.0"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.128"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.224"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.240"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "32 − 5 = 27 bitów sieci, czyli /27 i maska 255.255.255.224."
+    },
+    {
+      "id": "m11-13-q004",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Administrator dzieli 192.168.10.0/24 na równe podsieci /26. Ile podsieci powstanie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        },
+        {
+          "id": "e",
+          "text": "16"
+        },
+        {
+          "id": "f",
+          "text": "64"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Pożyczono 2 bity: 2² = 4 podsieci."
+    },
+    {
+      "id": "m11-13-q005",
+      "moduleId": "11-13",
+      "type": "matching",
+      "prompt": "Dopasuj podsieć do należącego do niej poprawnego adresu hosta. Nie wszystkie odpowiedzi są używane.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "192.168.1.32/27",
+          "answer": "192.168.1.48"
+        },
+        {
+          "id": "p2",
+          "prompt": "192.168.1.64/27",
+          "answer": "192.168.1.68"
+        },
+        {
+          "id": "p3",
+          "prompt": "192.168.1.96/27",
+          "answer": "192.168.1.121"
+        }
+      ],
+      "explanation": "Zakresy hostów to odpowiednio .33–.62, .65–.94 i .97–.126. Adres .63 jest broadcastem, a .128 należy do następnej podsieci.",
+      "choices": [
+        "192.168.1.63",
+        "192.168.1.68",
+        "192.168.1.128",
+        "192.168.1.48",
+        "192.168.1.121"
+      ]
+    },
+    {
+      "id": "m11-13-q006",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Administrator dzieli 192.168.1.0/24 na cztery równe podsieci. Jaki adres i maskę ma druga podsieć, licząc także podsieć zerową jako pierwszą?",
+      "options": [
+        {
+          "id": "a",
+          "text": "192.168.1.64, maska 255.255.255.192"
+        },
+        {
+          "id": "b",
+          "text": "192.168.1.32, maska 255.255.255.240"
+        },
+        {
+          "id": "c",
+          "text": "192.168.1.64, maska 255.255.255.240"
+        },
+        {
+          "id": "d",
+          "text": "192.168.1.128, maska 255.255.255.192"
+        },
+        {
+          "id": "e",
+          "text": "192.168.1.8, maska 255.255.255.224"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Cztery podsieci /26 zaczynają się od .0, .64, .128 i .192. Druga to 192.168.1.64/26."
+    },
+    {
+      "id": "m11-13-q007",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Ile bitów należy pożyczyć z części hosta, aby utworzyć podsieci dla pięciu sieci podłączonych do routera?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dwa"
+        },
+        {
+          "id": "b",
+          "text": "Trzy"
+        },
+        {
+          "id": "c",
+          "text": "Cztery"
+        },
+        {
+          "id": "d",
+          "text": "Pięć"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Dwa bity dają 4 podsieci, a trzy dają 8 — wystarczająco dla pięciu sieci."
+    },
+    {
+      "id": "m11-13-q008",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Ile adresów hostów jest dostępnych w sieci 192.168.10.128/26?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "32"
+        },
+        {
+          "id": "c",
+          "text": "60"
+        },
+        {
+          "id": "d",
+          "text": "62"
+        },
+        {
+          "id": "e",
+          "text": "64"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "6 bitów hosta daje 64 adresy, z czego 62 można przypisać hostom."
+    },
+    {
+      "id": "m11-13-q009",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Ile adresów hostów jest dostępnych w sieci 172.16.128.0 z maską 255.255.252.0?",
+      "options": [
+        {
+          "id": "a",
+          "text": "510"
+        },
+        {
+          "id": "b",
+          "text": "512"
+        },
+        {
+          "id": "c",
+          "text": "1022"
+        },
+        {
+          "id": "d",
+          "text": "1024"
+        },
+        {
+          "id": "e",
+          "text": "2046"
+        },
+        {
+          "id": "f",
+          "text": "2048"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Maska /22 pozostawia 10 bitów hosta: 2¹⁰ − 2 = 1022."
+    },
+    {
+      "id": "m11-13-q010",
+      "moduleId": "11-13",
+      "type": "matching",
+      "prompt": "Dopasuj każdy adres IPv4 do jego kategorii. Nie wszystkie adresy z ilustracji źródłowej są używane.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "192.168.100.161/25",
+          "answer": "Adres hosta"
+        },
+        {
+          "id": "p2",
+          "prompt": "192.168.1.191/26",
+          "answer": "Adres rozgłoszeniowy"
+        },
+        {
+          "id": "p3",
+          "prompt": "10.10.10.128/25",
+          "answer": "Adres sieci"
+        },
+        {
+          "id": "p4",
+          "prompt": "203.0.113.100/24",
+          "answer": "Adres hosta"
+        },
+        {
+          "id": "p5",
+          "prompt": "172.110.12.64/28",
+          "answer": "Adres sieci"
+        },
+        {
+          "id": "p6",
+          "prompt": "10.0.0.159/27",
+          "answer": "Adres rozgłoszeniowy"
+        }
+      ],
+      "explanation": "Adres sieci ma same zera w części hosta, broadcast same jedynki, a host wartość pośrednią. 203.0.113.100 jest adresem hosta w prefiksie dokumentacyjnym TEST-NET-3; nie oznacza to jego routowalności w Internecie."
+    },
+    {
+      "id": "m11-13-q011",
+      "moduleId": "11-13",
+      "type": "multiple_select",
+      "prompt": "Które trzy bloki RFC 1918 przeznacza do sieci prywatnych? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "10.0.0.0/8"
+        },
+        {
+          "id": "b",
+          "text": "172.16.0.0/12"
+        },
+        {
+          "id": "c",
+          "text": "192.168.0.0/16"
+        },
+        {
+          "id": "d",
+          "text": "100.64.0.0/14"
+        },
+        {
+          "id": "e",
+          "text": "169.254.0.0/16"
+        },
+        {
+          "id": "f",
+          "text": "239.0.0.0/8"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Prywatne bloki to 10/8, 172.16/12 i 192.168/16. Nie są globalnie routowane w publicznym Internecie."
+    },
+    {
+      "id": "m11-13-q012",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Administrator chce wysłać wiadomość do wszystkich hostów sieci routera A, 172.16.16.0/22. Jaki jest jej adres broadcast?",
+      "options": [
+        {
+          "id": "a",
+          "text": "172.16.16.255"
+        },
+        {
+          "id": "b",
+          "text": "172.16.20.255"
+        },
+        {
+          "id": "c",
+          "text": "172.16.19.255"
+        },
+        {
+          "id": "d",
+          "text": "172.16.23.255"
+        },
+        {
+          "id": "e",
+          "text": "172.16.255.255"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Sieć obejmuje 172.16.16.0–172.16.19.255. Ostatni adres jest rozgłoszeniowy."
+    },
+    {
+      "id": "m11-13-q013",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która z podanych masek daje najmniejszą podsieć mieszczącą 126 hostów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "255.255.255.0"
+        },
+        {
+          "id": "b",
+          "text": "255.255.255.128"
+        },
+        {
+          "id": "c",
+          "text": "255.255.255.224"
+        },
+        {
+          "id": "d",
+          "text": "255.255.255.240"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "7 bitów hosta daje 2⁷ − 2 = 126 adresów. Odpowiada temu /25."
+    },
+    {
+      "id": "m11-13-q014",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "W obrębie 10.16.10.0/24 zajęto już 10.16.10.0/26 oraz 10.16.10.192/28. Który z podanych adresów podsieci można przydzielić sieci wymagającej 25 hostów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10.16.10.160/26"
+        },
+        {
+          "id": "b",
+          "text": "10.16.10.128/28"
+        },
+        {
+          "id": "c",
+          "text": "10.16.10.64/27"
+        },
+        {
+          "id": "d",
+          "text": "10.16.10.224/26"
+        },
+        {
+          "id": "e",
+          "text": "10.16.10.240/27"
+        },
+        {
+          "id": "f",
+          "text": "10.16.10.240/28"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "/27 daje 30 adresów hostów. 10.16.10.64/27 jest poprawną granicą wolnej podsieci. Niektóre inne opcje nie są adresami sieci dla wskazanej maski."
+    },
+    {
+      "id": "m11-13-q015",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Ile użytecznych adresów IP hostów ma sieć z maską /26?",
+      "options": [
+        {
+          "id": "a",
+          "text": "256"
+        },
+        {
+          "id": "b",
+          "text": "254"
+        },
+        {
+          "id": "c",
+          "text": "64"
+        },
+        {
+          "id": "d",
+          "text": "62"
+        },
+        {
+          "id": "e",
+          "text": "32"
+        },
+        {
+          "id": "f",
+          "text": "16"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "2⁶ − 2 = 62; dwa pozostałe adresy to sieć i broadcast."
+    },
+    {
+      "id": "m11-13-q016",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Który zakres IPv4 jest przeznaczony dla multicastu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "240.0.0.0–254.255.255.255"
+        },
+        {
+          "id": "b",
+          "text": "224.0.0.0–239.255.255.255"
+        },
+        {
+          "id": "c",
+          "text": "169.254.0.0–169.254.255.255"
+        },
+        {
+          "id": "d",
+          "text": "127.0.0.0–127.255.255.255"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Multicast IPv4 wykorzystuje blok 224.0.0.0/4, historycznie klasę D."
+    },
+    {
+      "id": "m11-13-q017",
+      "moduleId": "11-13",
+      "type": "matching",
+      "prompt": "Dopasuj sieci do adresów i prefiksów spełniających wymagania hostów: A — 100, B — 50, C — 25, D — 2.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Sieć A — 100 hostów",
+          "answer": "192.168.0.128/25"
+        },
+        {
+          "id": "p2",
+          "prompt": "Sieć B — 50 hostów",
+          "answer": "192.168.0.0/26"
+        },
+        {
+          "id": "p3",
+          "prompt": "Sieć C — 25 hostów",
+          "answer": "192.168.0.96/27"
+        },
+        {
+          "id": "p4",
+          "prompt": "Sieć D — 2 hosty",
+          "answer": "192.168.0.80/30"
+        }
+      ],
+      "explanation": "Podsieci /25, /26, /27 i /30 mają odpowiednio 126, 62, 30 i 2 użyteczne adresy hostów. W źródle liczby wszystkich adresów błędnie nazwano liczbami hostów."
+    },
+    {
+      "id": "m11-13-q018",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Szkoła A prowadzi wideokonferencję przez Internet z inną szkołą. Urządzenie A ma adres 209.165.201.10, a podany adres urządzenia B to 192.168.25.10. Nie ma VPN. Dlaczego adres B nie umożliwi bezpośredniego połączenia przez publiczny Internet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jest adresem loopback"
+        },
+        {
+          "id": "b",
+          "text": "Jest adresem link-local"
+        },
+        {
+          "id": "c",
+          "text": "Jest prywatnym adresem IP"
+        },
+        {
+          "id": "d",
+          "text": "Występuje konflikt adresów IP"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "192.168.25.10 należy do 192.168.0.0/16. Do komunikacji przez Internet potrzebny jest odpowiedni mechanizm pośredniczący, np. NAT lub VPN."
+    },
+    {
+      "id": "m11-13-q019",
+      "moduleId": "11-13",
+      "type": "multiple_select",
+      "prompt": "Które trzy adresy są publicznymi adresami IPv4? (Wybierz trzy).",
+      "options": [
+        {
+          "id": "a",
+          "text": "198.133.219.17"
+        },
+        {
+          "id": "b",
+          "text": "192.168.1.245"
+        },
+        {
+          "id": "c",
+          "text": "10.15.250.5"
+        },
+        {
+          "id": "d",
+          "text": "128.107.12.117"
+        },
+        {
+          "id": "e",
+          "text": "172.31.1.25"
+        },
+        {
+          "id": "f",
+          "text": "64.104.78.227"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d",
+        "f"
+      ],
+      "explanation": "Pozostałe adresy należą do prywatnych zakresów RFC 1918."
+    },
+    {
+      "id": "m11-13-q020",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Jak nazywa się wiadomość zaadresowana do wszystkich hostów konkretnej zdalnej sieci?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rozgłoszenie ograniczone (limited broadcast)"
+        },
+        {
+          "id": "b",
+          "text": "Multicast"
+        },
+        {
+          "id": "c",
+          "text": "Rozgłoszenie ukierunkowane (directed broadcast)"
+        },
+        {
+          "id": "d",
+          "text": "Unicast"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Directed broadcast używa adresu rozgłoszeniowego konkretnej podsieci. Routery zwykle domyślnie blokują jego przekazywanie."
+    },
+    {
+      "id": "m11-13-q021",
+      "moduleId": "11-13",
+      "type": "multiple_select",
+      "prompt": "Firma ma blok 192.168.1.64 z maską 255.255.255.192 i chce wydzielić podsieci dla 10 oraz 18 hostów. Które dwie podsieci spełnią wymagania i mieszczą się w tym bloku? (Wybierz dwie).",
+      "options": [
+        {
+          "id": "a",
+          "text": "192.168.1.16/28"
+        },
+        {
+          "id": "b",
+          "text": "192.168.1.64/27"
+        },
+        {
+          "id": "c",
+          "text": "192.168.1.128/27"
+        },
+        {
+          "id": "d",
+          "text": "192.168.1.96/28"
+        },
+        {
+          "id": "e",
+          "text": "192.168.1.192/28"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "192.168.1.64/27 daje 30 hostów, a 192.168.1.96/28 daje 14. Obie leżą w początkowym bloku .64–.127."
+    },
+    {
+      "id": "m11-13-q022",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Który zapis jest poprawnym adresem unicast IPv6 typu link-local?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FEC8:1::FFFF"
+        },
+        {
+          "id": "b",
+          "text": "FD80::1:1234"
+        },
+        {
+          "id": "c",
+          "text": "FE80::1:4545:6578:ABC1"
+        },
+        {
+          "id": "d",
+          "text": "FE0A::100:7788:998F"
+        },
+        {
+          "id": "e",
+          "text": "FC90:5678:4251:FFFF"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Adres link-local należy do FE80::/10. Ostatnia opcja nie ma pełnych ośmiu hekstetów ani skrótu ::."
+    },
+    {
+      "id": "m11-13-q023",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która z podanych odpowiedzi jest najkrótszym poprawnym skrótem adresu 3FFE:1044:0000:0000:00AB:0000:0000:0057?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3FFE:1044::AB::57"
+        },
+        {
+          "id": "b",
+          "text": "3FFE:1044::00AB::0057"
+        },
+        {
+          "id": "c",
+          "text": "3FFE:1044:0:0:AB::57"
+        },
+        {
+          "id": "d",
+          "text": "3FFE:1044:0:0:00AB::0057"
+        },
+        {
+          "id": "e",
+          "text": "3FFE:1044:0000:0000:00AB::57"
+        },
+        {
+          "id": "f",
+          "text": "3FFE:1044:0000:0000:00AB::0057"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Usuwamy zera wiodące i stosujemy :: najwyżej raz. Poprawny jest też równoważny zapis 3FFE:1044::AB:0:0:57, preferowany przez regułę lewostronnego remisu RFC 5952; nie występuje w opcjach."
+    },
+    {
+      "id": "m11-13-q024",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Administrator otrzymał prefiks IPv6 2001:DB8::/48. Ile podsieci /64 może utworzyć bez podziału części identyfikatora interfejsu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "256"
+        },
+        {
+          "id": "c",
+          "text": "4096"
+        },
+        {
+          "id": "d",
+          "text": "65536"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "64 − 48 = 16 bitów identyfikatora podsieci, czyli 2¹⁶ = 65536 podsieci."
+    },
+    {
+      "id": "m11-13-q025",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Jaka jest ostatnia podsieć po podziale prefiksu IPv6 2001:db8::/48 na podsieci /52?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2001:db8:0:f00::/52"
+        },
+        {
+          "id": "b",
+          "text": "2001:db8:0:8000::/52"
+        },
+        {
+          "id": "c",
+          "text": "2001:db8:0:f::/52"
+        },
+        {
+          "id": "d",
+          "text": "2001:db8:0:f000::/52"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Cztery nowe bity dają 16 podsieci. Ostatnia ma wartość F w najwyższej cyfrze czwartego hekstetu."
+    },
+    {
+      "id": "m11-13-q026",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Jaka jest długość wspólnego prefiksu dla zakresu podsieci od 2001:0DB8:BC15:00A0:: do 2001:0DB8:BC15:00AF::?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/48"
+        },
+        {
+          "id": "b",
+          "text": "/56"
+        },
+        {
+          "id": "c",
+          "text": "/60"
+        },
+        {
+          "id": "d",
+          "text": "/64"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Wspólne jest 15 cyfr szesnastkowych: 2001:0DB8:BC15:00A. Każda oznacza 4 bity, więc 15 × 4 = 60. Zadanie uzupełniania przekształcono na wybór odpowiedzi."
+    },
+    {
+      "id": "m11-13-q027",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Jakiego typu jest adres IPv6 FE80::1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Loopback"
+        },
+        {
+          "id": "b",
+          "text": "Link-local"
+        },
+        {
+          "id": "c",
+          "text": "Multicast"
+        },
+        {
+          "id": "d",
+          "text": "Global unicast"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "FE80::1 należy do zakresu link-local FE80::/10 i służy komunikacji w lokalnym łączu."
+    },
+    {
+      "id": "m11-13-q028",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Firma dzieli identyfikator podsieci IPv6 na pola lokalizacji, kampusu (sub-site) i podsieci. Pole podsieci zajmuje jedną cyfrę szesnastkową. Ile maksymalnie podsieci przypada na jeden kampus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "256"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Jedna cyfra szesnastkowa to 4 bity, czyli 16 wartości od 0 do F."
+    },
+    {
+      "id": "m11-13-q029",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Co wykorzystuje proces zmodyfikowanego EUI-64 do utworzenia identyfikatora interfejsu IPv6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adres MAC interfejsu"
+        },
+        {
+          "id": "b",
+          "text": "Losowo wygenerowany 64-bitowy adres szesnastkowy"
+        },
+        {
+          "id": "c",
+          "text": "Adres IPv6 dostarczony przez serwer DHCPv6"
+        },
+        {
+          "id": "d",
+          "text": "Adres IPv4 skonfigurowany na interfejsie"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Do 48-bitowego MAC wstawia się FFFE, a bit U/L jest odwracany, tworząc 64-bitowy identyfikator."
+    },
+    {
+      "id": "m11-13-q030",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która część adresu 2001:DB8:BC15:A:12AB::1/64 jest prefiksem sieciowym?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2001:DB8:BC15"
+        },
+        {
+          "id": "b",
+          "text": "2001:DB8:BC15:A"
+        },
+        {
+          "id": "c",
+          "text": "2001:DB8:BC15:A:1"
+        },
+        {
+          "id": "d",
+          "text": "2001:DB8:BC15:A:12"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "/64 oznacza pierwsze cztery hekstety. Pełny zapis prefiksu to 2001:DB8:BC15:A::/64."
+    },
+    {
+      "id": "m11-13-q031",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Do kogo jest skierowany pakiet IPv6 o adresie docelowym FF02::1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do jednego urządzenia z unikatowo skonfigurowanym takim adresem"
+        },
+        {
+          "id": "b",
+          "text": "Do wszystkich urządzeń IPv6 w lokalnym łączu"
+        },
+        {
+          "id": "c",
+          "text": "Tylko do serwerów DHCPv6"
+        },
+        {
+          "id": "d",
+          "text": "Tylko do routerów IPv6"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "FF02::1 to multicast wszystkich węzłów lokalnego łącza. FF02::2 oznacza wszystkie routery."
+    },
+    {
+      "id": "m11-13-q032",
+      "moduleId": "11-13",
+      "type": "matching",
+      "prompt": "Dopasuj adres IPv6 do jego typu.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "::1",
+          "answer": "Loopback"
+        },
+        {
+          "id": "p2",
+          "prompt": "FF02::1",
+          "answer": "Multicast wszystkich węzłów"
+        },
+        {
+          "id": "p3",
+          "prompt": "FF02::1:FFAE:F85F",
+          "answer": "Multicast solicited-node"
+        },
+        {
+          "id": "p4",
+          "prompt": "2001:DB8::BAF:3F57:FE94",
+          "answer": "Global unicast — przykład dokumentacyjny"
+        }
+      ],
+      "explanation": "::1 to pętla zwrotna. FF02::1 obejmuje wszystkie węzły, a FF02::1:FF00:0/104 adresy solicited-node. 2001:DB8::/32 jest zarezerwowany do dokumentacji, więc tego przykładu nie używa się jako publicznego adresu produkcyjnego."
+    },
+    {
+      "id": "m11-13-q033",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Który prefiks IPv6 jest przeznaczony do komunikacji między urządzeniami w tym samym łączu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FC00::/7"
+        },
+        {
+          "id": "b",
+          "text": "2001::/32"
+        },
+        {
+          "id": "c",
+          "text": "FE80::/10"
+        },
+        {
+          "id": "d",
+          "text": "FDFF::/7"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Routery nie przekazują pakietów z adresami link-local poza ich lokalne łącze."
+    },
+    {
+      "id": "m11-13-q034",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Jak nazywa się adres IPv6 z przestrzeni unicast przypisany wielu urządzeniom, z których osiągane jest jedno według routingu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unique local"
+        },
+        {
+          "id": "b",
+          "text": "Global unicast"
+        },
+        {
+          "id": "c",
+          "text": "Link-local"
+        },
+        {
+          "id": "d",
+          "text": "Anycast"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Anycast oznacza dostarczanie do jednego z wielu interfejsów o tym samym adresie, zwykle najbliższego według metryki routingu."
+    },
+    {
+      "id": "m11-13-q035",
+      "moduleId": "11-13",
+      "type": "multiple_select",
+      "prompt": "Które dwa typy adresów IPv6 są adresami unicast? (Wybierz dwa).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Multicast"
+        },
+        {
+          "id": "b",
+          "text": "Loopback"
+        },
+        {
+          "id": "c",
+          "text": "Link-local"
+        },
+        {
+          "id": "d",
+          "text": "Anycast"
+        },
+        {
+          "id": "e",
+          "text": "Broadcast"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ],
+      "explanation": "Loopback i link-local są rodzajami unicast. IPv6 nie stosuje broadcastu."
+    },
+    {
+      "id": "m11-13-q036",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która metoda umożliwia hostowi utworzenie globalnego adresu IPv6 bez serwera utrzymującego rejestr przydzielonych adresów?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stanowy DHCPv6"
+        },
+        {
+          "id": "b",
+          "text": "SLAAC"
+        },
+        {
+          "id": "c",
+          "text": "Statyczne adresowanie IPv6"
+        },
+        {
+          "id": "d",
+          "text": "Bezstanowy DHCPv6"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "SLAAC wykorzystuje informacje z Router Advertisement. Host sam tworzy identyfikator interfejsu i sprawdza duplikaty."
+    },
+    {
+      "id": "m11-13-q037",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Który protokół obsługuje SLAAC przy dynamicznym tworzeniu adresów IPv6 hosta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ARPv6"
+        },
+        {
+          "id": "b",
+          "text": "DHCPv6"
+        },
+        {
+          "id": "c",
+          "text": "ICMPv6"
+        },
+        {
+          "id": "d",
+          "text": "UDP"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "SLAAC wykorzystuje komunikaty ICMPv6 Router Solicitation i Router Advertisement. ARPv6 nie istnieje."
+    },
+    {
+      "id": "m11-13-q038",
+      "moduleId": "11-13",
+      "type": "matching",
+      "prompt": "Dopasuj metody współistnienia IPv4 i IPv6 do opisów.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "IPv4 i IPv6 działają równocześnie w tej samej sieci",
+          "answer": "Podwójny stos (dual-stack)"
+        },
+        {
+          "id": "p2",
+          "prompt": "Pakiet IPv6 jest przenoszony wewnątrz pakietu IPv4",
+          "answer": "Tunelowanie"
+        },
+        {
+          "id": "p3",
+          "prompt": "Pakiety IPv6 są przekształcane w IPv4 i odwrotnie",
+          "answer": "Translacja"
+        }
+      ],
+      "explanation": "Dual-stack uruchamia oba protokoły, tunelowanie enkapsuluje jeden w drugim, a translacja zmienia ich postać, np. NAT64."
+    },
+    {
+      "id": "m11-13-q039",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Co sprawdza technik poleceniem ping 127.0.0.1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lokalny stos TCP/IP hosta"
+        },
+        {
+          "id": "b",
+          "text": "Łączność między dwoma sąsiednimi urządzeniami Cisco"
+        },
+        {
+          "id": "c",
+          "text": "Łączność komputera z bramą domyślną"
+        },
+        {
+          "id": "d",
+          "text": "Łączność dwóch komputerów w tej samej sieci"
+        },
+        {
+          "id": "e",
+          "text": "Fizyczne połączenie komputera z siecią"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Adres pętli zwrotnej sprawdza lokalny stos. Test nie potwierdza kabla ani łączności z innymi urządzeniami."
+    },
+    {
+      "id": "m11-13-q040",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Administrator diagnozuje połączenie PC1–PC2 poleceniem tracert. Odpowiada tylko pierwszy router na trasie, czyli brama R1, a kolejne próby przekraczają czas oczekiwania. Od którego urządzenia powinien zacząć diagnostykę?",
+      "options": [
+        {
+          "id": "a",
+          "text": "PC2"
+        },
+        {
+          "id": "b",
+          "text": "R1"
+        },
+        {
+          "id": "c",
+          "text": "SW2"
+        },
+        {
+          "id": "d",
+          "text": "R2"
+        },
+        {
+          "id": "e",
+          "text": "SW1"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "R1 jest ostatnim potwierdzonym osiągalnym punktem. Należy sprawdzić jego trasy i łącza dalej; sam brak odpowiedzi nie dowodzi awarii R1."
+    },
+    {
+      "id": "m11-13-q041",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Który protokół zapewnia komunikaty Echo Request i Echo Reply używane m.in. przez tracert w systemie Windows?",
+      "options": [
+        {
+          "id": "a",
+          "text": "SNMP"
+        },
+        {
+          "id": "b",
+          "text": "ICMP"
+        },
+        {
+          "id": "c",
+          "text": "Telnet"
+        },
+        {
+          "id": "d",
+          "text": "TCP"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Windows tracert wykorzystuje sondy ICMP Echo. Inne implementacje traceroute mogą używać UDP lub TCP, a do identyfikowania pośrednich routerów służą odpowiedzi ICMP Time Exceeded."
+    },
+    {
+      "id": "m11-13-q042",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Jaki komunikat ICMPv6 zostaje wysłany, gdy Hop Limit spadnie do zera i pakiet nie może być dalej przekazany?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sieć nieosiągalna"
+        },
+        {
+          "id": "b",
+          "text": "Przekroczony czas (Time Exceeded)"
+        },
+        {
+          "id": "c",
+          "text": "Protokół nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Port nieosiągalny"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Router odrzuca pakiet i zwykle wysyła ICMPv6 Time Exceeded do nadawcy."
+    },
+    {
+      "id": "m11-13-q043",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Kiedy router odrzuci sondę traceroute IPv6 z powodu wyczerpania limitu skoków?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gdy Hop Limit osiągnie 255"
+        },
+        {
+          "id": "b",
+          "text": "Gdy Hop Limit osiągnie zero"
+        },
+        {
+          "id": "c",
+          "text": "Gdy otrzyma komunikat ICMP Time Exceeded"
+        },
+        {
+          "id": "d",
+          "text": "Gdy host docelowy odpowie ICMP Echo Reply"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Hop Limit jest zmniejszany przy przekazywaniu. Wartość zero uniemożliwia dalsze przesyłanie pakietu."
+    },
+    {
+      "id": "m11-13-q044",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Jaki jest cel komunikatów ICMP?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Informowanie routerów o zmianach topologii"
+        },
+        {
+          "id": "b",
+          "text": "Gwarantowanie dostarczenia pakietu IP"
+        },
+        {
+          "id": "c",
+          "text": "Przekazywanie informacji zwrotnych o przetwarzaniu i transmisji pakietów IP"
+        },
+        {
+          "id": "d",
+          "text": "Monitorowanie zamiany nazw domenowych na adresy IP"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "ICMP służy diagnostyce i zgłaszaniu błędów; nie zapewnia niezawodnego dostarczania."
+    },
+    {
+      "id": "m11-13-q045",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Jaki źródłowy adres IP domyślnie wybiera router Cisco przy uruchomieniu traceroute?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Najwyższy skonfigurowany adres IP"
+        },
+        {
+          "id": "b",
+          "text": "Adres interfejsu loopback"
+        },
+        {
+          "id": "c",
+          "text": "Adres interfejsu wyjściowego"
+        },
+        {
+          "id": "d",
+          "text": "Najniższy skonfigurowany adres IP"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Domyślnie źródłem jest adres interfejsu, którym wychodzą sondy. Rozszerzone polecenie pozwala wskazać inne źródło."
+    },
+    {
+      "id": "m11-13-q046",
+      "moduleId": "11-13",
+      "type": "matching",
+      "prompt": "Dopasuj opis do adresu IPv4.",
+      "pairs": [
+        {
+          "id": "p1",
+          "prompt": "Adres link-local",
+          "answer": "169.254.1.5"
+        },
+        {
+          "id": "p2",
+          "prompt": "Adres dokumentacyjny TEST-NET",
+          "answer": "192.0.2.123"
+        },
+        {
+          "id": "p3",
+          "prompt": "Adres z zakresu zarezerwowanego, historycznie eksperymentalnego",
+          "answer": "240.2.6.255"
+        },
+        {
+          "id": "p4",
+          "prompt": "Adres prywatny",
+          "answer": "172.19.20.5"
+        },
+        {
+          "id": "p5",
+          "prompt": "Adres loopback",
+          "answer": "127.0.0.1"
+        }
+      ],
+      "explanation": "Zakresy to odpowiednio 169.254/16, 192.0.2/24, 240/4, 172.16/12 i 127/8. 255.255.255.255 jest szczególnym adresem limited broadcast."
+    },
+    {
+      "id": "m11-13-q047",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po ping 192.135.250.103 odebrano komunikat ICMPv4 Destination Unreachable (typ 3), kod 1. Co oznacza kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Host nieosiągalny"
+        },
+        {
+          "id": "b",
+          "text": "Protokół nieosiągalny"
+        },
+        {
+          "id": "c",
+          "text": "Port nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Sieć nieosiągalna"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "W komunikacie ICMPv4 typu 3 kod 1 oznacza Host Unreachable. Kod interpretuje się wraz z typem i wersją ICMP."
+    },
+    {
+      "id": "m11-13-q048",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "W której podsieci adres 192.168.1.96 jest poprawnym adresem hosta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "192.168.1.64/26"
+        },
+        {
+          "id": "b",
+          "text": "192.168.1.32/27"
+        },
+        {
+          "id": "c",
+          "text": "192.168.1.32/28"
+        },
+        {
+          "id": "d",
+          "text": "192.168.1.64/29"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "192.168.1.64/26 ma hosty od .65 do .126. Pozostałe podsieci nie obejmują .96."
+    },
+    {
+      "id": "m11-13-q050",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Host wysyła broadcast. Kto jest odbiorcą?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wszystkie hosty w tej samej podsieci"
+        },
+        {
+          "id": "b",
+          "text": "Specjalnie zdefiniowana grupa hostów"
+        },
+        {
+          "id": "c",
+          "text": "Najbliższy sąsiad w tej samej sieci"
+        },
+        {
+          "id": "d",
+          "text": "Wszystkie hosty w Internecie"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Broadcast jest rozgłoszeniem do hostów lokalnej domeny rozgłoszeniowej."
+    },
+    {
+      "id": "m11-13-q051",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Host wysyła unicast. Kto jest odbiorcą?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jeden konkretny host"
+        },
+        {
+          "id": "b",
+          "text": "Specjalnie zdefiniowana grupa hostów"
+        },
+        {
+          "id": "c",
+          "text": "Wszystkie hosty w Internecie"
+        },
+        {
+          "id": "d",
+          "text": "Najbliższy sąsiad w tej samej sieci"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Unicast jest komunikacją od jednego nadawcy do jednego wskazanego adresu docelowego."
+    },
+    {
+      "id": "m11-13-q052",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po ping 2001:db8:FACE:39::10 odebrano komunikat ICMPv6 Destination Unreachable (typ 1), kod 3. Co oznacza kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adres nieosiągalny"
+        },
+        {
+          "id": "b",
+          "text": "Sieć nieosiągalna"
+        },
+        {
+          "id": "c",
+          "text": "Host nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Protokół nieosiągalny"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "ICMPv6 typ 1, kod 3 oznacza Address Unreachable."
+    },
+    {
+      "id": "m11-13-q053",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Host wysyła multicast. Kto jest odbiorcą?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Specjalnie zdefiniowana grupa hostów"
+        },
+        {
+          "id": "b",
+          "text": "Najbliższy sąsiad w tej samej sieci"
+        },
+        {
+          "id": "c",
+          "text": "Jeden konkretny host"
+        },
+        {
+          "id": "d",
+          "text": "Bezpośrednio podłączone urządzenia sieciowe"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Multicast jest kierowany do członków określonej grupy, a nie do wszystkich hostów."
+    },
+    {
+      "id": "m11-13-q060",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 2001:0db8:0000:0000:0000:a0b0:0008:0001?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2001:db8::a0b0:8:1"
+        },
+        {
+          "id": "b",
+          "text": "2001:db8::ab8:1:0:1000"
+        },
+        {
+          "id": "c",
+          "text": "2001:db80:0:1::80:1"
+        },
+        {
+          "id": "d",
+          "text": "2001:db80:::1::80:1"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres."
+    },
+    {
+      "id": "m11-13-q061",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 fe80:09ea:0000:2200:0000:0000:0fe0:0290?",
+      "options": [
+        {
+          "id": "a",
+          "text": "fe80:9ea:0:2200::fe0:290"
+        },
+        {
+          "id": "b",
+          "text": "fe80:9:20::b000:290"
+        },
+        {
+          "id": "c",
+          "text": "fe80:9ea0::2020:0:bf:e0:9290"
+        },
+        {
+          "id": "d",
+          "text": "fe80:9ea0::2020::bf:e0:9290"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres."
+    },
+    {
+      "id": "m11-13-q062",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 2002:0042:0010:c400:0000:0000:0000:0909?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2002:42:10:c400::909"
+        },
+        {
+          "id": "b",
+          "text": "200:420:110:c4b::910:0:90"
+        },
+        {
+          "id": "c",
+          "text": "2002:4200::25:1090:0:99"
+        },
+        {
+          "id": "d",
+          "text": "2002:42::25:1090:0:99"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres."
+    },
+    {
+      "id": "m11-13-q063",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 2001:0db8:0000:0000:0ab8:0001:0000:1000?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2001:db8::ab8:1:0:1000"
+        },
+        {
+          "id": "b",
+          "text": "2001:db8::a0b0:8:1"
+        },
+        {
+          "id": "c",
+          "text": "2001:db8:1::ab8:0:1"
+        },
+        {
+          "id": "d",
+          "text": "2001:db8:0:1::8:1"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres."
+    },
+    {
+      "id": "m11-13-q064",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 2002:0420:00c4:1008:0025:0190:0000:0990?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2002:420:c4:1008:25:190::990"
+        },
+        {
+          "id": "b",
+          "text": "2002:42:10:c400::909"
+        },
+        {
+          "id": "c",
+          "text": "2002:4200::25:1090:0:99"
+        },
+        {
+          "id": "d",
+          "text": "2002:42::25:1090:0:99"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres. Zapis z :: zamiast pojedynczego zerowego hekstetu jest poprawny, ale RFC 5952 zaleca w takim przypadku pozostawienie :0:."
+    },
+    {
+      "id": "m11-13-q065",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 2001:0db8:0000:0000:0000:a0b0:0008:0001?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2001:db8::a0b0:8:1"
+        },
+        {
+          "id": "b",
+          "text": "2001:db8:1::ab8:0:1"
+        },
+        {
+          "id": "c",
+          "text": "2001:db8::ab8:1:0:1000"
+        },
+        {
+          "id": "d",
+          "text": "2001:db8:0:1::8:1"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres."
+    },
+    {
+      "id": "m11-13-q066",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 fe80:0000:0000:0000:0220:0b3f:f0e0:0029?",
+      "options": [
+        {
+          "id": "a",
+          "text": "fe80::220:b3f:f0e0:29"
+        },
+        {
+          "id": "b",
+          "text": "fe80:9ea:0:2200::fe0:290"
+        },
+        {
+          "id": "c",
+          "text": "fe80:9ea0::2020:0:bf:e0:9290"
+        },
+        {
+          "id": "d",
+          "text": "fe80:9ea0::2020::bf:e0:9290"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres."
+    },
+    {
+      "id": "m11-13-q067",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 2001:0db8:0000:0000:0000:a0b0:0008:0001?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2001:db8::a0b0:8:1"
+        },
+        {
+          "id": "b",
+          "text": "2001:db8::ab8:1:0:1000"
+        },
+        {
+          "id": "c",
+          "text": "2001:db80:0:1::80:1"
+        },
+        {
+          "id": "d",
+          "text": "2001:db8:0:1::8:1"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres."
+    },
+    {
+      "id": "m11-13-q068",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 2002:0042:0010:c400:0000:0000:0000:0909?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2002:42:10:c400::909"
+        },
+        {
+          "id": "b",
+          "text": "2002:4200::25:1090:0:99"
+        },
+        {
+          "id": "c",
+          "text": "2002:420:c4:1008:25:190::990"
+        },
+        {
+          "id": "d",
+          "text": "2002:42::25:1090:0:99"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres."
+    },
+    {
+      "id": "m11-13-q069",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Która odpowiedź przedstawia poprawny skrócony zapis adresu IPv6 fe80:09ea:0000:2200:0000:0000:0fe0:0290?",
+      "options": [
+        {
+          "id": "a",
+          "text": "fe80:9ea:0:2200::fe0:290"
+        },
+        {
+          "id": "b",
+          "text": "fe80:9ea0::2020:0:bf:e0:9290"
+        },
+        {
+          "id": "c",
+          "text": "fe80::220:b3f:f0e0:29"
+        },
+        {
+          "id": "d",
+          "text": "fe80::0220:0b3f:f0e0:0029"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Pomijamy zera wiodące hekstetów. Jeden ciąg zerowych hekstetów można zastąpić przez ::. Skrót musi po rozwinięciu dawać dokładnie ten sam adres."
+    },
+    {
+      "id": "m11-13-q070",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po poleceniu ping 2001:db8:FACE:39::10 odebrano komunikat ICMPv6 Destination Unreachable (typ 1), kod 2. Co oznacza ten kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adres docelowy poza zakresem adresu źródłowego"
+        },
+        {
+          "id": "b",
+          "text": "Komunikacja z celem administracyjnie zabroniona"
+        },
+        {
+          "id": "c",
+          "text": "Adres nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Brak trasy do celu"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dla ICMPv6 typu 1 kod 2 oznacza: adres docelowy poza zakresem adresu źródłowego. Nie jest to kod zakończenia programu ping; znaczenie zależy od typu komunikatu i wersji IP."
+    },
+    {
+      "id": "m11-13-q071",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po poleceniu ping 192.135.250.103 odebrano komunikat ICMPv4 Destination Unreachable (typ 3), kod 1. Co oznacza ten kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Host nieosiągalny"
+        },
+        {
+          "id": "b",
+          "text": "Adres docelowy poza zakresem adresu źródłowego"
+        },
+        {
+          "id": "c",
+          "text": "Adres nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Komunikacja z celem administracyjnie zabroniona"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dla ICMPv4 typu 3 kod 1 oznacza: host nieosiągalny. Nie jest to kod zakończenia programu ping; znaczenie zależy od typu komunikatu i wersji IP."
+    },
+    {
+      "id": "m11-13-q072",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po poleceniu ping fe80:65ab:dcc1::100 odebrano komunikat ICMPv6 Destination Unreachable (typ 1), kod 3. Co oznacza ten kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adres nieosiągalny"
+        },
+        {
+          "id": "b",
+          "text": "Komunikacja z celem administracyjnie zabroniona"
+        },
+        {
+          "id": "c",
+          "text": "Adres docelowy poza zakresem adresu źródłowego"
+        },
+        {
+          "id": "d",
+          "text": "Brak trasy do celu"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dla ICMPv6 typu 1 kod 3 oznacza: adres nieosiągalny. Nie jest to kod zakończenia programu ping; znaczenie zależy od typu komunikatu i wersji IP."
+    },
+    {
+      "id": "m11-13-q073",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po poleceniu ping 10.10.14.67 odebrano komunikat ICMPv4 Destination Unreachable (typ 3), kod 0. Co oznacza ten kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sieć nieosiągalna"
+        },
+        {
+          "id": "b",
+          "text": "Protokół nieosiągalny"
+        },
+        {
+          "id": "c",
+          "text": "Port nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Host nieosiągalny"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dla ICMPv4 typu 3 kod 0 oznacza: sieć nieosiągalna. Nie jest to kod zakończenia programu ping; znaczenie zależy od typu komunikatu i wersji IP."
+    },
+    {
+      "id": "m11-13-q074",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po poleceniu ping fe80:65ab:dcc1::100 odebrano komunikat ICMPv6 Destination Unreachable (typ 1), kod 4. Co oznacza ten kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Port nieosiągalny"
+        },
+        {
+          "id": "b",
+          "text": "Host nieosiągalny"
+        },
+        {
+          "id": "c",
+          "text": "Protokół nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Sieć nieosiągalna"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dla ICMPv6 typu 1 kod 4 oznacza: port nieosiągalny. Nie jest to kod zakończenia programu ping; znaczenie zależy od typu komunikatu i wersji IP."
+    },
+    {
+      "id": "m11-13-q075",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po poleceniu ping 198.133.219.8 odebrano komunikat ICMPv4 Destination Unreachable (typ 3), kod 0. Co oznacza ten kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sieć nieosiągalna"
+        },
+        {
+          "id": "b",
+          "text": "Protokół nieosiągalny"
+        },
+        {
+          "id": "c",
+          "text": "Port nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Host nieosiągalny"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dla ICMPv4 typu 3 kod 0 oznacza: sieć nieosiągalna. Nie jest to kod zakończenia programu ping; znaczenie zależy od typu komunikatu i wersji IP."
+    },
+    {
+      "id": "m11-13-q076",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po poleceniu ping 2001:db8:3040:114::88 odebrano komunikat ICMPv6 Destination Unreachable (typ 1), kod 4. Co oznacza ten kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Port nieosiągalny"
+        },
+        {
+          "id": "b",
+          "text": "Host nieosiągalny"
+        },
+        {
+          "id": "c",
+          "text": "Protokół nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Sieć nieosiągalna"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dla ICMPv6 typu 1 kod 4 oznacza: port nieosiągalny. Nie jest to kod zakończenia programu ping; znaczenie zależy od typu komunikatu i wersji IP."
+    },
+    {
+      "id": "m11-13-q077",
+      "moduleId": "11-13",
+      "type": "single_select",
+      "prompt": "Po poleceniu ping 2001:db8:FACE:39::10 odebrano komunikat ICMPv6 Destination Unreachable (typ 1), kod 2. Co oznacza ten kod?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adres docelowy poza zakresem adresu źródłowego"
+        },
+        {
+          "id": "b",
+          "text": "Host nieosiągalny"
+        },
+        {
+          "id": "c",
+          "text": "Protokół nieosiągalny"
+        },
+        {
+          "id": "d",
+          "text": "Sieć nieosiągalna"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Dla ICMPv6 typu 1 kod 2 oznacza: adres docelowy poza zakresem adresu źródłowego. Nie jest to kod zakończenia programu ping; znaczenie zależy od typu komunikatu i wersji IP."
+    }
+  ]
+}
