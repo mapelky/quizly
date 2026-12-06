@@ -3,7 +3,9 @@
 A study app with quizzes imported from JSON files. Includes 581 Polish CCNA questions in separate checkpoints for modules 1–3, modules 4–7, modules 8–10, modules 11–13, modules 14–15, modules 16–17, and the course final exam.
 
 - A 40-question random quiz with a score and answer review.
-- Single-question practice with feedback and an explanation.
+- Single-question practice with feedback and an explanation; questions do not repeat until the selected pool is exhausted.
+- Retry wrong and skipped questions after an exam.
+- Mark difficult questions and practice the saved list from `/moduly` or the home scope selector. Bookmarks stay in this browser; clearing site data removes them.
 - Module list and question previews at `/moduly`.
 
 Built with React, Vite and HeroUI. No backend or user accounts. Session answers are not saved.

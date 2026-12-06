@@ -13,6 +13,7 @@ export default function App() {
   const [bank, setBank] = useState({ version: 1, questions: [], description: '' });
   const [loading, setLoading] = useState(true);
   const [notice, setNotice] = useState(null);
+  const [bookmarks, setBookmarks] = useState([]);
   const [moduleId, setModuleId] = useState('1-3');
   const [homeModuleId, setHomeModuleId] = useState('all');
   const isModules = window.location.pathname.replace(/\/$/, '') === '/moduly';
@@ -28,6 +29,11 @@ export default function App() {
     let active = true;
     async function load() {
       let storageNotice = '';
+      try {
+        const ids = JSON.parse(localStorage.getItem('quizly-bookmarks-v1') || '[]');
+        if (!Array.isArray(ids) || ids.length > 5000 || ids.some(id => typeof id !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$/.test(id))) throw new Error();
+        if (active) setBookmarks([...new Set(ids)]);
+      } catch { storageNotice = 'Nie udało się odczytać listy do powtórki. Spróbuj ponownie w tej przeglądarce.'; }
       let savedBank = { version: 1, questions: [], description: '' };
       try {
         const saved = localStorage.getItem(BANK_STORAGE_KEY);
@@ -60,18 +66,29 @@ export default function App() {
     return () => { active = false; };
   }, []);
 
-  const pool = bank.questions.filter(q => q.moduleId === moduleId);
-  const selectedModule = modules.find(module => module.id === moduleId);
+  const bookmarkedQuestions = bank.questions.filter(q => bookmarks.includes(q.id));
+  const pool = moduleId === 'bookmarks' ? bookmarkedQuestions : bank.questions.filter(q => q.moduleId === moduleId);
+  const selectedModule = moduleId === 'bookmarks' ? { title: 'Do powtórki', description: 'Twoje oznaczone pytania. Lista jest zapisywana w tej przeglądarce.' } : modules.find(module => module.id === moduleId);
   const counts = new Map(modules.map(module => [module.id, bank.questions.filter(q => q.moduleId === module.id).length]));
 
+  function toggleBookmark(id) {
+    const next = bookmarks.includes(id) ? bookmarks.filter(saved => saved !== id) : [...bookmarks, id];
+    setBookmarks(next);
+    if (homeModuleId === 'bookmarks' && !bank.questions.some(q => next.includes(q.id))) setHomeModuleId('all');
+    try { localStorage.setItem('quizly-bookmarks-v1', JSON.stringify(next)); }
+    catch { setNotice({ kind: 'error', text: 'Nie udało się zapisać listy do powtórki. Zmiany są dostępne tylko do zamknięcia strony.' }); }
+  }
+
   function start(mode, scope = 'all') {
-    const questions = selectQuestions(bank.questions, scope, mode === 'exam' ? 40 : 1);
+    const source = scope === 'bookmarks' ? bookmarkedQuestions : bank.questions;
+    const selectionScope = scope === 'bookmarks' ? 'all' : scope;
+    const questions = selectQuestions(source, selectionScope, mode === 'exam' ? 40 : 1);
     if (!questions.length) {
       if (!isModules) window.location.assign('/moduly');
       else setNotice({ kind: 'error', text: 'Brak dostępnych pytań. Odśwież stronę i spróbuj ponownie.' });
       return;
     }
-    setSession({ questions, moduleId: scope, mode });
+    setSession({ questions, moduleId: selectionScope, mode, pool: source, scopeLabel: scope === 'bookmarks' ? 'Do powtórki' : null });
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
@@ -89,8 +106,8 @@ export default function App() {
     </header>
 
     <main id="main" className={session ? 'main-container quiz-container' : isModules ? 'main-container modules-container' : 'home-container'}>
-      {!session && notice && <div className={`notice notice-${notice.kind}`} role={notice.kind === 'error' ? 'alert' : 'status'}><span>{notice.text}</span><Button variant="ghost" isIconOnly aria-label="Zamknij komunikat" onPress={() => setNotice(null)}>×</Button></div>}
-      {session ? <Quiz session={session} bank={bank.questions} onHome={goHome} backLabel={isModules ? 'Moduły i pytania' : 'Strona główna'} /> : isModules ? <>
+      {notice && <div className={`notice notice-${notice.kind}`} role={notice.kind === 'error' ? 'alert' : 'status'}><span>{notice.text}</span><Button variant="ghost" isIconOnly aria-label="Zamknij komunikat" onPress={() => setNotice(null)}>×</Button></div>}
+      {session ? <Quiz session={session} bank={session.pool} bookmarks={bookmarks} onToggleBookmark={toggleBookmark} onHome={goHome} backLabel={isModules ? 'Moduły i pytania' : 'Strona główna'} /> : isModules ? <>
         <div className="page-heading">
           <div><h1 ref={heading} tabIndex={-1}>Moduły i pytania.</h1><p>Wybierz moduł, aby zobaczyć jego zakres i dostępne pytania.</p></div>
         </div>
@@ -101,17 +118,18 @@ export default function App() {
 
         <div className="module-workspace">
           <nav className="module-list" aria-label="Wybierz moduł">
+            <Button variant="ghost" className={`module-option ${moduleId === 'bookmarks' ? 'selected' : ''}`} aria-pressed={moduleId === 'bookmarks'} onPress={() => setModuleId('bookmarks')}>Do powtórki <span className="module-count">{bookmarkedQuestions.length}</span></Button>
             {modules.filter(module => module.id === '1-3' || module.id === '4-7' || module.id === '8-10' || module.id === '11-13' || module.id === '14-15' || module.id === '16-17' || module.id === 'final').map(module => <Button key={module.id} variant="ghost" className={`module-option ${moduleId === module.id ? 'selected' : ''}`} aria-pressed={moduleId === module.id} onPress={() => setModuleId(module.id)}>
               <span className="module-number">{String(module.id).padStart(2, '0')}</span><span>{module.title}</span><span className="module-count" aria-hidden="true">{counts.get(module.id)}</span><span className="visually-hidden">{questionCount(counts.get(module.id))}</span>
             </Button>)}
           </nav>
 
           <section className="module-questions" aria-labelledby="module-title">
-            <div className="module-heading"><span className="overline">Moduł {String(moduleId).padStart(2, '0')} · {questionCount(pool.length)}</span><h2 id="module-title">{selectedModule.title}</h2><p>{selectedModule.description}</p></div>
+            <div className="module-heading"><span className="overline">{moduleId === 'bookmarks' ? 'Twoja lista' : `Moduł ${String(moduleId).padStart(2, '0')}`} · {questionCount(pool.length)}</span><h2 id="module-title">{selectedModule.title}</h2><p>{selectedModule.description}</p></div>
             {pool.length > 0 ? <>
-              <div className="module-actions"><SpecularButton size="sm" onClick={() => start('exam', moduleId)}>Test z modułu</SpecularButton><SpecularButton size="sm" onClick={() => start('quick', moduleId)}>Losuj pytanie</SpecularButton></div>
-              <div className="question-previews">{pool.map((question, index) => <QuestionPreview key={question.id} question={question} index={index} />)}</div>
-            </> : <div className="empty-module"><p>{loading ? 'Wczytywanie pytań…' : 'Brak dostępnych pytań.'}</p>{!loading && <p>Odśwież stronę i spróbuj ponownie.</p>}</div>}
+              <div className="module-actions"><SpecularButton size="sm" onClick={() => start('exam', moduleId)}>{moduleId === 'bookmarks' ? 'Test z listy' : 'Test z modułu'}</SpecularButton><SpecularButton size="sm" onClick={() => start('quick', moduleId)}>Losuj pytanie</SpecularButton></div>
+              <div className="question-previews">{pool.map((question, index) => <QuestionPreview key={question.id} question={question} index={index} bookmarked={bookmarks.includes(question.id)} onToggleBookmark={toggleBookmark} />)}</div>
+            </> : <div className="empty-module"><p>{loading ? 'Wczytywanie pytań…' : 'Brak dostępnych pytań.'}</p>{!loading && <p>{moduleId === 'bookmarks' ? 'Oznacz trudne pytania podczas nauki lub przeglądania bazy.' : 'Odśwież stronę i spróbuj ponownie.'}</p>}</div>}
           </section>
         </div>
       </> : <section className="home" aria-labelledby="home-title">
@@ -120,8 +138,9 @@ export default function App() {
         <div className="home-start">
           <div className="home-scope">
             <label htmlFor="home-module">Zakres pytań</label>
-            <select id="home-module" value={homeModuleId} disabled={loading} onChange={event => setHomeModuleId(event.target.value === 'all' ? 'all' : modules.find(module => String(module.id) === event.target.value).id)}>
+            <select id="home-module" value={homeModuleId} disabled={loading} onChange={event => setHomeModuleId(['all', 'bookmarks'].includes(event.target.value) ? event.target.value : modules.find(module => String(module.id) === event.target.value).id)}>
               <option value="all">{loading ? 'Wczytywanie pytań…' : `Wszystkie moduły — ${questionCount(bank.questions.length)}`}</option>
+              {bookmarkedQuestions.length > 0 && <option value="bookmarks">Do powtórki — {questionCount(bookmarkedQuestions.length)}</option>}
               {modules.filter(module => counts.get(module.id) > 0).map(module => <option key={module.id} value={module.id}>{module.id === 'final' ? module.title : `Moduł ${module.id} · ${module.title}`} — {questionCount(counts.get(module.id))}</option>)}
             </select>
           </div>

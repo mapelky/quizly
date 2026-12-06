@@ -455,3 +455,89 @@ test('uses a visible button fallback when an active WebGL context is lost', asyn
   await button.click();
   await expect(page.locator('#question-title')).toBeVisible();
 });
+
+test('repeats only wrong and skipped exam questions, then finishes the repeat', async ({ page }) => {
+  const questions = Array.from({ length: 3 }, (_, i) => ({ ...single, id: `repeat-${i}`, prompt: `Pytanie ${i}` }));
+  await useQuestions(page, questions);
+  await start(page, 'exam');
+  const correctId = await page.locator('.quiz-content').getAttribute('data-question-id');
+  await answer(page, single);
+  await page.getByRole('button', { name: 'Dalej', exact: true }).click();
+  // Leave the last question unanswered; both mistakes and omissions must return.
+  const secondId = await page.locator('.quiz-content').getAttribute('data-question-id');
+  const wrong = single.options.find(o => !single.correctOptionIds.includes(o.id));
+  await page.locator(`input[value="${wrong.id}"]`).check();
+  await page.getByRole('button', { name: 'Dalej', exact: true }).click();
+  await page.getByRole('button', { name: 'Zakończ test' }).click();
+  await expect(page.locator('.score-summary')).toContainText('1 z 3 poprawnych');
+  await page.getByRole('button', { name: 'Powtórz błędy (2)' }).click();
+  const repeated = [];
+  for (let i = 0; i < 2; i++) {
+    repeated.push(await page.locator('.quiz-content').getAttribute('data-question-id'));
+    await answer(page, single);
+    await page.getByRole('button', { name: i === 1 ? 'Zakończ test' : 'Dalej', exact: true }).click();
+  }
+  expect(repeated).not.toContain(correctId);
+  expect(repeated).toContain(secondId);
+  await expect(page.locator('.score-summary')).toContainText('2 z 2 poprawnych');
+  await expect(page.getByRole('button', { name: /Powtórz błędy/ })).toHaveCount(0);
+});
+
+test('quick practice visits every question before beginning another series and reveals explanations after grading', async ({ page }) => {
+  const questions = Array.from({ length: 4 }, (_, i) => ({ ...single, id: `series-${i}`, prompt: `Seria ${i}`, explanation: 'Router łączy różne sieci.' }));
+  await useQuestions(page, questions);
+  await start(page);
+  const ids = [];
+  for (let i = 0; i < 4; i++) {
+    ids.push(await page.locator('.quiz-content').getAttribute('data-question-id'));
+    await expect(page.getByText('Router łączy różne sieci.')).toHaveCount(0);
+    await answer(page, single);
+    await page.getByRole('button', { name: 'Sprawdź odpowiedź' }).click();
+    await expect(page.getByText('Dlaczego ta odpowiedź?')).toBeVisible();
+    await expect(page.getByText('Router łączy różne sieci.')).toBeVisible();
+    if (i === 3) await expect(page.getByText(/Przećwiczono cały zakres/)).toBeVisible();
+    await page.getByRole('button', { name: 'Następne pytanie' }).click();
+  }
+  expect(new Set(ids).size).toBe(4);
+  expect(await page.locator('.quiz-content').getAttribute('data-question-id')).not.toBe(ids[3]);
+});
+
+test('saves difficult questions across reloads, practices that list and removes them', async ({ page }) => {
+  await useQuestions(page, [single, multiple]);
+  await start(page);
+  const id = await page.locator('.quiz-content').getAttribute('data-question-id');
+  await page.getByRole('button', { name: 'Oznacz do powtórki' }).click();
+  await expect(page.getByRole('button', { name: 'Usuń z powtórki' })).toHaveAttribute('aria-pressed', 'true');
+  await page.goto('/moduly');
+  await page.getByRole('button', { name: /Do powtórki/ }).click();
+  await expect(page.locator('.question-previews > *')).toHaveCount(1);
+  await page.reload();
+  await page.getByRole('button', { name: /Do powtórki/ }).click();
+  await expect(page.locator('.question-previews > *')).toHaveCount(1);
+  await page.goto('/');
+  await page.getByLabel('Zakres pytań').selectOption('bookmarks');
+  await page.getByRole('button', { name: 'Losuj 1 pytanie', exact: true }).click();
+  await expect(page.locator('.quiz-content')).toHaveAttribute('data-question-id', id);
+  await page.getByRole('button', { name: 'Usuń z powtórki' }).click();
+  await page.getByRole('button', { name: 'Strona główna', exact: true }).click();
+  await expect(page.getByLabel('Zakres pytań')).toHaveValue('all');
+  await page.goto('/moduly');
+  await page.getByRole('button', { name: /Do powtórki/ }).click();
+  await expect(page.locator('.empty-module')).toContainText('Oznacz trudne pytania');
+});
+
+test('handles broken bookmark storage and warns if a bookmark cannot be saved', async ({ page }) => {
+  await useQuestions(page, [single]);
+  await page.addInitScript(() => {
+    localStorage.setItem('quizly-bookmarks-v1', '{broken');
+    const original = Storage.prototype.setItem;
+    Storage.prototype.setItem = function(key, value) {
+      if (key === 'quizly-bookmarks-v1') throw new DOMException('Full', 'QuotaExceededError');
+      return original.call(this, key, value);
+    };
+  });
+  await start(page);
+  await page.getByRole('button', { name: 'Oznacz do powtórki' }).click();
+  await expect(page.getByRole('alert')).toContainText('tylko do zamknięcia strony');
+  await expect(page.getByRole('button', { name: 'Usuń z powtórki' })).toBeVisible();
+});

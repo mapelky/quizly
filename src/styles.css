@@ -296,3 +296,6 @@ p { max-width: 65ch; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+.bookmark-button { min-height: 44px; margin-block: 8px; padding-inline: 12px; font-size: .875rem; }
+.explanation > p { margin-top: 8px; }
