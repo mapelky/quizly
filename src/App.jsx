@@ -41,7 +41,7 @@ export default function App() {
           savedBank = parseBank(saved);
         }
       } catch { storageNotice = 'Nie udało się odczytać zapisanych pytań. Wyświetlamy dostępną bazę.'; }
-      const builtInBanks = await Promise.all(['/questions.json', '/questions-4-7.json', '/questions-8-10.json', '/questions-11-13.json', '/questions-14-15.json', '/questions-16-17.json', '/questions-final-exam.json'].map(async path => {
+      const builtInBanks = await Promise.all(['/questions.json', '/questions-4-7.json', '/questions-8-10.json', '/questions-11-13.json', '/questions-14-15.json', '/questions-16-17.json', '/questions-final-exam.json', '/questions-ndg-linux-final.json'].map(async path => {
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 10_000);
         try {
@@ -119,13 +119,13 @@ export default function App() {
         <div className="module-workspace">
           <nav className="module-list" aria-label="Wybierz moduł">
             <Button variant="ghost" className={`module-option ${moduleId === 'bookmarks' ? 'selected' : ''}`} aria-pressed={moduleId === 'bookmarks'} onPress={() => setModuleId('bookmarks')}>Do powtórki <span className="module-count">{bookmarkedQuestions.length}</span></Button>
-            {modules.filter(module => module.id === '1-3' || module.id === '4-7' || module.id === '8-10' || module.id === '11-13' || module.id === '14-15' || module.id === '16-17' || module.id === 'final').map(module => <Button key={module.id} variant="ghost" className={`module-option ${moduleId === module.id ? 'selected' : ''}`} aria-pressed={moduleId === module.id} onPress={() => setModuleId(module.id)}>
-              <span className="module-number">{String(module.id).padStart(2, '0')}</span><span>{module.title}</span><span className="module-count" aria-hidden="true">{counts.get(module.id)}</span><span className="visually-hidden">{questionCount(counts.get(module.id))}</span>
+            {modules.filter(module => typeof module.id === 'string' && (module.id !== 'ndg-linux-final' || counts.get(module.id) > 0)).map(module => <Button key={module.id} variant="ghost" className={`module-option ${moduleId === module.id ? 'selected' : ''}`} aria-pressed={moduleId === module.id} onPress={() => setModuleId(module.id)}>
+              {module.id !== 'ndg-linux-final' && <span className="module-number">{String(module.id).padStart(2, '0')}</span>}<span>{module.title}</span><span className="module-count" aria-hidden="true">{counts.get(module.id)}</span><span className="visually-hidden">{questionCount(counts.get(module.id))}</span>
             </Button>)}
           </nav>
 
           <section className="module-questions" aria-labelledby="module-title">
-            <div className="module-heading"><span className="overline">{moduleId === 'bookmarks' ? 'Twoja lista' : `Moduł ${String(moduleId).padStart(2, '0')}`} · {questionCount(pool.length)}</span><h2 id="module-title">{selectedModule.title}</h2><p>{selectedModule.description}</p></div>
+            <div className="module-heading"><span className="overline">{moduleId === 'bookmarks' ? 'Twoja lista' : moduleId === 'ndg-linux-final' ? 'Egzamin końcowy' : `Moduł ${String(moduleId).padStart(2, '0')}`} · {questionCount(pool.length)}</span><h2 id="module-title">{selectedModule.title}</h2><p>{selectedModule.description}</p></div>
             {pool.length > 0 ? <>
               <div className="module-actions"><SpecularButton size="sm" onClick={() => start('exam', moduleId)}>{moduleId === 'bookmarks' ? 'Test z listy' : 'Test z modułu'}</SpecularButton><SpecularButton size="sm" onClick={() => start('quick', moduleId)}>Losuj pytanie</SpecularButton></div>
               <div className="question-previews">{pool.map((question, index) => <QuestionPreview key={question.id} question={question} index={index} bookmarked={bookmarks.includes(question.id)} onToggleBookmark={toggleBookmark} />)}</div>
@@ -141,7 +141,7 @@ export default function App() {
             <select id="home-module" value={homeModuleId} disabled={loading} onChange={event => setHomeModuleId(['all', 'bookmarks'].includes(event.target.value) ? event.target.value : modules.find(module => String(module.id) === event.target.value).id)}>
               <option value="all">{loading ? 'Wczytywanie pytań…' : `Wszystkie moduły — ${questionCount(bank.questions.length)}`}</option>
               {bookmarkedQuestions.length > 0 && <option value="bookmarks">Do powtórki — {questionCount(bookmarkedQuestions.length)}</option>}
-              {modules.filter(module => counts.get(module.id) > 0).map(module => <option key={module.id} value={module.id}>{module.id === 'final' ? module.title : `Moduł ${module.id} · ${module.title}`} — {questionCount(counts.get(module.id))}</option>)}
+              {modules.filter(module => counts.get(module.id) > 0).map(module => <option key={module.id} value={module.id}>{['final', 'ndg-linux-final'].includes(module.id) ? module.title : `Moduł ${module.id} · ${module.title}`} — {questionCount(counts.get(module.id))}</option>)}
             </select>
           </div>
           <div className="home-actions"><SpecularButton size="md" onClick={() => start('exam', homeModuleId)} disabled={loading}>Losuj 40 pytań</SpecularButton><SpecularButton size="md" onClick={() => start('quick', homeModuleId)} disabled={loading}>Losuj 1 pytanie</SpecularButton></div>

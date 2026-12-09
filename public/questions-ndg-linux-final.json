@@ -1,0 +1,1994 @@
+{
+  "version": 1,
+  "description": "NDG Linux - Final Exam (NDG Linux Essentials 2.21, Modules 2–18)",
+  "questions": [
+    {
+      "id": "ndg-linux-final-q001",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Embedded Systems means:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Businesses cannot charge anything for the software, only the hardware"
+        },
+        {
+          "id": "b",
+          "text": "Systems designed to do a specific task on hardware optimized for only that purpose"
+        },
+        {
+          "id": "c",
+          "text": "Users must support the systems themselves"
+        },
+        {
+          "id": "d",
+          "text": "You can view the software’s source code"
+        },
+        {
+          "id": "e",
+          "text": "Companies must share their changes"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "An embedded system is built into a device to perform a defined task, such as controlling a washing machine."
+    },
+    {
+      "id": "ndg-linux-final-q002",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Linux originally only ran on:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Specialized processor chips"
+        },
+        {
+          "id": "b",
+          "text": "Raspberry Pi computers"
+        },
+        {
+          "id": "c",
+          "text": "Xerox copy machines"
+        },
+        {
+          "id": "d",
+          "text": "Intel 386 PCs"
+        },
+        {
+          "id": "e",
+          "text": "Macintosh"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The first Linux release targeted IBM-compatible PCs with an Intel 80386 processor."
+    },
+    {
+      "id": "ndg-linux-final-q003",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Bundling utilities, management tools, and application software with a Linux kernel is called a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A text editor"
+        },
+        {
+          "id": "b",
+          "text": "A type of hardware"
+        },
+        {
+          "id": "c",
+          "text": "A distribution of Linux"
+        },
+        {
+          "id": "d",
+          "text": "A trademark"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A Linux distribution packages the kernel with the tools and applications needed to install and use the system."
+    },
+    {
+      "id": "ndg-linux-final-q004",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "A software release cycle describes:",
+      "options": [
+        {
+          "id": "a",
+          "text": "How often the software’s memory is released back to the operating system"
+        },
+        {
+          "id": "b",
+          "text": "How often the computer must be rebooted"
+        },
+        {
+          "id": "c",
+          "text": "How often upgrades come out for software"
+        },
+        {
+          "id": "d",
+          "text": "How often security fixes are implemented"
+        },
+        {
+          "id": "e",
+          "text": "How often the computer must be upgraded to support new software"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A release cycle governs when new versions ship. Security fixes may follow a separate schedule."
+    },
+    {
+      "id": "ndg-linux-final-q005",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "Apple’s OS X is: (choose three)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tightly integrated with Apple hardware"
+        },
+        {
+          "id": "b",
+          "text": "A fully certified UNIX distribution"
+        },
+        {
+          "id": "c",
+          "text": "Primarily used to manage network services"
+        },
+        {
+          "id": "d",
+          "text": "Able to natively run Windows binaries"
+        },
+        {
+          "id": "e",
+          "text": "Derived from Linux"
+        },
+        {
+          "id": "f",
+          "text": "Partially based on code from the FreeBSD project"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "f"
+      ],
+      "explanation": "OS X incorporates FreeBSD components and is designed around Apple hardware. UNIX certification applies to specific releases and configurations."
+    },
+    {
+      "id": "ndg-linux-final-q006",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "Microsoft Windows: (choose three)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Offers both desktop and server products"
+        },
+        {
+          "id": "b",
+          "text": "Has a short maintenance cycle"
+        },
+        {
+          "id": "c",
+          "text": "Has a Linux compatibility mode"
+        },
+        {
+          "id": "d",
+          "text": "Is generally backwards compatible with previous versions"
+        },
+        {
+          "id": "e",
+          "text": "Has a scripting environment called PowerShell"
+        },
+        {
+          "id": "f",
+          "text": "Has a new desktop version every year."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "The source key selects desktop and server editions, backward compatibility, and PowerShell. Modern Windows also offers WSL, which makes the Linux compatibility option ambiguous today."
+    },
+    {
+      "id": "ndg-linux-final-q007",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "An interpreted programming language: (choose two)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Takes fewer resources to run than a compiled language"
+        },
+        {
+          "id": "b",
+          "text": "Requires a compilation step but no linking step"
+        },
+        {
+          "id": "c",
+          "text": "Tends to offer more features than compiled languages"
+        },
+        {
+          "id": "d",
+          "text": "Is converted into machine specific instructions as the program runs"
+        },
+        {
+          "id": "e",
+          "text": "Requires a linking step but no compilation step"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "d"
+      ],
+      "explanation": "An interpreter executes a program at runtime. The number of features depends on the language and its implementation, so the source key’s claim about features is a generalization."
+    },
+    {
+      "id": "ndg-linux-final-q008",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "The two main families of Linux shells are: (choose two)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Emacs"
+        },
+        {
+          "id": "b",
+          "text": "Korn shell"
+        },
+        {
+          "id": "c",
+          "text": "Bourne Shell"
+        },
+        {
+          "id": "d",
+          "text": "C Shell"
+        },
+        {
+          "id": "e",
+          "text": "Python Shell"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "d"
+      ],
+      "explanation": "Bash and Korn shell belong to the Bourne shell family. The C shell family includes tcsh."
+    },
+    {
+      "id": "ndg-linux-final-q009",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "In virtualization, what are the host and guest? (choose two)",
+      "options": [
+        {
+          "id": "a",
+          "text": "The guest is the machine that runs the virtual machines"
+        },
+        {
+          "id": "b",
+          "text": "The terms can be used interchangeably"
+        },
+        {
+          "id": "c",
+          "text": "The host is the machine that runs the virtual machines"
+        },
+        {
+          "id": "d",
+          "text": "A guest is a virtual machine"
+        },
+        {
+          "id": "e",
+          "text": "A host is a virtual machine"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "d"
+      ],
+      "explanation": "The host provides the resources needed to run a virtual machine. The virtual machine is the guest."
+    },
+    {
+      "id": "ndg-linux-final-q010",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Cloud computing is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Is made possible by faster internet speeds"
+        },
+        {
+          "id": "b",
+          "text": "Is useful for both business and home users"
+        },
+        {
+          "id": "c",
+          "text": "All are correct"
+        },
+        {
+          "id": "d",
+          "text": "Requires fewer resources because systems are shared among many users"
+        },
+        {
+          "id": "e",
+          "text": "Allows users in different geographical regions to work together in real time"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Cloud services use network connections and shared infrastructure to serve individuals, businesses, and distributed teams."
+    },
+    {
+      "id": "ndg-linux-final-q011",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "Which of the following are properties of a strong password? (choose three)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Includes symbols"
+        },
+        {
+          "id": "b",
+          "text": "At least 10 characters long"
+        },
+        {
+          "id": "c",
+          "text": "A mix of upper and lower case"
+        },
+        {
+          "id": "d",
+          "text": "Based on easy to remember items like birthdays"
+        },
+        {
+          "id": "e",
+          "text": "Long so that it can be reused on multiple sites"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "The source key emphasizes length and character variety. Use a unique password for each service. The stated minimum alone does not guarantee strength."
+    },
+    {
+      "id": "ndg-linux-final-q012",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "A license where you don’t have access to the source code is called:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Closed source"
+        },
+        {
+          "id": "b",
+          "text": "Sourceless"
+        },
+        {
+          "id": "c",
+          "text": "Impaired source"
+        },
+        {
+          "id": "d",
+          "text": "Open source"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "In a closed-source model, the product’s source code is generally unavailable to users."
+    },
+    {
+      "id": "ndg-linux-final-q013",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "A copyleft provision in a software license means:",
+      "options": [
+        {
+          "id": "a",
+          "text": "You must provide support for your modifications"
+        },
+        {
+          "id": "b",
+          "text": "You must provide free copies of the software if you use it"
+        },
+        {
+          "id": "c",
+          "text": "You may not link against third party closed source software"
+        },
+        {
+          "id": "d",
+          "text": "You give up your copyright to the software"
+        },
+        {
+          "id": "e",
+          "text": "If you redistribute the software, you must distribute the source to any changes you make"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "Copyleft preserves specified freedoms for recipients when covered software is redistributed. The exact obligations depend on the license."
+    },
+    {
+      "id": "ndg-linux-final-q014",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "The Free Software Foundation believes that: (choose two)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Software should be free to modify"
+        },
+        {
+          "id": "b",
+          "text": "Software should be free to share"
+        },
+        {
+          "id": "c",
+          "text": "No money should ever change hands"
+        },
+        {
+          "id": "d",
+          "text": "People should write software with no expectation of making money"
+        },
+        {
+          "id": "e",
+          "text": "Software should not have copyright"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "Free software gives users the freedom to modify and share it. Distributors can charge for copies."
+    },
+    {
+      "id": "ndg-linux-final-q015",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "What does it mean when a work is placed in the public domain?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The author has relinquished the copyright on the work"
+        },
+        {
+          "id": "b",
+          "text": "The author has died"
+        },
+        {
+          "id": "c",
+          "text": "You must redistribute changes to the software"
+        },
+        {
+          "id": "d",
+          "text": "You may not use the work for commercial purposes"
+        },
+        {
+          "id": "e",
+          "text": "The work was done by a government agency"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The source key refers to voluntary dedication. A work can also enter the public domain when copyright expires, and the ability to waive rights depends on the jurisdiction."
+    },
+    {
+      "id": "ndg-linux-final-q016",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The semicolon (;) can be used to separate multiple commands to be executed in order. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The shell runs the next command after the previous one finishes, regardless of its exit status."
+    },
+    {
+      "id": "ndg-linux-final-q017",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "To be able to output messages to the screen, use the _______ command:",
+      "options": [
+        {
+          "id": "a",
+          "text": "type"
+        },
+        {
+          "id": "b",
+          "text": "print"
+        },
+        {
+          "id": "c",
+          "text": "display"
+        },
+        {
+          "id": "d",
+          "text": "echo"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "echo writes its arguments to standard output, which normally goes to the terminal."
+    },
+    {
+      "id": "ndg-linux-final-q018",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The _______ command will print a list of the commands that you’ve previously executed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "history"
+        },
+        {
+          "id": "b",
+          "text": "exec"
+        },
+        {
+          "id": "c",
+          "text": "eval"
+        },
+        {
+          "id": "d",
+          "text": "list"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "In Bash, history displays entries saved in the shell’s command history."
+    },
+    {
+      "id": "ndg-linux-final-q019",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "HOME is an example of _________.",
+      "options": [
+        {
+          "id": "a",
+          "text": "An internal command"
+        },
+        {
+          "id": "b",
+          "text": "An alias"
+        },
+        {
+          "id": "c",
+          "text": "A path variable"
+        },
+        {
+          "id": "d",
+          "text": "A local variable"
+        },
+        {
+          "id": "e",
+          "text": "An environment variable"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "HOME holds the path to the user’s home directory and is normally exported to child processes."
+    },
+    {
+      "id": "ndg-linux-final-q020",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The directory where additional documentation for software packages most likely can be found is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "/usr/share/doc"
+        },
+        {
+          "id": "b",
+          "text": "/var/share/doc"
+        },
+        {
+          "id": "c",
+          "text": "/var/lib/doc"
+        },
+        {
+          "id": "d",
+          "text": "/usr/software/doc"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Packages often install their documentation, licenses, and examples in subdirectories of /usr/share/doc."
+    },
+    {
+      "id": "ndg-linux-final-q021",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "To start searching a man page, the first key you press is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "s"
+        },
+        {
+          "id": "b",
+          "text": "!"
+        },
+        {
+          "id": "c",
+          "text": "/"
+        },
+        {
+          "id": "d",
+          "text": "f"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "When man uses less as its pager, the slash starts a forward search."
+    },
+    {
+      "id": "ndg-linux-final-q022",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "To get help on using the info command, execute: (choose two)",
+      "options": [
+        {
+          "id": "a",
+          "text": "help info"
+        },
+        {
+          "id": "b",
+          "text": "man info"
+        },
+        {
+          "id": "c",
+          "text": "info -q"
+        },
+        {
+          "id": "d",
+          "text": "info info"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "man info opens the manual page, while info info opens the GNU Info documentation."
+    },
+    {
+      "id": "ndg-linux-final-q023",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The _____ command can be used to find any file, not just commands or man pages.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whatis"
+        },
+        {
+          "id": "b",
+          "text": "whereis"
+        },
+        {
+          "id": "c",
+          "text": "apropos"
+        },
+        {
+          "id": "d",
+          "text": "locate"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "locate searches an index of file paths. Files created after the index was last updated can be missing from the results."
+    },
+    {
+      "id": "ndg-linux-final-q024",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Hidden files are files that begin with what character?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A dash (-)"
+        },
+        {
+          "id": "b",
+          "text": "A plus (+)"
+        },
+        {
+          "id": "c",
+          "text": "A period (.)"
+        },
+        {
+          "id": "d",
+          "text": "An asterisk (*)"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "ls ordinarily omits entries whose names start with a period."
+    },
+    {
+      "id": "ndg-linux-final-q025",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The top-level directory on a Linux system is represented as:",
+      "options": [
+        {
+          "id": "a",
+          "text": "C:"
+        },
+        {
+          "id": "b",
+          "text": "/home"
+        },
+        {
+          "id": "c",
+          "text": "/"
+        },
+        {
+          "id": "d",
+          "text": "/root"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The slash represents the root of the filesystem tree. /root is typically the root user’s home directory."
+    },
+    {
+      "id": "ndg-linux-final-q026",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The ls command without options or arguments…",
+      "options": [
+        {
+          "id": "a",
+          "text": "…lists the contents of the current directory."
+        },
+        {
+          "id": "b",
+          "text": "…prompts for a directory to list."
+        },
+        {
+          "id": "c",
+          "text": "…generates an error as this command requires arguments."
+        },
+        {
+          "id": "d",
+          "text": "…lists the contents of a user’s home directory."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Without a path argument, ls lists the current directory. An option is needed to show hidden entries."
+    },
+    {
+      "id": "ndg-linux-final-q027",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The command ls -S will sort files:",
+      "options": [
+        {
+          "id": "a",
+          "text": "By size, smallest to largest"
+        },
+        {
+          "id": "b",
+          "text": "By size, largest to smallest"
+        },
+        {
+          "id": "c",
+          "text": "By number of symlinks, largest to smallest"
+        },
+        {
+          "id": "d",
+          "text": "By modification date, newest to oldest"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "-S sorts by size in descending order. -r reverses the sort order."
+    },
+    {
+      "id": "ndg-linux-final-q028",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "When using the cp command, you must provide both a source and a destination. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "cp needs at least one source and a destination. The destination can be passed as an argument or with a suitable option."
+    },
+    {
+      "id": "ndg-linux-final-q029",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which option can be used with the rm command to prompt before deleting?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l"
+        },
+        {
+          "id": "b",
+          "text": "-i"
+        },
+        {
+          "id": "c",
+          "text": "A"
+        },
+        {
+          "id": "d",
+          "text": "-P"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "With -i, rm prompts before removing each specified file."
+    },
+    {
+      "id": "ndg-linux-final-q030",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which command would list files that do not begin with a T or a W?",
+      "options": [
+        {
+          "id": "a",
+          "text": "echo /etc/*[TW!]"
+        },
+        {
+          "id": "b",
+          "text": "echo /etc/[!TW]*"
+        },
+        {
+          "id": "c",
+          "text": "echo /etc/!TW"
+        },
+        {
+          "id": "d",
+          "text": "echo /etc/[*TW]!"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "[!TW] matches a character other than T or W. The trailing asterisk matches the rest of the name."
+    },
+    {
+      "id": "ndg-linux-final-q031",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "In general, for which of the following would you want to use lossless compression?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An mp3 audio file"
+        },
+        {
+          "id": "b",
+          "text": "A movie"
+        },
+        {
+          "id": "c",
+          "text": "A JPEG image"
+        },
+        {
+          "id": "d",
+          "text": "A log file"
+        },
+        {
+          "id": "e",
+          "text": "An encrypted email"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Lossless compression preserves every character in a log file. MP3 and typical JPEG files already use compression."
+    },
+    {
+      "id": "ndg-linux-final-q032",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "You type gzip myfile.tar. What happens? (choose two)",
+      "options": [
+        {
+          "id": "a",
+          "text": "myfile.tar is removed"
+        },
+        {
+          "id": "b",
+          "text": "An error; you forgot to pass the name of the output file"
+        },
+        {
+          "id": "c",
+          "text": "myfile.tar is unarchived into the current directory"
+        },
+        {
+          "id": "d",
+          "text": "myfile.tar.gz holds a compressed version of myfile.tar"
+        },
+        {
+          "id": "e",
+          "text": "An error; you forgot to specify the file with -f"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "By default, gzip replaces the input with its compressed .gz version. Use -k to keep the original."
+    },
+    {
+      "id": "ndg-linux-final-q033",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which command will show what is inside the compressed tarball with a name of foo.tar.gz?",
+      "options": [
+        {
+          "id": "a",
+          "text": "tar -tf foo.tar.gz"
+        },
+        {
+          "id": "b",
+          "text": "tar -lf foo.tar.gz"
+        },
+        {
+          "id": "c",
+          "text": "tar -tzf foo.tar.gz"
+        },
+        {
+          "id": "d",
+          "text": "tar -tjf foo.tar.gz"
+        },
+        {
+          "id": "e",
+          "text": "tar -xf foo.tar.gz"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "-t lists the contents, -z explicitly selects gzip, and -f supplies the archive name. GNU tar can also detect gzip automatically when listing with -tf."
+    },
+    {
+      "id": "ndg-linux-final-q034",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "By default, the zip command replaces uncompressed files with compressed files. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "zip stores files in an archive and leaves the originals in place by default."
+    },
+    {
+      "id": "ndg-linux-final-q035",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Error messages generated by commands are sent where by default?",
+      "options": [
+        {
+          "id": "a",
+          "text": "STDOUT"
+        },
+        {
+          "id": "b",
+          "text": "Log files"
+        },
+        {
+          "id": "c",
+          "text": "STDERR"
+        },
+        {
+          "id": "d",
+          "text": "STDIN"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Standard error, or STDERR, is file descriptor 2."
+    },
+    {
+      "id": "ndg-linux-final-q036",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following commands will display only lines that begin with test?",
+      "options": [
+        {
+          "id": "a",
+          "text": "grep $test* file.txt"
+        },
+        {
+          "id": "b",
+          "text": "grep ^test file.txt"
+        },
+        {
+          "id": "c",
+          "text": "grep &test file.txt"
+        },
+        {
+          "id": "d",
+          "text": "grep *test file.txt"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The caret anchors the pattern to the start of the line. ^test also matches longer words that begin with those four characters."
+    },
+    {
+      "id": "ndg-linux-final-q037",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following commands will display lines that contain either start or end?",
+      "options": [
+        {
+          "id": "a",
+          "text": "egrep start end file.txt"
+        },
+        {
+          "id": "b",
+          "text": "egrep (start|end) file.txt"
+        },
+        {
+          "id": "c",
+          "text": "egrep start&end file.txt"
+        },
+        {
+          "id": "d",
+          "text": "egrep 'start|end' file.txt"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The vertical bar expresses alternation in an extended regular expression. Single quotes keep the shell from interpreting it. grep -E is the modern equivalent of egrep."
+    },
+    {
+      "id": "ndg-linux-final-q038",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "A file begins with #!/bin/csh. This means:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nothing, this is a comment"
+        },
+        {
+          "id": "b",
+          "text": "This is a Perl script"
+        },
+        {
+          "id": "c",
+          "text": "Running the script will invoke /bin/csh to interpret the rest of the file"
+        },
+        {
+          "id": "d",
+          "text": "The operator should not be using /bin/csh"
+        },
+        {
+          "id": "e",
+          "text": "C Shell compatibility mode is enabled"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A first line beginning with #! identifies the interpreter used when the script is executed directly."
+    },
+    {
+      "id": "ndg-linux-final-q039",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Most of nano’s commands take the form of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alt and another character"
+        },
+        {
+          "id": "b",
+          "text": "Control and another character"
+        },
+        {
+          "id": "c",
+          "text": "The F1 through F12 function keys"
+        },
+        {
+          "id": "d",
+          "text": "Mouse clicks"
+        },
+        {
+          "id": "e",
+          "text": "Escape followed by another character"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "In nano’s shortcuts, ^O means Ctrl+O. Shortcuts marked Meta often use Alt."
+    },
+    {
+      "id": "ndg-linux-final-q040",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The if command looks for what exit code to consider a condition to be true?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "255"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        },
+        {
+          "id": "e",
+          "text": "1"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "An exit status of 0 means success. The shell executes the then branch when the tested command exits with 0."
+    },
+    {
+      "id": "ndg-linux-final-q041",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The number of users logged in is in a variable called USERS. How would you test to see if there are 5 users logged in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "test -f USERS=5"
+        },
+        {
+          "id": "b",
+          "text": "test $USERS -eq 5"
+        },
+        {
+          "id": "c",
+          "text": "test $USERS = 5"
+        },
+        {
+          "id": "d",
+          "text": "test $USERS -a 5"
+        },
+        {
+          "id": "e",
+          "text": "test $USERS,5"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "-eq compares integers. The = operator compares strings. In a script, quote the variable expansion to avoid errors when it is empty."
+    },
+    {
+      "id": "ndg-linux-final-q042",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "Which of the following are valid partitioning types? (choose two)",
+      "options": [
+        {
+          "id": "a",
+          "text": "GPT"
+        },
+        {
+          "id": "b",
+          "text": "PC"
+        },
+        {
+          "id": "c",
+          "text": "MBR"
+        },
+        {
+          "id": "d",
+          "text": "BIOS"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "GPT and MBR are disk partitioning schemes. BIOS is system firmware."
+    },
+    {
+      "id": "ndg-linux-final-q043",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Software that allows hardware devices to communicate with the installed operating system is called?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Packages"
+        },
+        {
+          "id": "b",
+          "text": "Drivers"
+        },
+        {
+          "id": "c",
+          "text": "Instructions"
+        },
+        {
+          "id": "d",
+          "text": "Programs"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A driver lets the operating system interact with a device through its hardware interface."
+    },
+    {
+      "id": "ndg-linux-final-q044",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "Which of the following commands will check hard disk GPT partitions? (choose three)",
+      "options": [
+        {
+          "id": "a",
+          "text": "gdisk"
+        },
+        {
+          "id": "b",
+          "text": "sfdisk"
+        },
+        {
+          "id": "c",
+          "text": "gfdisk"
+        },
+        {
+          "id": "d",
+          "text": "sgdisk"
+        },
+        {
+          "id": "e",
+          "text": "cgdisk"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "The keyed tools belong to the GPT fdisk family. Modern sfdisk comes from util-linux and also supports GPT."
+    },
+    {
+      "id": "ndg-linux-final-q045",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The process (ps) command shows only processes running in the current shell by default. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "InfraExam keys this as True. On a typical Linux system, procps ps without options selects processes with the same effective UID and terminal, so the source wording is a simplification."
+    },
+    {
+      "id": "ndg-linux-final-q046",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The free command outputs statistics about:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disk usage"
+        },
+        {
+          "id": "b",
+          "text": "Memory usage"
+        },
+        {
+          "id": "c",
+          "text": "Software usage"
+        },
+        {
+          "id": "d",
+          "text": "CPU usage"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "free reports physical memory and swap usage."
+    },
+    {
+      "id": "ndg-linux-final-q047",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which file contains the information passed to the kernel at boot time?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/proc/kernel"
+        },
+        {
+          "id": "b",
+          "text": "/proc/kargs"
+        },
+        {
+          "id": "c",
+          "text": "/proc/kopts"
+        },
+        {
+          "id": "d",
+          "text": "/proc/cmdline"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The virtual file /proc/cmdline exposes the kernel command line used at boot."
+    },
+    {
+      "id": "ndg-linux-final-q048",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "To make changes permanent for kernel parameter files found under /proc/sys, the following file can have entries added to it:",
+      "options": [
+        {
+          "id": "a",
+          "text": "/etc/sysinfo.conf"
+        },
+        {
+          "id": "b",
+          "text": "/etc/sysctl.conf"
+        },
+        {
+          "id": "c",
+          "text": "/etc/procctl.conf"
+        },
+        {
+          "id": "d",
+          "text": "/etc/procsys.conf"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Persistent sysctl settings can be stored in /etc/sysctl.conf. Depending on the distribution, the system may also load files from sysctl.d directories at startup."
+    },
+    {
+      "id": "ndg-linux-final-q049",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following commands will display the IP address on a Linux system?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dig"
+        },
+        {
+          "id": "b",
+          "text": "ifconfig"
+        },
+        {
+          "id": "c",
+          "text": "route"
+        },
+        {
+          "id": "d",
+          "text": "ipconfig"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "ifconfig displays interface settings, including IP addresses. On modern Linux, ip addr can also display this information."
+    },
+    {
+      "id": "ndg-linux-final-q050",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The RSA key fingerprint allows the dig command to connect to remote systems. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "dig queries DNS servers. An SSH client can use a host key fingerprint to verify the server’s identity."
+    },
+    {
+      "id": "ndg-linux-final-q051",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "When issuing the service network restart command, which of the following occurs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "…the networking for the system is stopped and then started back up."
+        },
+        {
+          "id": "b",
+          "text": "…brings up all network interfaces, re-reads all related configuration files and then the networking for the system is restarted."
+        },
+        {
+          "id": "c",
+          "text": "…takes down all network interfaces, re-reads all related configuration files and then the networking for the system is restarted."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The source key selects the fuller description: interfaces are stopped, the configuration is reloaded, and networking is started again. Exact behavior depends on the service script."
+    },
+    {
+      "id": "ndg-linux-final-q052",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following commands can be used to display socket statistics, and supports all major packet and socket types?",
+      "options": [
+        {
+          "id": "a",
+          "text": "route"
+        },
+        {
+          "id": "b",
+          "text": "ss"
+        },
+        {
+          "id": "c",
+          "text": "top"
+        },
+        {
+          "id": "d",
+          "text": "ifconfig"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "ss displays socket and connection information, including listening ports."
+    },
+    {
+      "id": "ndg-linux-final-q053",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following commands will display the groups that the user bob belongs to?",
+      "options": [
+        {
+          "id": "a",
+          "text": "groups -a"
+        },
+        {
+          "id": "b",
+          "text": "group bob"
+        },
+        {
+          "id": "c",
+          "text": "all bob"
+        },
+        {
+          "id": "d",
+          "text": "id bob"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "id bob displays the user ID, primary group, and supplementary groups."
+    },
+    {
+      "id": "ndg-linux-final-q054",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Traditional UNIX systems allowed users to belong to how many groups?",
+      "options": [
+        {
+          "id": "a",
+          "text": "256"
+        },
+        {
+          "id": "b",
+          "text": "65,000"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "10,000"
+        },
+        {
+          "id": "e",
+          "text": "16"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "explanation": "The source key uses the historical limit of 16 groups. The exact limit and counting rules depend on the UNIX implementation."
+    },
+    {
+      "id": "ndg-linux-final-q055",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "A value of 0 in the “minimum” password aging field means the user cannot change their password. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A minimum age of 0 means there is no required waiting period between password changes."
+    },
+    {
+      "id": "ndg-linux-final-q056",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Sudo privileges allow users to execute commands as another user. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "sudo runs a command as a target user according to the policy and permissions granted. The usual default target is root."
+    },
+    {
+      "id": "ndg-linux-final-q057",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The first line of this command displays how long the system has been running since being rebooted.",
+      "options": [
+        {
+          "id": "a",
+          "text": "getent"
+        },
+        {
+          "id": "b",
+          "text": "id"
+        },
+        {
+          "id": "c",
+          "text": "w"
+        },
+        {
+          "id": "d",
+          "text": "su"
+        },
+        {
+          "id": "e",
+          "text": "who"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "w shows system uptime in its heading, followed by information about logged-in users."
+    },
+    {
+      "id": "ndg-linux-final-q058",
+      "moduleId": "ndg-linux-final",
+      "type": "multiple_select",
+      "prompt": "Which option for the usermod command can be used to specify a user’s group ID (either primary or secondary)? (choose two)",
+      "options": [
+        {
+          "id": "a",
+          "text": "-G"
+        },
+        {
+          "id": "b",
+          "text": "-s"
+        },
+        {
+          "id": "c",
+          "text": "-S"
+        },
+        {
+          "id": "d",
+          "text": "-g"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "-g sets the primary group, while -G sets the supplementary group list."
+    },
+    {
+      "id": "ndg-linux-final-q059",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The groupmod command can be used to add users to a group. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "groupmod changes group properties, such as its name or GID. usermod -aG and gpasswd -a can add an existing user to a supplementary group."
+    },
+    {
+      "id": "ndg-linux-final-q060",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following files contains user IDs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/etc/usr"
+        },
+        {
+          "id": "b",
+          "text": "/etc/shadow"
+        },
+        {
+          "id": "c",
+          "text": "/etc/group"
+        },
+        {
+          "id": "d",
+          "text": "/etc/passwd"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "An /etc/passwd entry includes the user name, UID, primary GID, home directory, and shell."
+    },
+    {
+      "id": "ndg-linux-final-q061",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following commands, run as root, will prevent the user bob from logging in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "usermod -D bob"
+        },
+        {
+          "id": "b",
+          "text": "usermod -d bob"
+        },
+        {
+          "id": "c",
+          "text": "usermod -L bob"
+        },
+        {
+          "id": "d",
+          "text": "usermod -l bob"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "usermod -L locks the account’s password. Another authentication method, such as an SSH key, can still work."
+    },
+    {
+      "id": "ndg-linux-final-q062",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "What directory contains a user’s home directory?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/rootfs"
+        },
+        {
+          "id": "b",
+          "text": "/"
+        },
+        {
+          "id": "c",
+          "text": "/home"
+        },
+        {
+          "id": "d",
+          "text": "/user"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A regular user’s home directory is typically /home/name. An administrator can configure a different location."
+    },
+    {
+      "id": "ndg-linux-final-q063",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "GIDs under 500 (or 1000) are usually reserved for what kind of groups?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Administrators"
+        },
+        {
+          "id": "b",
+          "text": "System use"
+        },
+        {
+          "id": "c",
+          "text": "User private groups (UPG)"
+        },
+        {
+          "id": "d",
+          "text": "Are not used for groups, but for user accounts"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Distributions commonly reserve low GIDs for system groups. The range depends on the distribution’s configuration."
+    },
+    {
+      "id": "ndg-linux-final-q064",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "A user cannot delete a file if they do not own it. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Removing an entry mainly depends on write and search permissions on its parent directory. The sticky bit can add restrictions."
+    },
+    {
+      "id": "ndg-linux-final-q065",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "The chown command permits changing group ownership done by root only. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The file owner can typically change its group to one they belong to, subject to filesystem and system policy."
+    },
+    {
+      "id": "ndg-linux-final-q066",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following commands will list hidden files as well as their ownership?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ls -l"
+        },
+        {
+          "id": "b",
+          "text": "ls -z"
+        },
+        {
+          "id": "c",
+          "text": "ls -a"
+        },
+        {
+          "id": "d",
+          "text": "ls -la"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "-a includes hidden entries. -l uses the long format, which shows the owner and group."
+    },
+    {
+      "id": "ndg-linux-final-q067",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following commands will set setuid for the /usr/bin/program?",
+      "options": [
+        {
+          "id": "a",
+          "text": "chmod 1755 /usr/bin/program"
+        },
+        {
+          "id": "b",
+          "text": "None of the above"
+        },
+        {
+          "id": "c",
+          "text": "chmod 2755 /usr/bin/program"
+        },
+        {
+          "id": "d",
+          "text": "chmod 4755 /usr/bin/program"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A leading 4 sets setuid. A leading 2 sets setgid, and a leading 1 sets the sticky bit."
+    },
+    {
+      "id": "ndg-linux-final-q068",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Setting setgid on a directory…",
+      "options": [
+        {
+          "id": "a",
+          "text": "…will set the group owner of all files created in the directory to the group owner of the directory."
+        },
+        {
+          "id": "b",
+          "text": "…will allow scripts in the directory to be executed as the group owner of the directory."
+        },
+        {
+          "id": "c",
+          "text": "…does nothing."
+        },
+        {
+          "id": "d",
+          "text": "…is not allowed by the system."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "With setgid on a directory, new entries inherit the group of the parent directory."
+    },
+    {
+      "id": "ndg-linux-final-q069",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Deleting a source file will break an associated hard link. True or False?",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Both names reference the same inode. Removing one name leaves the data accessible through the other."
+    },
+    {
+      "id": "ndg-linux-final-q070",
+      "moduleId": "ndg-linux-final",
+      "type": "single_select",
+      "prompt": "Which of the following commands would create a hard link, link to file?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln link file"
+        },
+        {
+          "id": "b",
+          "text": "ln -s file link"
+        },
+        {
+          "id": "c",
+          "text": "ln -s link file"
+        },
+        {
+          "id": "d",
+          "text": "ln file link"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "ln creates a hard link by default. Its first operand is the existing file and its second is the new link name."
+    }
+  ]
+}

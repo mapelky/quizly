@@ -28,7 +28,7 @@ export function validateBank(value) {
     requireId(q.id, `${label}, id`);
     requireText(q.prompt, `${label}, treść`);
     if (!modules.some(module => module.id === q.moduleId)) {
-      throw new Error(`${label}: moduleId musi wskazywać moduł 1–17 lub sprawdzian "1-3", "4-7", "8-10", "11-13", "14-15", "16-17" albo "final".`);
+      throw new Error(`${label}: moduleId musi wskazywać moduł 1–17 lub sprawdzian "1-3", "4-7", "8-10", "11-13", "14-15", "16-17", "final" albo "ndg-linux-final".`);
     }
     if (q.explanation !== undefined) requireText(q.explanation, `${label}, wyjaśnienie`);
     if (q.image !== undefined) {

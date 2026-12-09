@@ -25,6 +25,7 @@ modules.push({ id: '11-13', title: 'Adresowanie IP', description: 'Sprawdzian z 
 modules.push({ id: '14-15', title: 'Komunikacja aplikacji sieciowych', description: 'Sprawdzian z modułów 14–15: TCP, UDP, porty, protokoły aplikacji i modele komunikacji.' });
 modules.push({ id: '16-17', title: 'Budowa i zabezpieczanie małej sieci', description: 'Sprawdzian z modułów 16–17: bezpieczeństwo, SSH, zagrożenia i diagnostyka małej sieci.' });
 modules.push({ id: 'final', title: 'Egzamin końcowy', description: 'Final Exam CCNA 1 v7: pytania z całego kursu Introduction to Networks.' });
+modules.push({ id: 'ndg-linux-final', title: 'NDG Linux - Final Exam', description: 'NDG Linux Essentials 2.21 final exam covering Modules 2–18.' });
 
 export function questionCount(count) {
   const ending = count % 10;
